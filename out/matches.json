@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T13:13:33+03:00",
+ "generated": "2026-11-28T23:10:55+03:00",
  "timezone": "Asia/Baghdad",
  "satellites": [
   {
@@ -10,7 +10,7 @@
   {
    "position": "26.0E",
    "name_ar": "بدر / سهيل سات",
-   "channels": 92
+   "channels": 91
   },
   {
    "position": "13.0E",
@@ -55,7 +55,7 @@
   {
    "position": "8.0W",
    "name_ar": "يوتل 8 غرب",
-   "channels": 75
+   "channels": 74
   },
   {
    "position": "68.5E",
@@ -25677,48 +25677,6 @@
        "status": "EventScheduled",
        "broadcast_on": [],
        "channels": [
-        {
-         "name": "beIN SPORTS MAX 4",
-         "countries": [
-          "France"
-         ],
-         "arab_rights": false,
-         "free": true,
-         "sat": [
-          {
-           "position": "8.0W",
-           "satellite": "Eutelsat 8 West B",
-           "frequency": 12604,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "2/3",
-           "standard": "DVB-S2",
-           "name": "beIN Sports Max 4 HD",
-           "kos_id": "beIN SPORTS MAX 4",
-           "country": "Qatar",
-           "package": "beIN",
-           "encryption": "Clear",
-           "free": true,
-           "satellite_ar": "يوتل 8 غرب"
-          },
-          {
-           "position": "26.0E",
-           "satellite": "Es'hail 2",
-           "frequency": 10850,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "2/3",
-           "standard": "DVB-S2",
-           "name": "beIN Sports Max 4 HD",
-           "kos_id": "beIN SPORTS MAX 4",
-           "country": "Qatar",
-           "package": "beIN",
-           "encryption": "Irdeto 2 / VideoGuard",
-           "free": false,
-           "satellite_ar": "بدر / سهيل سات"
-          }
-         ]
-        },
         {
          "name": "beIN SPORTS 3",
          "countries": [
