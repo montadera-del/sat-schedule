@@ -14274,7 +14274,8 @@
     "country": "Germany",
     "package": "KABELIO.CH",
     "encryption": "Panaccess",
-    "free": false
+    "free": false,
+    "satellite_ar": "هوت بيرد"
    },
    {
     "position": "19.2E",
@@ -14289,7 +14290,8 @@
     "country": "Germany",
     "package": "ARD Digital",
     "encryption": "Clear",
-    "free": true
+    "free": true,
+    "satellite_ar": "أسترا 19.2"
    }
   ],
   "checked": "2026-11-27T07:56:12.100316+00:00"
@@ -14996,9 +14998,315 @@
     "country": "Sweden",
     "package": "Platforma Canal+",
     "encryption": "Nagravision 3",
-    "free": false
+    "free": false,
+    "satellite_ar": "هوت بيرد"
    }
   ],
   "checked": "2026-11-28T10:11:03.946838+00:00"
+ },
+ "Meraj Sport": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-11-29T07:33:26.200079+00:00"
+ },
+ "ESPN Brazil": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-11-29T07:33:26.203788+00:00"
+ },
+ "Canal+ AYiTi Sport 2": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-11-29T07:33:26.204246+00:00"
+ },
+ "ICE Plus": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-11-29T07:34:11.213218+00:00"
+ },
+ "MagentaSport 4 League": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "9.0E",
+    "satellite": "Eutelsat 9B",
+    "frequency": 12475,
+    "polarization": "H",
+    "symbol_rate": 27500,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "Magenta Sport 4 League",
+    "kos_id": "MagentaSport4League",
+    "country": "Greece",
+    "package": "Cosmote",
+    "encryption": "VideoGuard",
+    "free": false,
+    "satellite_ar": "يوتل 9"
+   },
+   {
+    "position": "13.0E",
+    "satellite": "Hot Bird 13F",
+    "frequency": 11823,
+    "polarization": "H",
+    "symbol_rate": 27500,
+    "fec": "3/4",
+    "standard": "DVB-S2",
+    "name": "Magenta Sport 4 League",
+    "kos_id": "MagentaSport4League",
+    "country": "Greece",
+    "package": "Nova",
+    "encryption": "Irdeto 2",
+    "free": false,
+    "satellite_ar": "هوت بيرد"
+   }
+  ],
+  "checked": "2026-11-29T07:34:56.191926+00:00"
+ },
+ "Ice Sports": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-11-29T07:35:41.142736+00:00"
+ },
+ "ESPN3 Brazil": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-11-29T07:36:11.181500+00:00"
+ },
+ "Globoplay": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-11-29T07:36:41.151843+00:00"
+ },
+ "SporTV": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-11-29T07:36:41.151514+00:00"
+ },
+ "ESPN Premium Chile": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-11-29T07:36:41.152246+00:00"
+ },
+ "Cablenet Sports 2": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-11-29T07:36:56.187604+00:00"
+ },
+ "Dubai Sports 2": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "26.0E",
+    "satellite": "Badr 8",
+    "frequency": 12131,
+    "polarization": "V",
+    "symbol_rate": 30000,
+    "fec": "3/4",
+    "standard": "DVB-S2",
+    "name": "Dubai Sports 2 HD",
+    "kos_id": "DUBAI SPORTS 2 HD",
+    "country": "Dubai Emirates",
+    "package": "DU",
+    "encryption": "Clear",
+    "free": true,
+    "satellite_ar": "بدر / سهيل سات"
+   },
+   {
+    "position": "7.0W",
+    "satellite": "Eutelsat 7 West A",
+    "frequency": 12417,
+    "polarization": "H",
+    "symbol_rate": 30000,
+    "fec": "3/4",
+    "standard": "DVB-S2",
+    "name": "Dubai Sports 2 HD",
+    "kos_id": "DUBAI SPORTS 2 HD",
+    "country": "Dubai Emirates",
+    "package": "DU",
+    "encryption": "Clear",
+    "free": true,
+    "satellite_ar": "نايل سات"
+   }
+  ],
+  "checked": "2026-11-29T07:37:41.145116+00:00"
+ },
+ "Cablenet Sports 3": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-11-29T07:37:41.146153+00:00"
+ },
+ "ESPN2 Brazil": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-11-29T07:37:41.145787+00:00"
+ },
+ "ZSPORTS LaLiga": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-11-29T07:39:11.174167+00:00"
+ },
+ "Arena Sport 1x2": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-11-29T07:40:41.116192+00:00"
+ },
+ "Diema Sport": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "13.0E",
+    "satellite": "Hot Bird 13F",
+    "frequency": 12666,
+    "polarization": "V",
+    "symbol_rate": 27500,
+    "fec": "3/4",
+    "standard": "DVB-S2",
+    "name": "Diema Sport HD",
+    "kos_id": "Diema Sport HD",
+    "country": "Bulgaria",
+    "package": "Vivacom",
+    "encryption": "Irdeto 2 / VideoGuard",
+    "free": false,
+    "satellite_ar": "هوت بيرد"
+   },
+   {
+    "position": "39.0E",
+    "satellite": "Hellas Sat 3",
+    "frequency": 12137,
+    "polarization": "V",
+    "symbol_rate": 30000,
+    "fec": "3/4",
+    "standard": "DVB-S2",
+    "name": "Diema Sport HD",
+    "kos_id": "Diema Sport HD",
+    "country": "Bulgaria",
+    "package": "A1 Bulgaria",
+    "encryption": "Conax",
+    "free": false,
+    "satellite_ar": "هيلاس سات"
+   },
+   {
+    "position": "39.0E",
+    "satellite": "Hellas Sat 3",
+    "frequency": 12156,
+    "polarization": "H",
+    "symbol_rate": 30000,
+    "fec": "5/6",
+    "standard": "DVB-S2",
+    "name": "Diema Sport HD",
+    "kos_id": "Diema Sport HD",
+    "country": "Bulgaria",
+    "package": "A1 Bulgaria Bulsatcom",
+    "encryption": "Conax / Nagravision 3",
+    "free": false,
+    "satellite_ar": "هيلاس سات"
+   }
+  ],
+  "checked": "2026-11-29T07:41:11.176269+00:00"
+ },
+ "Arena Sport 7 Serbia": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "16.0E",
+    "satellite": "Eutelsat 16D",
+    "frequency": 11366,
+    "polarization": "V",
+    "symbol_rate": 30000,
+    "fec": "3/4",
+    "standard": "DVB-S2",
+    "name": "Arena Sport 7 HD",
+    "kos_id": "Arena Sport 7 HD",
+    "country": "Croatia",
+    "package": "Total TV",
+    "encryption": "Irdeto 2 / VideoGuard",
+    "free": false,
+    "satellite_ar": "يوتل 16"
+   },
+   {
+    "position": "23.5E",
+    "satellite": "Astra 3C",
+    "frequency": 12304,
+    "polarization": "H",
+    "symbol_rate": 30000,
+    "fec": "3/4",
+    "standard": "DVB-S2",
+    "name": "Arena Sport 7 HD",
+    "kos_id": "Arena Sport_7",
+    "country": "Croatia",
+    "package": "M:Sat TV",
+    "encryption": "Conax / Nagravision 3",
+    "free": false,
+    "satellite_ar": "أسترا 23.5"
+   },
+   {
+    "position": "23.5E",
+    "satellite": "Astra 3C",
+    "frequency": 12480,
+    "polarization": "V",
+    "symbol_rate": 30000,
+    "fec": "3/4",
+    "standard": "DVB-S2",
+    "name": "Arena Sport 7 HD",
+    "kos_id": "Arena Sport 7 HD",
+    "country": "Croatia",
+    "package": "M:Sat TV",
+    "encryption": "Conax / Nagravision 3",
+    "free": false,
+    "satellite_ar": "أسترا 23.5"
+   }
+  ],
+  "checked": "2026-11-29T07:43:26.067013+00:00"
+ },
+ "BBC Two": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "13.0E",
+    "satellite": "Hot Bird 13G",
+    "frequency": 10775,
+    "polarization": "H",
+    "symbol_rate": 29900,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "BBC Two HD",
+    "kos_id": "Kabelio BBC Two",
+    "country": "United Kingdom",
+    "package": "KABELIO.CH",
+    "encryption": "Panaccess",
+    "free": false
+   },
+   {
+    "position": "28.2E",
+    "satellite": "Astra 2E",
+    "frequency": 10847,
+    "polarization": "V",
+    "symbol_rate": 23000,
+    "fec": "3/4",
+    "standard": "DVB-S2",
+    "name": "BBC Two HD",
+    "kos_id": "BBC Two HD",
+    "country": "United Kingdom",
+    "package": "BBC Freesat Sky Digital",
+    "encryption": "Clear",
+    "free": true
+   },
+   {
+    "position": "15.0W",
+    "satellite": "Telstar 12 Vantage",
+    "frequency": 11043,
+    "polarization": "V",
+    "symbol_rate": 44100,
+    "fec": "9/10",
+    "standard": "DVB-S2",
+    "name": "BBC Two HD",
+    "kos_id": "BBC Two HD",
+    "country": "United Kingdom",
+    "package": "BBC",
+    "encryption": "DVB Scrambling",
+    "free": false
+   }
+  ],
+  "checked": "2026-11-29T07:50:11.062794+00:00"
  }
 }
