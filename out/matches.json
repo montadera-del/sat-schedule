@@ -1,31 +1,31 @@
 {
- "generated": "2026-11-29T10:51:41+03:00",
+ "generated": "2026-11-29T23:55:28+03:00",
  "timezone": "Asia/Baghdad",
  "satellites": [
   {
    "position": "7.0W",
    "name_ar": "نايل سات",
-   "channels": 12
+   "channels": 13
   },
   {
    "position": "26.0E",
    "name_ar": "بدر / سهيل سات",
-   "channels": 88
+   "channels": 102
   },
   {
    "position": "13.0E",
    "name_ar": "هوت بيرد",
-   "channels": 132
+   "channels": 134
   },
   {
    "position": "19.2E",
    "name_ar": "أسترا 19.2",
-   "channels": 142
+   "channels": 140
   },
   {
    "position": "16.0E",
    "name_ar": "يوتل 16",
-   "channels": 171
+   "channels": 172
   },
   {
    "position": "42.0E",
@@ -40,7 +40,7 @@
   {
    "position": "9.0E",
    "name_ar": "يوتل 9",
-   "channels": 18
+   "channels": 17
   },
   {
    "position": "28.2E",
@@ -50,7 +50,7 @@
   {
    "position": "23.5E",
    "name_ar": "أسترا 23.5",
-   "channels": 179
+   "channels": 181
   },
   {
    "position": "10.0E",
@@ -60,27 +60,27 @@
   {
    "position": "8.0W",
    "name_ar": "يوتل 8 غرب",
-   "channels": 65
+   "channels": 72
   },
   {
    "position": "4.8E",
    "name_ar": "أسترا 4.8",
-   "channels": 45
+   "channels": 44
   },
   {
    "position": "52.0E",
    "name_ar": "TurkmenÄlem / MonacoSat",
-   "channels": 20
+   "channels": 19
   },
   {
    "position": "30.0W",
    "name_ar": "Hispasat 30W-5",
-   "channels": 20
+   "channels": 19
   },
   {
    "position": "0.8W",
    "name_ar": "ثور",
-   "channels": 123
+   "channels": 121
   },
   {
    "position": "55.5W",
@@ -371,7 +371,7 @@
        "kickoff": "2026-11-29T15:00:00+03:00",
        "time_ar": "3:00 م",
        "venue": "Hill Dickinson Stadium",
-       "status": "EventScheduled",
+       "status": "EventCompleted",
        "broadcast_on": [
         "beIN SPORTS 1"
        ],
@@ -1172,7 +1172,7 @@
        "kickoff": "2026-11-29T17:05:00+03:00",
        "time_ar": "5:05 م",
        "venue": "Amex Stadium",
-       "status": "EventScheduled",
+       "status": "EventCompleted",
        "broadcast_on": [
         "beIN SPORTS 5"
        ],
@@ -1837,7 +1837,7 @@
        "kickoff": "2026-11-29T17:05:00+03:00",
        "time_ar": "5:05 م",
        "venue": "Selhurst Park",
-       "status": "EventScheduled",
+       "status": "EventCompleted",
        "broadcast_on": [
         "beIN SPORTS 4"
        ],
@@ -2366,7 +2366,7 @@
        "kickoff": "2026-11-29T17:05:00+03:00",
        "time_ar": "5:05 م",
        "venue": "Craven Cottage",
-       "status": "EventScheduled",
+       "status": "EventCompleted",
        "broadcast_on": [
         "beIN SPORTS 6"
        ],
@@ -2819,7 +2819,7 @@
        "kickoff": "2026-11-29T17:05:00+03:00",
        "time_ar": "5:05 م",
        "venue": "Stadium of Light",
-       "status": "EventScheduled",
+       "status": "EventCompleted",
        "broadcast_on": [
         "beIN SPORTS 1"
        ],
@@ -3396,7 +3396,7 @@
        "kickoff": "2026-11-29T19:30:00+03:00",
        "time_ar": "7:30 م",
        "venue": "Emirates Stadium",
-       "status": "EventScheduled",
+       "status": "EventCompleted",
        "broadcast_on": [
         "beIN SPORTS 1"
        ],
@@ -4395,7 +4395,7 @@
        "kickoff": "2026-11-29T18:15:00+03:00",
        "time_ar": "6:15 م",
        "venue": "Estadio Municipal de Riazor",
-       "status": "EventScheduled",
+       "status": "EventCompleted",
        "broadcast_on": [
         "beIN SPORTS 2"
        ],
@@ -5142,7 +5142,7 @@
        "kickoff": "2026-11-29T20:30:00+03:00",
        "time_ar": "8:30 م",
        "venue": "Abanca-Balaídos (Vigo)",
-       "status": "EventScheduled",
+       "status": "EventCompleted",
        "broadcast_on": [
         "beIN SPORTS 6"
        ],
@@ -6680,7 +6680,7 @@
        "kickoff": "2026-11-29T17:00:00+03:00",
        "time_ar": "5:00 م",
        "venue": "MAPEI Stadium - Città del Tricolore (Reggio nell'Emilia)",
-       "status": "EventScheduled",
+       "status": "EventCompleted",
        "broadcast_on": [
         "STARZPLAY",
         "Shasha",
@@ -7472,7 +7472,7 @@
        "kickoff": "2026-11-29T20:00:00+03:00",
        "time_ar": "8:00 م",
        "venue": "Stadio Olimpico",
-       "status": "EventScheduled",
+       "status": "EventCompleted",
        "broadcast_on": [
         "STARZPLAY",
         "Shasha",
@@ -9232,7 +9232,7 @@
        "kickoff": "2026-11-29T19:30:00+03:00",
        "time_ar": "7:30 م",
        "venue": "SNP Arena",
-       "status": "EventScheduled",
+       "status": "EventCompleted",
        "broadcast_on": [
         "MBC Shahid"
        ],
@@ -9819,7 +9819,7 @@
        "kickoff": "2026-11-29T21:30:00+03:00",
        "time_ar": "9:30 م",
        "venue": "Signal Iduna Park",
-       "status": "EventScheduled",
+       "status": "EventCompleted",
        "broadcast_on": [
         "MBC Shahid",
         "Canal+ Sport 5 Afrique"
@@ -10809,7 +10809,7 @@
        "kickoff": "2026-11-29T19:15:00+03:00",
        "time_ar": "7:15 م",
        "venue": "Stadium de Toulouse",
-       "status": "EventScheduled",
+       "status": "EventCompleted",
        "broadcast_on": [
         "beIN SPORTS 4"
        ],
@@ -12281,7 +12281,7 @@
        "kickoff": "2026-11-29T16:30:00+03:00",
        "time_ar": "4:30 م",
        "venue": "De Kuip",
-       "status": "EventScheduled",
+       "status": "EventCompleted",
        "broadcast_on": [
         "Dubai Sports 2"
        ],
@@ -12866,7 +12866,7 @@
        "kickoff": "2026-11-29T18:45:00+03:00",
        "time_ar": "6:45 م",
        "venue": "MAC³PARK Stadion (Zwolle)",
-       "status": "EventScheduled",
+       "status": "EventCompleted",
        "broadcast_on": [
         "DStv Now"
        ],
@@ -13145,7 +13145,7 @@
        "kickoff": "2026-11-29T16:00:00+03:00",
        "time_ar": "4:00 م",
        "venue": "Eyüp Stadı (İstanbul)",
-       "status": "EventScheduled",
+       "status": "EventCompleted",
        "broadcast_on": [],
        "channels": [
         {
@@ -13205,7 +13205,7 @@
        "kickoff": "2026-11-29T19:00:00+03:00",
        "time_ar": "7:00 م",
        "venue": "Chobani Stadium Fenerbahce Sukru Saracoglu",
-       "status": "EventScheduled",
+       "status": "EventCompleted",
        "broadcast_on": [
         "beIN SPORTS CONNECT"
        ],
@@ -13502,7 +13502,7 @@
        "kickoff": "2026-11-29T19:00:00+03:00",
        "time_ar": "7:00 م",
        "venue": "Estádio 11 de Novembro (Luanda)",
-       "status": "EventScheduled",
+       "status": "EventCompleted",
        "broadcast_on": [
         "beIN SPORTS XTRA 3"
        ],
@@ -16781,14 +16781,12 @@
      "rank": 20,
      "matches": [
       {
-       "id": "5828829",
+       "id": "5828827",
        "kickoff": "2026-12-01T20:00:00+03:00",
        "time_ar": "8:00 م",
-       "venue": "MHPArena",
+       "venue": "Holstein-Stadion",
        "status": "EventScheduled",
-       "broadcast_on": [
-        "DStv Now"
-       ],
+       "broadcast_on": [],
        "channels": [
         {
          "name": "inter",
@@ -16833,11 +16831,9 @@
          ]
         },
         {
-         "name": "beIN SPORTS 1",
+         "name": "beIN SPORTS 2",
          "countries": [
-          "France",
-          "Andorra",
-          "Monaco"
+          "France"
          ],
          "arab_rights": false,
          "free": false,
@@ -16850,8 +16846,24 @@
            "symbol_rate": 27500,
            "fec": "2/3",
            "standard": "DVB-S2",
-           "name": "beIN Sports 1 HD",
-           "kos_id": "beIN SPORTS 1",
+           "name": "beIN Sports 2 HD",
+           "kos_id": "beIN SPORTS 2",
+           "country": "Qatar",
+           "package": "beIN SPORTS",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "بدر / سهيل سات"
+          },
+          {
+           "position": "26.0E",
+           "satellite": "Es'hail 2",
+           "frequency": 11390,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "beIN Sports 2 HD",
+           "kos_id": "beIN SPORTS EN 2",
            "country": "Qatar",
            "package": "beIN SPORTS",
            "encryption": "Irdeto 2 / VideoGuard",
@@ -16866,8 +16878,471 @@
            "symbol_rate": 27500,
            "fec": "2/3",
            "standard": "DVB-S2",
-           "name": "beIN Sports 1 HD",
-           "kos_id": "beIN SPORTS 1",
+           "name": "beIN Sports 2 HD",
+           "kos_id": "beIN SPORTS 2",
+           "country": "Qatar",
+           "package": "beIN SPORTS",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "يوتل 8 غرب"
+          }
+         ]
+        },
+        {
+         "name": "Eleven Sports 3 Poland",
+         "countries": [
+          "Poland"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "13.0E",
+           "satellite": "Hot Bird 13G",
+           "frequency": 10795,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "5/6",
+           "standard": "DVB-S2",
+           "name": "Eleven Sports 3 HD",
+           "kos_id": "Eleven Sports 3 HD",
+           "country": "Poland",
+           "package": "Orange Polska Platforma Canal+ Polsat Box",
+           "encryption": "Conax / Irdeto 2 / Mediaguard 3 / Nagravision 3 / Viaccess 3.0",
+           "free": false,
+           "satellite_ar": "هوت بيرد"
+          },
+          {
+           "position": "13.0E",
+           "satellite": "Hot Bird 13G",
+           "frequency": 11116,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "3/4",
+           "standard": "DVB-S2",
+           "name": "Eleven Sports 3 HD",
+           "kos_id": "Eleven Sports 3",
+           "country": "Poland",
+           "package": "Polsat Box",
+           "encryption": "Irdeto 2 / Nagravision 3",
+           "free": false,
+           "satellite_ar": "هوت بيرد"
+          }
+         ]
+        },
+        {
+         "name": "Sky Sport Mix",
+         "countries": [
+          "Germany",
+          "Austria",
+          "Switzerland"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "13.0E",
+           "satellite": "Hot Bird 13F",
+           "frequency": 12072,
+           "polarization": "V",
+           "symbol_rate": 29900,
+           "fec": "3/4",
+           "standard": "DVB-S2",
+           "name": "Sky Sport Mix",
+           "kos_id": "Sky Sport Mix",
+           "country": "Italy",
+           "package": "Sky Italia",
+           "encryption": "VideoGuard",
+           "free": false,
+           "satellite_ar": "هوت بيرد"
+          },
+          {
+           "position": "19.2E",
+           "satellite": "Astra 1P",
+           "frequency": 11759,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "9/10",
+           "standard": "DVB-S2",
+           "name": "Sky Sport Mix HD",
+           "kos_id": "Sky Sport Mix",
+           "country": "Italy",
+           "package": "Sky Deutschland",
+           "encryption": "VideoGuard",
+           "free": false,
+           "satellite_ar": "أسترا 19.2"
+          }
+         ]
+        },
+        {
+         "name": "Nova Sport Bulgaria",
+         "countries": [
+          "Bulgaria"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "13.0E",
+           "satellite": "Hot Bird 13F",
+           "frequency": 12654,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "5/6",
+           "standard": "DVB-S2",
+           "name": "Nova Sport Bulgaria",
+           "kos_id": "Nova Sport",
+           "country": "Bulgaria",
+           "package": "Vivacom",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "هوت بيرد"
+          },
+          {
+           "position": "39.0E",
+           "satellite": "Hellas Sat 3",
+           "frequency": 12271,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "5/6",
+           "standard": "DVB-S2",
+           "name": "Nova Sport Bulgaria",
+           "kos_id": "Nova Sport",
+           "country": "Bulgaria",
+           "package": "A1 Bulgaria Bulsatcom",
+           "encryption": "Conax / Nagravision 3",
+           "free": false,
+           "satellite_ar": "هيلاس سات"
+          },
+          {
+           "position": "39.0E",
+           "satellite": "Hellas Sat 3",
+           "frequency": 12309,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "3/4",
+           "standard": "DVB-S2",
+           "name": "Nova Sport HD Bulgaria",
+           "kos_id": "Nova Sport HD",
+           "country": "Bulgaria",
+           "package": "A1 Bulgaria",
+           "encryption": "Conax",
+           "free": false,
+           "satellite_ar": "هيلاس سات"
+          }
+         ]
+        },
+        {
+         "name": "Sky Sport 1/HD",
+         "countries": [
+          "Germany",
+          "Austria",
+          "Switzerland"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "19.2E",
+           "satellite": "Astra 1N",
+           "frequency": 11915,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "9/10",
+           "standard": "DVB-S2",
+           "name": "Sky Sport 1 HD Germany",
+           "kos_id": "Sky Sport 1",
+           "country": "Germany",
+           "package": "Sky Deutschland",
+           "encryption": "VideoGuard",
+           "free": false,
+           "satellite_ar": "أسترا 19.2"
+          }
+         ]
+        },
+        {
+         "name": "Sky Sport Top Event",
+         "countries": [
+          "Germany",
+          "Austria",
+          "Switzerland"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "19.2E",
+           "satellite": "Astra 1N",
+           "frequency": 11915,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "9/10",
+           "standard": "DVB-S2",
+           "name": "Sky Sport Top Event HD",
+           "kos_id": "Sky Sport Top Event",
+           "country": "Germany",
+           "package": "Sky Deutschland",
+           "encryption": "VideoGuard",
+           "free": false,
+           "satellite_ar": "أسترا 19.2"
+          }
+         ]
+        },
+        {
+         "name": "Canal+",
+         "countries": [
+          "Poland"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "19.2E",
+           "satellite": "Astra 1P",
+           "frequency": 12012,
+           "polarization": "V",
+           "symbol_rate": 29700,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "Canal+",
+           "kos_id": "CANAL+",
+           "country": "France",
+           "package": "Canal+ France",
+           "encryption": "Nagravision 3",
+           "free": false,
+           "satellite_ar": "أسترا 19.2"
+          }
+         ]
+        },
+        {
+         "name": "Arena 2 Premium",
+         "countries": [
+          "Kosovo",
+          "Macedonia",
+          "Montenegro",
+          "Serbia"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutelsat 16D",
+           "frequency": 11429,
+           "polarization": "V",
+           "symbol_rate": 28330,
+           "fec": "3/5",
+           "standard": "DVB-S2",
+           "name": "Arena Premium 2",
+           "kos_id": "Arena Premium 2 HD",
+           "country": "Serbia",
+           "package": "Total TV",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "يوتل 16"
+          },
+          {
+           "position": "16.0E",
+           "satellite": "Eutelsat 16D",
+           "frequency": 11595,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "3/4",
+           "standard": "DVB-S2",
+           "name": "Arena Premium 2",
+           "kos_id": "Arena Premium 2",
+           "country": "Serbia",
+           "package": "Total TV",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "يوتل 16"
+          },
+          {
+           "position": "23.5E",
+           "satellite": "Astra 3C",
+           "frequency": 12402,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "3/4",
+           "standard": "DVB-S2",
+           "name": "Arena Premium 2",
+           "kos_id": "Arena Premium_2",
+           "country": "Serbia",
+           "package": "M:Sat TV",
+           "encryption": "Conax / Nagravision 3",
+           "free": false,
+           "satellite_ar": "أسترا 23.5"
+          },
+          {
+           "position": "23.5E",
+           "satellite": "Astra 3C",
+           "frequency": 12480,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "3/4",
+           "standard": "DVB-S2",
+           "name": "Arena Premium 2",
+           "kos_id": "Arena Premium 2",
+           "country": "Serbia",
+           "package": "M:Sat TV",
+           "encryption": "Conax / Nagravision 3",
+           "free": false,
+           "satellite_ar": "أسترا 23.5"
+          }
+         ]
+        },
+        {
+         "name": "Nova Sport 2",
+         "countries": [
+          "Slovakia"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "23.5E",
+           "satellite": "Astra 3C",
+           "frequency": 11973,
+           "polarization": "V",
+           "symbol_rate": 29900,
+           "fec": "3/4",
+           "standard": "DVB-S2",
+           "name": "Nova Sport 2 HD",
+           "kos_id": "Nova Sport 2 HD",
+           "country": "Czech republic",
+           "package": "Canal+ Czechia Slovakia",
+           "encryption": "Conax / Cryptoworks / Irdeto 2 / Nagravision 3 / Viaccess 5.0",
+           "free": false,
+           "satellite_ar": "أسترا 23.5"
+          },
+          {
+           "position": "0.8W",
+           "satellite": "Thor 6",
+           "frequency": 12379,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "3/4",
+           "standard": "DVB-S2",
+           "name": "Nova Sport 2 HD",
+           "kos_id": "Nova Sport 2 HD",
+           "country": "Czech republic",
+           "package": "Focus Sat Telly",
+           "encryption": "Conax / Cryptoworks / Irdeto 2 / Nagravision 3",
+           "free": false,
+           "satellite_ar": "ثور"
+          }
+         ]
+        }
+       ],
+       "source_url": "https://www.livesoccertv.com/match/koln-vs-holstein-kiel/64mgn",
+       "home": "هولشتاين كيل",
+       "away": "كولن",
+       "home_en": "Holstein Kiel",
+       "away_en": "Köln",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/430",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v5/Competitors/350",
+       "s365_id": 4888756
+      },
+      {
+       "id": "5828824",
+       "kickoff": "2026-12-01T22:45:00+03:00",
+       "time_ar": "10:45 م",
+       "venue": "Borussia-Park",
+       "status": "EventScheduled",
+       "broadcast_on": [],
+       "channels": [
+        {
+         "name": "inter",
+         "countries": [
+          "Venezuela"
+         ],
+         "arab_rights": false,
+         "free": true,
+         "sat": [
+          {
+           "position": "23.5E",
+           "satellite": "Astra 3C",
+           "frequency": 12285,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "Inter HD",
+           "kos_id": "Inter HD",
+           "country": "Ukraine",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "أسترا 23.5"
+          },
+          {
+           "position": "4.8E",
+           "satellite": "Astra 4A",
+           "frequency": 12437,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "Inter HD",
+           "kos_id": "Inter HD",
+           "country": "Ukraine",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "أسترا 4.8"
+          }
+         ]
+        },
+        {
+         "name": "beIN SPORTS 2",
+         "countries": [
+          "France"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "26.0E",
+           "satellite": "Es'hail 2",
+           "frequency": 10810,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "beIN Sports 2 HD",
+           "kos_id": "beIN SPORTS 2",
+           "country": "Qatar",
+           "package": "beIN SPORTS",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "بدر / سهيل سات"
+          },
+          {
+           "position": "26.0E",
+           "satellite": "Es'hail 2",
+           "frequency": 11390,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "beIN Sports 2 HD",
+           "kos_id": "beIN SPORTS EN 2",
+           "country": "Qatar",
+           "package": "beIN SPORTS",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "بدر / سهيل سات"
+          },
+          {
+           "position": "8.0W",
+           "satellite": "Eutelsat 8 West B",
+           "frequency": 11012,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "beIN Sports 2 HD",
+           "kos_id": "beIN SPORTS 2",
            "country": "Qatar",
            "package": "beIN SPORTS",
            "encryption": "Irdeto 2 / VideoGuard",
@@ -16963,7 +17438,7 @@
          ]
         },
         {
-         "name": "Diema Sport 3",
+         "name": "Nova Sport Bulgaria",
          "countries": [
           "Bulgaria"
          ],
@@ -16973,13 +17448,13 @@
           {
            "position": "13.0E",
            "satellite": "Hot Bird 13F",
-           "frequency": 12666,
-           "polarization": "V",
-           "symbol_rate": 27500,
-           "fec": "3/4",
+           "frequency": 12654,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "5/6",
            "standard": "DVB-S2",
-           "name": "Diema Sport 3 HD",
-           "kos_id": "Diema Sport 3 HD",
+           "name": "Nova Sport Bulgaria",
+           "kos_id": "Nova Sport",
            "country": "Bulgaria",
            "package": "Vivacom",
            "encryption": "Irdeto 2 / VideoGuard",
@@ -16989,122 +17464,34 @@
           {
            "position": "39.0E",
            "satellite": "Hellas Sat 3",
-           "frequency": 12309,
+           "frequency": 12271,
            "polarization": "H",
            "symbol_rate": 30000,
-           "fec": "3/4",
+           "fec": "5/6",
            "standard": "DVB-S2",
-           "name": "Diema Sport 3 HD",
-           "kos_id": "Diema Sport 3 HD",
+           "name": "Nova Sport Bulgaria",
+           "kos_id": "Nova Sport",
            "country": "Bulgaria",
-           "package": "A1 Bulgaria",
-           "encryption": "Conax",
+           "package": "A1 Bulgaria Bulsatcom",
+           "encryption": "Conax / Nagravision 3",
            "free": false,
            "satellite_ar": "هيلاس سات"
           },
           {
            "position": "39.0E",
            "satellite": "Hellas Sat 3",
-           "frequency": 12463,
+           "frequency": 12309,
            "polarization": "H",
            "symbol_rate": 30000,
-           "fec": "5/6",
+           "fec": "3/4",
            "standard": "DVB-S2",
-           "name": "Diema Sport 3 HD",
-           "kos_id": "Diema Sport 3 HD",
+           "name": "Nova Sport HD Bulgaria",
+           "kos_id": "Nova Sport HD",
            "country": "Bulgaria",
-           "package": "A1 Bulgaria Bulsatcom",
-           "encryption": "Conax / Nagravision 3",
+           "package": "A1 Bulgaria",
+           "encryption": "Conax",
            "free": false,
            "satellite_ar": "هيلاس سات"
-          }
-         ]
-        },
-        {
-         "name": "RTL",
-         "countries": [
-          "Germany",
-          "Austria",
-          "San Marino",
-          "Switzerland"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "19.2E",
-           "satellite": "Astra 1P",
-           "frequency": 10832,
-           "polarization": "H",
-           "symbol_rate": 22000,
-           "fec": "2/3",
-           "standard": "DVB-S2",
-           "name": "RTL HD",
-           "kos_id": "RTL HD",
-           "country": "Germany",
-           "package": "HD + Sky Deutschland",
-           "encryption": "Marlin / Nagravision 3 / VideoGuard",
-           "free": false,
-           "satellite_ar": "أسترا 19.2"
-          },
-          {
-           "position": "19.2E",
-           "satellite": "Astra 1P",
-           "frequency": 10993,
-           "polarization": "H",
-           "symbol_rate": 22000,
-           "fec": "5/6",
-           "standard": "DVB-S2",
-           "name": "RTL UHD",
-           "kos_id": "RTL UHD",
-           "country": "Germany",
-           "package": "HD + Sky Deutschland",
-           "encryption": "Marlin / Nagravision 3 / VideoGuard",
-           "free": false,
-           "satellite_ar": "أسترا 19.2"
-          },
-          {
-           "position": "9.0E",
-           "satellite": "Eutelsat 9B",
-           "frequency": 12245,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "2/3",
-           "standard": "DVB-S2",
-           "name": "RTL HD",
-           "kos_id": "RTL HD",
-           "country": "Germany",
-           "package": "Kabelkiosk",
-           "encryption": "Conax / Nagravision 3 / VideoGuard",
-           "free": false,
-           "satellite_ar": "يوتل 9"
-          }
-         ]
-        },
-        {
-         "name": "Replay",
-         "countries": [
-          "Spain",
-          "Andorra"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "19.2E",
-           "satellite": "Astra 1P",
-           "frequency": 11126,
-           "polarization": "V",
-           "symbol_rate": 22000,
-           "fec": "5/6",
-           "standard": "DVB-S",
-           "name": "Gol Play",
-           "kos_id": "REPLAY",
-           "country": "Spain",
-           "package": "Movistar+",
-           "encryption": "Nagravision 3",
-           "free": false,
-           "satellite_ar": "أسترا 19.2"
           }
          ]
         },
@@ -17191,7 +17578,34 @@
          ]
         },
         {
-         "name": "Nova Sport 1",
+         "name": "Sky Sport 5/HD",
+         "countries": [
+          "Germany",
+          "Austria"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "19.2E",
+           "satellite": "Astra 1P",
+           "frequency": 12032,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "9/10",
+           "standard": "DVB-S2",
+           "name": "Sky Sport 5 HD Germany",
+           "kos_id": "Sky Sport 5",
+           "country": "Greece",
+           "package": "Sky Deutschland",
+           "encryption": "VideoGuard",
+           "free": false,
+           "satellite_ar": "أسترا 19.2"
+          }
+         ]
+        },
+        {
+         "name": "Nova Sport 2",
          "countries": [
           "Slovakia"
          ],
@@ -17199,31 +17613,15 @@
          "free": false,
          "sat": [
           {
-           "position": "16.0E",
-           "satellite": "Eutelsat 16D",
-           "frequency": 11055,
-           "polarization": "V",
-           "symbol_rate": 27500,
-           "fec": "4/5",
-           "standard": "DVB-S2",
-           "name": "Nova Sport HD",
-           "kos_id": "Nova Sport 1 HD",
-           "country": "Czech republic",
-           "package": "A1 Broadcasting",
-           "encryption": "Conax",
-           "free": false,
-           "satellite_ar": "يوتل 16"
-          },
-          {
            "position": "23.5E",
            "satellite": "Astra 3C",
-           "frequency": 12265,
-           "polarization": "H",
+           "frequency": 11973,
+           "polarization": "V",
            "symbol_rate": 29900,
            "fec": "3/4",
            "standard": "DVB-S2",
-           "name": "Nova Sport HD",
-           "kos_id": "Nova Sport 1 HD",
+           "name": "Nova Sport 2 HD",
+           "kos_id": "Nova Sport 2 HD",
            "country": "Czech republic",
            "package": "Canal+ Czechia Slovakia",
            "encryption": "Conax / Cryptoworks / Irdeto 2 / Nagravision 3 / Viaccess 5.0",
@@ -17233,13 +17631,13 @@
           {
            "position": "0.8W",
            "satellite": "Thor 6",
-           "frequency": 12456,
+           "frequency": 12379,
            "polarization": "V",
            "symbol_rate": 30000,
            "fec": "3/4",
            "standard": "DVB-S2",
-           "name": "Nova Sport HD",
-           "kos_id": "Nova Sport 1 HD",
+           "name": "Nova Sport 2 HD",
+           "kos_id": "Nova Sport 2 HD",
            "country": "Czech republic",
            "package": "Focus Sat Telly",
            "encryption": "Conax / Cryptoworks / Irdeto 2 / Nagravision 3",
@@ -17247,263 +17645,16 @@
            "satellite_ar": "ثور"
           }
          ]
-        },
-        {
-         "name": "Arena 1 Premium",
-         "countries": [
-          "Kosovo",
-          "Macedonia",
-          "Montenegro",
-          "Serbia"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "16.0E",
-           "satellite": "Eutelsat 16D",
-           "frequency": 11366,
-           "polarization": "V",
-           "symbol_rate": 30000,
-           "fec": "3/4",
-           "standard": "DVB-S2",
-           "name": "Arena Premium 1",
-           "kos_id": "Arena Premium 1 HD",
-           "country": "Serbia",
-           "package": "Total TV",
-           "encryption": "Irdeto 2 / VideoGuard",
-           "free": false,
-           "satellite_ar": "يوتل 16"
-          },
-          {
-           "position": "16.0E",
-           "satellite": "Eutelsat 16D",
-           "frequency": 11595,
-           "polarization": "V",
-           "symbol_rate": 30000,
-           "fec": "3/4",
-           "standard": "DVB-S2",
-           "name": "Arena Premium 1",
-           "kos_id": "Arena Premium 1",
-           "country": "Serbia",
-           "package": "Total TV",
-           "encryption": "Irdeto 2 / VideoGuard",
-           "free": false,
-           "satellite_ar": "يوتل 16"
-          },
-          {
-           "position": "16.0E",
-           "satellite": "Eutelsat 16D",
-           "frequency": 11678,
-           "polarization": "V",
-           "symbol_rate": 30000,
-           "fec": "3/4",
-           "standard": "DVB-S2",
-           "name": "Arena Premium 1",
-           "kos_id": "Arena Premium 1",
-           "country": "Serbia",
-           "package": "Total TV",
-           "encryption": "Irdeto 2 / VideoGuard",
-           "free": false,
-           "satellite_ar": "يوتل 16"
-          },
-          {
-           "position": "23.5E",
-           "satellite": "Astra 3C",
-           "frequency": 12402,
-           "polarization": "V",
-           "symbol_rate": 30000,
-           "fec": "3/4",
-           "standard": "DVB-S2",
-           "name": "Arena Premium 1",
-           "kos_id": "Arena Premium 1",
-           "country": "Serbia",
-           "package": "M:Sat TV",
-           "encryption": "Conax / Nagravision 3",
-           "free": false,
-           "satellite_ar": "أسترا 23.5"
-          }
-         ]
-        },
-        {
-         "name": "ESPN Africa",
-         "countries": [
-          "Angola",
-          "Benin",
-          "Botswana",
-          "Burkina Faso",
-          "Burundi",
-          "Cameroon",
-          "Central African Republic",
-          "Congo DR",
-          "Côte d'Ivoire",
-          "Equatorial Guinea",
-          "Eritrea",
-          "Ethiopia",
-          "Gabon",
-          "Gambia",
-          "Ghana",
-          "Guinea",
-          "Guinea-Bissau",
-          "Kenya",
-          "Lesotho",
-          "Liberia",
-          "Madagascar",
-          "Malawi",
-          "Mali",
-          "Mauritius",
-          "Mayotte",
-          "Mozambique",
-          "Namibia",
-          "Niger",
-          "Nigeria",
-          "Reunion",
-          "Rwanda",
-          "Saint Helena",
-          "Senegal",
-          "Seychelles",
-          "Sierra Leone",
-          "South Africa",
-          "Swaziland",
-          "São Tomé and Príncipe",
-          "Tanzania",
-          "Togo",
-          "Uganda",
-          "Zambia",
-          "Zimbabwe"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "8.0W",
-           "satellite": "Eutelsat 8 West B",
-           "frequency": 3925,
-           "polarization": "R",
-           "symbol_rate": 30000,
-           "fec": "5/6",
-           "standard": "DVB-S2",
-           "name": "ESPN Africa",
-           "kos_id": "ESPN Africa",
-           "country": "South Africa",
-           "package": "Vivacom",
-           "encryption": "Irdeto 2",
-           "free": false,
-           "satellite_ar": "يوتل 8 غرب"
-          }
-         ]
-        },
-        {
-         "name": "Sport 2",
-         "countries": [
-          "Israel"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "0.8W",
-           "satellite": "Thor 6",
-           "frequency": 10746,
-           "polarization": "H",
-           "symbol_rate": 25000,
-           "fec": "3/4",
-           "standard": "DVB-S2",
-           "name": "TV 2 Sport 2 HD",
-           "kos_id": "TV 2 Sport 2 HD",
-           "country": "Norway",
-           "package": "Allente",
-           "encryption": "Conax / Nagravision 3 / VideoGuard",
-           "free": false,
-           "satellite_ar": "ثور"
-          },
-          {
-           "position": "52.0E",
-           "satellite": "TurkmenÄlem / MonacoSat",
-           "frequency": 10845,
-           "polarization": "H",
-           "symbol_rate": 30000,
-           "fec": "8/9",
-           "standard": "DVB-S2",
-           "name": "Sport-2",
-           "kos_id": "SPORT 2",
-           "country": "Kazakhstan",
-           "package": "Älem TV",
-           "encryption": "Conax / Cryptoguard",
-           "free": false,
-           "satellite_ar": "TurkmenÄlem / MonacoSat"
-          },
-          {
-           "position": "0.8W",
-           "satellite": "Thor 7",
-           "frequency": 12149,
-           "polarization": "V",
-           "symbol_rate": 30000,
-           "fec": "3/4",
-           "standard": "DVB-S2",
-           "name": "Sport 2 HD",
-           "kos_id": "",
-           "country": "",
-           "package": "Focus Sat Telly",
-           "encryption": "Conax / Cryptoworks / Irdeto 2 / Nagravision 3",
-           "free": false,
-           "satellite_ar": "ثور"
-          },
-          {
-           "position": "30.0W",
-           "satellite": "Hispasat 30W-5",
-           "frequency": 12360,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "3/4",
-           "standard": "DVB-S2",
-           "name": "Sport TV 2 HD",
-           "kos_id": "SPORT TV 2 HD",
-           "country": "Portugal",
-           "package": "Nos",
-           "encryption": "Nagravision 3",
-           "free": false,
-           "satellite_ar": "Hispasat 30W-5"
-          }
-         ]
-        },
-        {
-         "name": "Go3 Sport 2",
-         "countries": [
-          "Estonia",
-          "Latvia",
-          "Lithuania"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "4.8E",
-           "satellite": "Astra 4A",
-           "frequency": 11957,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "5/6",
-           "standard": "DVB-S2",
-           "name": "Go3 Sport 2 HD Baltics",
-           "kos_id": "Go3 Sport 2 HD",
-           "country": "Estonia",
-           "package": "TV3 Group",
-           "encryption": "VideoGuard",
-           "free": false,
-           "satellite_ar": "أسترا 4.8"
-          }
-         ]
         }
        ],
-       "source_url": "https://www.livesoccertv.com/match/stuttgart-vs-dynamo-dresden/3s2bq",
-       "home": "شتوتجارت",
-       "away": "دينامو دريسدين",
-       "home_en": "Stuttgart",
-       "away_en": "Dynamo Dresden",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v5/Competitors/338",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/396",
-       "s365_id": 4888751
+       "source_url": "https://www.livesoccertv.com/match/borussia-mgladbach-vs-darmstadt-98/54i37",
+       "home": "بوروسيا مونشنجلادباخ",
+       "away": "دارمشتات",
+       "home_en": "Borussia M'gladbach",
+       "away_en": "Darmstadt 98",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v5/Competitors/349",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/454",
+       "s365_id": 4888752
       },
       {
        "id": "5828823",
@@ -17586,8 +17737,8 @@
         {
          "name": "beIN SPORTS 1",
          "countries": [
-          "France",
           "Andorra",
+          "France",
           "Monaco"
          ],
          "arab_rights": false,
@@ -17672,8 +17823,8 @@
         {
          "name": "L'Equipe",
          "countries": [
-          "France",
           "Andorra",
+          "France",
           "Monaco",
           "New Caledonia",
           "Switzerland"
@@ -18337,419 +18488,6 @@
        "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v5/Competitors/331",
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/342",
        "s365_id": 4888754
-      },
-      {
-       "id": "5828824",
-       "kickoff": "2026-12-01T22:45:00+03:00",
-       "time_ar": "10:45 م",
-       "venue": "Borussia-Park",
-       "status": "EventScheduled",
-       "broadcast_on": [],
-       "channels": [
-        {
-         "name": "inter",
-         "countries": [
-          "Venezuela"
-         ],
-         "arab_rights": false,
-         "free": true,
-         "sat": [
-          {
-           "position": "23.5E",
-           "satellite": "Astra 3C",
-           "frequency": 12285,
-           "polarization": "V",
-           "symbol_rate": 30000,
-           "fec": "2/3",
-           "standard": "DVB-S2",
-           "name": "Inter HD",
-           "kos_id": "Inter HD",
-           "country": "Ukraine",
-           "package": "",
-           "encryption": "Clear",
-           "free": true,
-           "satellite_ar": "أسترا 23.5"
-          },
-          {
-           "position": "4.8E",
-           "satellite": "Astra 4A",
-           "frequency": 12437,
-           "polarization": "V",
-           "symbol_rate": 30000,
-           "fec": "2/3",
-           "standard": "DVB-S2",
-           "name": "Inter HD",
-           "kos_id": "Inter HD",
-           "country": "Ukraine",
-           "package": "",
-           "encryption": "Clear",
-           "free": true,
-           "satellite_ar": "أسترا 4.8"
-          }
-         ]
-        },
-        {
-         "name": "beIN SPORTS 2",
-         "countries": [
-          "France"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "26.0E",
-           "satellite": "Es'hail 2",
-           "frequency": 10810,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "2/3",
-           "standard": "DVB-S2",
-           "name": "beIN Sports 2 HD",
-           "kos_id": "beIN SPORTS 2",
-           "country": "Qatar",
-           "package": "beIN SPORTS",
-           "encryption": "Irdeto 2 / VideoGuard",
-           "free": false,
-           "satellite_ar": "بدر / سهيل سات"
-          },
-          {
-           "position": "26.0E",
-           "satellite": "Es'hail 2",
-           "frequency": 11390,
-           "polarization": "V",
-           "symbol_rate": 27500,
-           "fec": "2/3",
-           "standard": "DVB-S2",
-           "name": "beIN Sports 2 HD",
-           "kos_id": "beIN SPORTS EN 2",
-           "country": "Qatar",
-           "package": "beIN SPORTS",
-           "encryption": "Irdeto 2 / VideoGuard",
-           "free": false,
-           "satellite_ar": "بدر / سهيل سات"
-          },
-          {
-           "position": "8.0W",
-           "satellite": "Eutelsat 8 West B",
-           "frequency": 11012,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "2/3",
-           "standard": "DVB-S2",
-           "name": "beIN Sports 2 HD",
-           "kos_id": "beIN SPORTS 2",
-           "country": "Qatar",
-           "package": "beIN SPORTS",
-           "encryption": "Irdeto 2 / VideoGuard",
-           "free": false,
-           "satellite_ar": "يوتل 8 غرب"
-          }
-         ]
-        },
-        {
-         "name": "Eleven Sports 2 Poland",
-         "countries": [
-          "Poland"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "13.0E",
-           "satellite": "Hot Bird 13G",
-           "frequency": 10795,
-           "polarization": "V",
-           "symbol_rate": 27500,
-           "fec": "5/6",
-           "standard": "DVB-S2",
-           "name": "Eleven Sports 2 HD",
-           "kos_id": "Eleven Sports 2 HD",
-           "country": "Poland",
-           "package": "Orange Polska Platforma Canal+ Polsat Box",
-           "encryption": "Conax / Irdeto 2 / Mediaguard 3 / Nagravision 3 / Viaccess 3.0",
-           "free": false,
-           "satellite_ar": "هوت بيرد"
-          },
-          {
-           "position": "13.0E",
-           "satellite": "Hot Bird 13G",
-           "frequency": 11116,
-           "polarization": "V",
-           "symbol_rate": 27500,
-           "fec": "3/4",
-           "standard": "DVB-S2",
-           "name": "Eleven Sports 2 HD",
-           "kos_id": "Eleven Sports 2",
-           "country": "Poland",
-           "package": "Polsat Box",
-           "encryption": "Irdeto 2 / Nagravision 3",
-           "free": false,
-           "satellite_ar": "هوت بيرد"
-          }
-         ]
-        },
-        {
-         "name": "Sky Sport Mix",
-         "countries": [
-          "Germany",
-          "Austria",
-          "Switzerland"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "13.0E",
-           "satellite": "Hot Bird 13F",
-           "frequency": 12072,
-           "polarization": "V",
-           "symbol_rate": 29900,
-           "fec": "3/4",
-           "standard": "DVB-S2",
-           "name": "Sky Sport Mix",
-           "kos_id": "Sky Sport Mix",
-           "country": "Italy",
-           "package": "Sky Italia",
-           "encryption": "VideoGuard",
-           "free": false,
-           "satellite_ar": "هوت بيرد"
-          },
-          {
-           "position": "19.2E",
-           "satellite": "Astra 1P",
-           "frequency": 11759,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "9/10",
-           "standard": "DVB-S2",
-           "name": "Sky Sport Mix HD",
-           "kos_id": "Sky Sport Mix",
-           "country": "Italy",
-           "package": "Sky Deutschland",
-           "encryption": "VideoGuard",
-           "free": false,
-           "satellite_ar": "أسترا 19.2"
-          }
-         ]
-        },
-        {
-         "name": "Nova Sport Bulgaria",
-         "countries": [
-          "Bulgaria"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "13.0E",
-           "satellite": "Hot Bird 13F",
-           "frequency": 12654,
-           "polarization": "H",
-           "symbol_rate": 30000,
-           "fec": "5/6",
-           "standard": "DVB-S2",
-           "name": "Nova Sport Bulgaria",
-           "kos_id": "Nova Sport",
-           "country": "Bulgaria",
-           "package": "Vivacom",
-           "encryption": "Irdeto 2 / VideoGuard",
-           "free": false,
-           "satellite_ar": "هوت بيرد"
-          },
-          {
-           "position": "39.0E",
-           "satellite": "Hellas Sat 3",
-           "frequency": 12271,
-           "polarization": "H",
-           "symbol_rate": 30000,
-           "fec": "5/6",
-           "standard": "DVB-S2",
-           "name": "Nova Sport Bulgaria",
-           "kos_id": "Nova Sport",
-           "country": "Bulgaria",
-           "package": "A1 Bulgaria Bulsatcom",
-           "encryption": "Conax / Nagravision 3",
-           "free": false,
-           "satellite_ar": "هيلاس سات"
-          },
-          {
-           "position": "39.0E",
-           "satellite": "Hellas Sat 3",
-           "frequency": 12309,
-           "polarization": "H",
-           "symbol_rate": 30000,
-           "fec": "3/4",
-           "standard": "DVB-S2",
-           "name": "Nova Sport HD Bulgaria",
-           "kos_id": "Nova Sport HD",
-           "country": "Bulgaria",
-           "package": "A1 Bulgaria",
-           "encryption": "Conax",
-           "free": false,
-           "satellite_ar": "هيلاس سات"
-          }
-         ]
-        },
-        {
-         "name": "Sky Sport 1/HD",
-         "countries": [
-          "Germany",
-          "Austria",
-          "Switzerland"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "19.2E",
-           "satellite": "Astra 1N",
-           "frequency": 11915,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "9/10",
-           "standard": "DVB-S2",
-           "name": "Sky Sport 1 HD Germany",
-           "kos_id": "Sky Sport 1",
-           "country": "Germany",
-           "package": "Sky Deutschland",
-           "encryption": "VideoGuard",
-           "free": false,
-           "satellite_ar": "أسترا 19.2"
-          }
-         ]
-        },
-        {
-         "name": "Sky Sport Top Event",
-         "countries": [
-          "Germany",
-          "Austria",
-          "Switzerland"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "19.2E",
-           "satellite": "Astra 1N",
-           "frequency": 11915,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "9/10",
-           "standard": "DVB-S2",
-           "name": "Sky Sport Top Event HD",
-           "kos_id": "Sky Sport Top Event",
-           "country": "Germany",
-           "package": "Sky Deutschland",
-           "encryption": "VideoGuard",
-           "free": false,
-           "satellite_ar": "أسترا 19.2"
-          }
-         ]
-        },
-        {
-         "name": "Canal+",
-         "countries": [
-          "Poland"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "19.2E",
-           "satellite": "Astra 1P",
-           "frequency": 12012,
-           "polarization": "V",
-           "symbol_rate": 29700,
-           "fec": "2/3",
-           "standard": "DVB-S2",
-           "name": "Canal+",
-           "kos_id": "CANAL+",
-           "country": "France",
-           "package": "Canal+ France",
-           "encryption": "Nagravision 3",
-           "free": false,
-           "satellite_ar": "أسترا 19.2"
-          }
-         ]
-        },
-        {
-         "name": "Sky Sport 5/HD",
-         "countries": [
-          "Germany",
-          "Austria"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "19.2E",
-           "satellite": "Astra 1P",
-           "frequency": 12032,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "9/10",
-           "standard": "DVB-S2",
-           "name": "Sky Sport 5 HD Germany",
-           "kos_id": "Sky Sport 5",
-           "country": "Greece",
-           "package": "Sky Deutschland",
-           "encryption": "VideoGuard",
-           "free": false,
-           "satellite_ar": "أسترا 19.2"
-          }
-         ]
-        },
-        {
-         "name": "Nova Sport 2",
-         "countries": [
-          "Slovakia"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "23.5E",
-           "satellite": "Astra 3C",
-           "frequency": 11973,
-           "polarization": "V",
-           "symbol_rate": 29900,
-           "fec": "3/4",
-           "standard": "DVB-S2",
-           "name": "Nova Sport 2 HD",
-           "kos_id": "Nova Sport 2 HD",
-           "country": "Czech republic",
-           "package": "Canal+ Czechia Slovakia",
-           "encryption": "Conax / Cryptoworks / Irdeto 2 / Nagravision 3 / Viaccess 5.0",
-           "free": false,
-           "satellite_ar": "أسترا 23.5"
-          },
-          {
-           "position": "0.8W",
-           "satellite": "Thor 6",
-           "frequency": 12379,
-           "polarization": "V",
-           "symbol_rate": 30000,
-           "fec": "3/4",
-           "standard": "DVB-S2",
-           "name": "Nova Sport 2 HD",
-           "kos_id": "Nova Sport 2 HD",
-           "country": "Czech republic",
-           "package": "Focus Sat Telly",
-           "encryption": "Conax / Cryptoworks / Irdeto 2 / Nagravision 3",
-           "free": false,
-           "satellite_ar": "ثور"
-          }
-         ]
-        }
-       ],
-       "source_url": "https://www.livesoccertv.com/match/borussia-mgladbach-vs-darmstadt-98/54i37",
-       "home": "بوروسيا مونشنجلادباخ",
-       "away": "دارمشتات",
-       "home_en": "Borussia M'gladbach",
-       "away_en": "Darmstadt 98",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v5/Competitors/349",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/454",
-       "s365_id": 4888752
       }
      ]
     }
@@ -24111,8 +23849,8 @@
         {
          "name": "Replay",
          "countries": [
-          "Spain",
-          "Andorra"
+          "Andorra",
+          "Spain"
          ],
          "arab_rights": false,
          "free": false,
@@ -26046,7 +25784,6 @@
         {
          "name": "beIN SPORTS 6",
          "countries": [
-          "United Arab Emirates",
           "Algeria",
           "Bahrain",
           "Chad",
@@ -26069,6 +25806,7 @@
           "Sudan",
           "Syria",
           "Tunisia",
+          "United Arab Emirates",
           "Yemen"
          ],
          "arab_rights": true,
@@ -27252,6 +26990,64 @@
          ]
         },
         {
+         "name": "beIN SPORTS 2",
+         "countries": [
+          "Australia"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "26.0E",
+           "satellite": "Es'hail 2",
+           "frequency": 10810,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "beIN Sports 2 HD",
+           "kos_id": "beIN SPORTS 2",
+           "country": "Qatar",
+           "package": "beIN SPORTS",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "بدر / سهيل سات"
+          },
+          {
+           "position": "26.0E",
+           "satellite": "Es'hail 2",
+           "frequency": 11390,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "beIN Sports 2 HD",
+           "kos_id": "beIN SPORTS EN 2",
+           "country": "Qatar",
+           "package": "beIN SPORTS",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "بدر / سهيل سات"
+          },
+          {
+           "position": "8.0W",
+           "satellite": "Eutelsat 8 West B",
+           "frequency": 11012,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "beIN Sports 2 HD",
+           "kos_id": "beIN SPORTS 2",
+           "country": "Qatar",
+           "package": "beIN SPORTS",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "يوتل 8 غرب"
+          }
+         ]
+        },
+        {
          "name": "MAX Sport 4",
          "countries": [
           "Bulgaria"
@@ -27463,6 +27259,64 @@
          ]
         },
         {
+         "name": "beIN SPORTS 2",
+         "countries": [
+          "Australia"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "26.0E",
+           "satellite": "Es'hail 2",
+           "frequency": 10810,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "beIN Sports 2 HD",
+           "kos_id": "beIN SPORTS 2",
+           "country": "Qatar",
+           "package": "beIN SPORTS",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "بدر / سهيل سات"
+          },
+          {
+           "position": "26.0E",
+           "satellite": "Es'hail 2",
+           "frequency": 11390,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "beIN Sports 2 HD",
+           "kos_id": "beIN SPORTS EN 2",
+           "country": "Qatar",
+           "package": "beIN SPORTS",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "بدر / سهيل سات"
+          },
+          {
+           "position": "8.0W",
+           "satellite": "Eutelsat 8 West B",
+           "frequency": 11012,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "beIN Sports 2 HD",
+           "kos_id": "beIN SPORTS 2",
+           "country": "Qatar",
+           "package": "beIN SPORTS",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "يوتل 8 غرب"
+          }
+         ]
+        },
+        {
          "name": "MAX Sport 4",
          "countries": [
           "Bulgaria"
@@ -27611,6 +27465,64 @@
         "SuperSport GOtv LaLiga"
        ],
        "channels": [
+        {
+         "name": "beIN SPORTS 2",
+         "countries": [
+          "Australia"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "26.0E",
+           "satellite": "Es'hail 2",
+           "frequency": 10810,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "beIN Sports 2 HD",
+           "kos_id": "beIN SPORTS 2",
+           "country": "Qatar",
+           "package": "beIN SPORTS",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "بدر / سهيل سات"
+          },
+          {
+           "position": "26.0E",
+           "satellite": "Es'hail 2",
+           "frequency": 11390,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "beIN Sports 2 HD",
+           "kos_id": "beIN SPORTS EN 2",
+           "country": "Qatar",
+           "package": "beIN SPORTS",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "بدر / سهيل سات"
+          },
+          {
+           "position": "8.0W",
+           "satellite": "Eutelsat 8 West B",
+           "frequency": 11012,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "beIN Sports 2 HD",
+           "kos_id": "beIN SPORTS 2",
+           "country": "Qatar",
+           "package": "beIN SPORTS",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "يوتل 8 غرب"
+          }
+         ]
+        },
         {
          "name": "MAX Sport 4",
          "countries": [
@@ -27769,6 +27681,48 @@
         "Diwan Sport"
        ],
        "channels": [
+        {
+         "name": "beIN SPORTS 3",
+         "countries": [
+          "Australia"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "26.0E",
+           "satellite": "Es'hail 2",
+           "frequency": 10810,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "beIN Sports 3 HD",
+           "kos_id": "beIN SPORTS 3",
+           "country": "Qatar",
+           "package": "beIN SPORTS",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "بدر / سهيل سات"
+          },
+          {
+           "position": "8.0W",
+           "satellite": "Eutelsat 8 West B",
+           "frequency": 11012,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "beIN Sports 3 HD",
+           "kos_id": "beIN SPORTS 3",
+           "country": "Qatar",
+           "package": "beIN SPORTS",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "يوتل 8 غرب"
+          }
+         ]
+        },
         {
          "name": "Eleven Sports 1 Poland",
          "countries": [
@@ -28073,6 +28027,48 @@
         "Diwan Sport"
        ],
        "channels": [
+        {
+         "name": "beIN SPORTS 3",
+         "countries": [
+          "Australia"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "26.0E",
+           "satellite": "Es'hail 2",
+           "frequency": 10810,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "beIN Sports 3 HD",
+           "kos_id": "beIN SPORTS 3",
+           "country": "Qatar",
+           "package": "beIN SPORTS",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "بدر / سهيل سات"
+          },
+          {
+           "position": "8.0W",
+           "satellite": "Eutelsat 8 West B",
+           "frequency": 11012,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "beIN Sports 3 HD",
+           "kos_id": "beIN SPORTS 3",
+           "country": "Qatar",
+           "package": "beIN SPORTS",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "يوتل 8 غرب"
+          }
+         ]
+        },
         {
          "name": "Eleven Sports 1 Poland",
          "countries": [
@@ -28561,6 +28557,48 @@
        ],
        "channels": [
         {
+         "name": "beIN SPORTS MAX 5",
+         "countries": [
+          "France"
+         ],
+         "arab_rights": false,
+         "free": true,
+         "sat": [
+          {
+           "position": "26.0E",
+           "satellite": "Es'hail 2",
+           "frequency": 10850,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "beIN Sports Max 5 HD Arabic",
+           "kos_id": "beIN SPORTS MAX 5",
+           "country": "Qatar",
+           "package": "beIN",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "بدر / سهيل سات"
+          },
+          {
+           "position": "8.0W",
+           "satellite": "Eutelsat 8 West B",
+           "frequency": 11054,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "beIN Sports Max 5 HD Arabic",
+           "kos_id": "beIN SPORTS MAX 5",
+           "country": "Qatar",
+           "package": "beIN",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "يوتل 8 غرب"
+          }
+         ]
+        },
+        {
          "name": "Tring Sport 4",
          "countries": [
           "Albania",
@@ -28650,6 +28688,48 @@
        ],
        "channels": [
         {
+         "name": "beIN SPORTS MAX 6",
+         "countries": [
+          "France"
+         ],
+         "arab_rights": false,
+         "free": true,
+         "sat": [
+          {
+           "position": "7.0W",
+           "satellite": "Eutelsat 7 West A",
+           "frequency": 12245,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "beIN Sports Max 6 HD Arabic",
+           "kos_id": "beIN SPORTS MAX 6",
+           "country": "Qatar",
+           "package": "beIN",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "نايل سات"
+          },
+          {
+           "position": "26.0E",
+           "satellite": "Es'hail 2",
+           "frequency": 10810,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "beIN Sports Max 6 HD Arabic",
+           "kos_id": "beIN SPORTS MAX 6",
+           "country": "Qatar",
+           "package": "beIN",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "بدر / سهيل سات"
+          }
+         ]
+        },
+        {
          "name": "Tring Sport 3",
          "countries": [
           "Albania",
@@ -28738,6 +28818,48 @@
         "MBC Shahid"
        ],
        "channels": [
+        {
+         "name": "beIN SPORTS MAX 4",
+         "countries": [
+          "France"
+         ],
+         "arab_rights": false,
+         "free": true,
+         "sat": [
+          {
+           "position": "8.0W",
+           "satellite": "Eutelsat 8 West B",
+           "frequency": 12604,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "beIN Sports Max 4 HD",
+           "kos_id": "beIN SPORTS MAX 4",
+           "country": "Qatar",
+           "package": "beIN",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "يوتل 8 غرب"
+          },
+          {
+           "position": "26.0E",
+           "satellite": "Es'hail 2",
+           "frequency": 10850,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "beIN Sports Max 4 HD",
+           "kos_id": "beIN SPORTS MAX 4",
+           "country": "Qatar",
+           "package": "beIN",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "بدر / سهيل سات"
+          }
+         ]
+        },
         {
          "name": "Eleven Sports 3 Poland",
          "countries": [
@@ -28905,8 +29027,8 @@
        "id": "5672948",
        "kickoff": "2026-12-05T17:30:00+03:00",
        "time_ar": "5:30 م",
-       "venue": "",
-       "status": "",
+       "venue": "Stadion An der Alten Försterei (Berlin)",
+       "status": "EventScheduled",
        "broadcast_on": [
         "MBC Shahid"
        ],
@@ -28958,6 +29080,64 @@
         "MBC Shahid"
        ],
        "channels": [
+        {
+         "name": "beIN SPORTS 2",
+         "countries": [
+          "France"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "26.0E",
+           "satellite": "Es'hail 2",
+           "frequency": 10810,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "beIN Sports 2 HD",
+           "kos_id": "beIN SPORTS 2",
+           "country": "Qatar",
+           "package": "beIN SPORTS",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "بدر / سهيل سات"
+          },
+          {
+           "position": "26.0E",
+           "satellite": "Es'hail 2",
+           "frequency": 11390,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "beIN Sports 2 HD",
+           "kos_id": "beIN SPORTS EN 2",
+           "country": "Qatar",
+           "package": "beIN SPORTS",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "بدر / سهيل سات"
+          },
+          {
+           "position": "8.0W",
+           "satellite": "Eutelsat 8 West B",
+           "frequency": 11012,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "beIN Sports 2 HD",
+           "kos_id": "beIN SPORTS 2",
+           "country": "Qatar",
+           "package": "beIN SPORTS",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "يوتل 8 غرب"
+          }
+         ]
+        },
         {
          "name": "Eleven Sports 3 Poland",
          "countries": [
@@ -29295,6 +29475,168 @@
      "competition_en": "France - Ligue 1",
      "rank": 5,
      "matches": [
+      {
+       "id": "5653111",
+       "kickoff": "2026-12-05T22:45:00+03:00",
+       "time_ar": "10:45 م",
+       "venue": "Stade Bollaert-Delelis",
+       "status": "EventScheduled",
+       "broadcast_on": [
+        "beIN SPORTS CONNECT"
+       ],
+       "channels": [
+        {
+         "name": "Eleven Sports 3 Poland",
+         "countries": [
+          "Poland"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "13.0E",
+           "satellite": "Hot Bird 13G",
+           "frequency": 10795,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "5/6",
+           "standard": "DVB-S2",
+           "name": "Eleven Sports 3 HD",
+           "kos_id": "Eleven Sports 3 HD",
+           "country": "Poland",
+           "package": "Orange Polska Platforma Canal+ Polsat Box",
+           "encryption": "Conax / Irdeto 2 / Mediaguard 3 / Nagravision 3 / Viaccess 3.0",
+           "free": false,
+           "satellite_ar": "هوت بيرد"
+          },
+          {
+           "position": "13.0E",
+           "satellite": "Hot Bird 13G",
+           "frequency": 11116,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "3/4",
+           "standard": "DVB-S2",
+           "name": "Eleven Sports 3 HD",
+           "kos_id": "Eleven Sports 3",
+           "country": "Poland",
+           "package": "Polsat Box",
+           "encryption": "Irdeto 2 / Nagravision 3",
+           "free": false,
+           "satellite_ar": "هوت بيرد"
+          }
+         ]
+        },
+        {
+         "name": "Canal+",
+         "countries": [
+          "Poland"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "19.2E",
+           "satellite": "Astra 1P",
+           "frequency": 12012,
+           "polarization": "V",
+           "symbol_rate": 29700,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "Canal+",
+           "kos_id": "CANAL+",
+           "country": "France",
+           "package": "Canal+ France",
+           "encryption": "Nagravision 3",
+           "free": false,
+           "satellite_ar": "أسترا 19.2"
+          }
+         ]
+        },
+        {
+         "name": "Arena Sport 2 Croatia",
+         "countries": [
+          "Croatia"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutelsat 16D",
+           "frequency": 11429,
+           "polarization": "V",
+           "symbol_rate": 28330,
+           "fec": "3/5",
+           "standard": "DVB-S2",
+           "name": "Arena Sport 2 HD",
+           "kos_id": "Arena Sport 2 HD",
+           "country": "Croatia",
+           "package": "Total TV",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "يوتل 16"
+          },
+          {
+           "position": "16.0E",
+           "satellite": "Eutelsat 16D",
+           "frequency": 11471,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "5/6",
+           "standard": "DVB-S2",
+           "name": "Arena Sport 2",
+           "kos_id": "Arena Sport 2",
+           "country": "Slovakia",
+           "package": "Antik",
+           "encryption": "Conax",
+           "free": false,
+           "satellite_ar": "يوتل 16"
+          },
+          {
+           "position": "16.0E",
+           "satellite": "Eutelsat 16D",
+           "frequency": 11554,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "5/6",
+           "standard": "DVB-S2",
+           "name": "Arena Sport 2 HD",
+           "kos_id": "Arena Sport 2 HD",
+           "country": "Croatia",
+           "package": "Total TV",
+           "encryption": "Conax / Irdeto 2 / Nagravision 3 / VideoGuard",
+           "free": false,
+           "satellite_ar": "يوتل 16"
+          },
+          {
+           "position": "23.5E",
+           "satellite": "Astra 3C",
+           "frequency": 12460,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "3/4",
+           "standard": "DVB-S2",
+           "name": "Arena Sport 2 HD",
+           "kos_id": "Arena Sport 2 HD",
+           "country": "Croatia",
+           "package": "M:Sat TV",
+           "encryption": "Conax / Nagravision 3",
+           "free": false,
+           "satellite_ar": "أسترا 23.5"
+          }
+         ]
+        }
+       ],
+       "source_url": "https://www.livesoccertv.com/match/lens-vs-le-havre/3ud4k",
+       "home": "لانس",
+       "away": "لو آفر",
+       "home_en": "Lens",
+       "away_en": "Le Havre",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v5/Competitors/481",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v5/Competitors/485",
+       "s365_id": 4735190
+      },
       {
        "id": "5653114",
        "kickoff": "2026-12-05T22:45:00+03:00",
@@ -29824,8 +30166,8 @@
        "id": "5833270",
        "kickoff": "2026-12-05T20:15:00+03:00",
        "time_ar": "8:15 م",
-       "venue": "",
-       "status": "",
+       "venue": "The Perrys Crabble Stadium (Dover",
+       "status": "EventScheduled",
        "broadcast_on": [],
        "channels": [
         {
@@ -30112,12 +30454,54 @@
        "id": "5673262",
        "kickoff": "2026-12-05T21:00:00+03:00",
        "time_ar": "9:00 م",
-       "venue": "",
-       "status": "",
+       "venue": "Estádio de São Miguel (Ponta Delgada",
+       "status": "EventScheduled",
        "broadcast_on": [
         "Shasha"
        ],
        "channels": [
+        {
+         "name": "beIN SPORTS MAX 5",
+         "countries": [
+          "France"
+         ],
+         "arab_rights": false,
+         "free": true,
+         "sat": [
+          {
+           "position": "26.0E",
+           "satellite": "Es'hail 2",
+           "frequency": 10850,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "beIN Sports Max 5 HD Arabic",
+           "kos_id": "beIN SPORTS MAX 5",
+           "country": "Qatar",
+           "package": "beIN",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "بدر / سهيل سات"
+          },
+          {
+           "position": "8.0W",
+           "satellite": "Eutelsat 8 West B",
+           "frequency": 11054,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "beIN Sports Max 5 HD Arabic",
+           "kos_id": "beIN SPORTS MAX 5",
+           "country": "Qatar",
+           "package": "beIN",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "يوتل 8 غرب"
+          }
+         ]
+        },
         {
          "name": "Eleven Sports 2 Poland",
          "countries": [
@@ -30346,10 +30730,10 @@
           "Tunisia",
           "United Arab Emirates",
           "Bahrain",
-          "Djibouti",
           "Algeria",
-          "Egypt",
           "Chad",
+          "Djibouti",
+          "Egypt",
           "Iran",
           "Iraq",
           "Jordan",
@@ -30435,8 +30819,8 @@
        "id": "5830762",
        "kickoff": "2026-12-05T22:00:00+03:00",
        "time_ar": "10:00 م",
-       "venue": "",
-       "status": "",
+       "venue": "Complexe Sportif de Fès (Fès)",
+       "status": "EventScheduled",
        "broadcast_on": [],
        "channels": [],
        "source_url": "https://www.livesoccertv.com/match/maghreb-fes-vs-al-hilal-omdurman/6qbhi",

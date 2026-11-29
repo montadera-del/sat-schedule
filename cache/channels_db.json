@@ -15274,7 +15274,8 @@
     "country": "United Kingdom",
     "package": "KABELIO.CH",
     "encryption": "Panaccess",
-    "free": false
+    "free": false,
+    "satellite_ar": "هوت بيرد"
    },
    {
     "position": "28.2E",
@@ -15289,7 +15290,8 @@
     "country": "United Kingdom",
     "package": "BBC Freesat Sky Digital",
     "encryption": "Clear",
-    "free": true
+    "free": true,
+    "satellite_ar": "أسترا 28"
    },
    {
     "position": "15.0W",
@@ -15304,9 +15306,30 @@
     "country": "United Kingdom",
     "package": "BBC",
     "encryption": "DVB Scrambling",
-    "free": false
+    "free": false,
+    "satellite_ar": "Telstar 12 Vantage"
    }
   ],
   "checked": "2026-11-29T07:50:11.062794+00:00"
+ },
+ "Sport1 Lithuania": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-11-29T20:40:43.932195+00:00"
+ },
+ "Germany Soccer Network": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-11-29T20:44:13.903356+00:00"
+ },
+ "NBC": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-11-29T20:49:58.928035+00:00"
+ },
+ "beIN Sports MAX 9": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-11-29T20:54:58.871841+00:00"
  }
 }

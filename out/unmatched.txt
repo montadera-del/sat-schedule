@@ -69,7 +69,7 @@ Cytavision Sports 7	Cyprus
 Cytavision Sports 8	Cyprus
 DAZN Austria	Austria
 DAZN Belgium	Belgium
-DAZN España	Spain
+DAZN España	Spain, Andorra
 DAZN France	France, Andorra, Monaco
 DAZN International	International
 DAZN Italia	Italy, San Marino
@@ -80,7 +80,7 @@ DAZN Taiwan	Chinese Taipei
 DAZN UK	Great Britain, Ireland Republic
 DAZN1	Italy, San Marino
 DAZN1 Belgium	Belgium, Luxembourg
-DAZN1 Germany	Austria, Germany
+DAZN1 Germany	Germany, Austria
 DAZN1 Portugal	Portugal
 DAZN1 Spain	Spain
 DAZN2 Belgium	Belgium, Luxembourg
@@ -156,6 +156,7 @@ Fox Soccer Plus	USA
 GAORA On Demand	Japan
 GTV Sports	Indonesia
 GasyStar	Madagascar
+Germany Soccer Network	USA
 Globoplay	Brazil
 Go3 Extra Sports Estonia	Estonia
 Go3 Extra Sports Latvia	Latvia
@@ -197,6 +198,7 @@ Movistar Liga de Campeones	Spain
 Movistar Liga de Campeones 2	Spain
 MyTV Vietnam	Vietnam
 MáXimo 360	South Africa
+NBC	USA, Puerto Rico
 NBCSN	USA
 New World Sport3	Benin, Burkina Faso, Burundi, Cameroon, Central African Republic, Chad, Congo DR, Côte d'Ivoire, Gabon, Guinea, Guinea-Bissau, Madagascar, Mali, Mauritania, Mauritius, Rwanda, Senegal, Seychelles, Togo
 Nova Sport 1 CZ	Czech Republic
@@ -260,6 +262,7 @@ Sky Sport 257	Italy, San Marino
 Sky Sport 258	Italy, San Marino
 Sky Sport 259	Italy, San Marino
 Sky Sport 3/HD	Germany, Austria
+Sky Sport 4/HD	Germany, Austria
 Sky Sport 6 NZ	Cocos Islands, Fiji, Kiribati, Marshall Islands, Nauru, New Zealand, Niue, Palau, Samoa, Solomon Islands, Tonga, Tuvalu, Vanuatu
 Sky Sport 9 NZ	Cocos Islands, Fiji, Kiribati, Marshall Islands, Nauru, New Zealand, Niue, Palau, Samoa, Solomon Islands, Tonga, Tuvalu, Vanuatu
 Sky Sport Select	Cocos Islands, Fiji, Kiribati, Marshall Islands, Nauru, New Zealand, Niue, Palau, Samoa, Solomon Islands, Tonga, Tuvalu, Vanuatu
@@ -279,6 +282,7 @@ Sport TV3	Portugal
 Sport TV4	Portugal
 Sport TV5	Portugal
 Sport.TV África	Angola, Cape Verde Islands, Mozambique
+Sport1 Lithuania	Lithuania
 SportKlub 5 Slovenia	Slovenia
 Sportbox.ru	Russia
 Sportdigital FUSSBALL 2	Germany, Austria, Switzerland
@@ -377,6 +381,7 @@ Ziggo Sport 3	Netherlands
 Ziggo Sport 5	Netherlands
 Zoʻr TV	Uzbekistan
 beIN 4K Arabia	Algeria, Bahrain, Chad, Djibouti, Egypt, Iraq, Jordan, Kuwait, Lebanon, Libya, Mauritania, Morocco, Oman, Palestine, Qatar, Saudi Arabia, Somalia, South Sudan, Sudan, Syria, Tunisia, United Arab Emirates, Yemen
+beIN SPORTS 3 Australia	Australia
 beIN SPORTS MAX Hong Kong	Hong Kong
 beIN SPORTS MAX Indonesia	Indonesia
 beIN SPORTS MAX Malaysia	Malaysia
@@ -384,6 +389,8 @@ beIN SPORTS MAX Philippines	Philippines
 beIN SPORTS MAX Singapore	Singapore
 beIN SPORTS MAX Thailand	Brunei Darussalam, Cambodia, Laos, Thailand
 beIN SPORTS USA	USA
+beIN SPORTS XTRA	USA, Canada
+beIN SPORTS XTRA en Español	USA, Canada
 beIN SPORTS en Espanol	Canada
 beIN SPORTS en Español	USA
 beIN Sports 1 Hong Kong	Hong Kong
@@ -401,6 +408,8 @@ beIN Sports 3 Philippines	Philippines
 beIN Sports 3 Singapore	Singapore
 beIN Sports 3 Thailand	Brunei Darussalam, Cambodia, Laos, Thailand
 beIN Sports Canada	Canada
+beIN Sports MAX 7	France
+beIN Sports MAX 9	France
 beIN Sports Malaysia	Malaysia
 beIN Sports Singapore	Singapore
 izzi	Mexico
