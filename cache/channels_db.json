@@ -15331,5 +15331,58 @@
   "status": "unmatched",
   "sat": [],
   "checked": "2026-11-29T20:54:58.871841+00:00"
+ },
+ "ZDF": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "13.0E",
+    "satellite": "Hot Bird 13F",
+    "frequency": 11861,
+    "polarization": "H",
+    "symbol_rate": 29900,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "ZDF HD",
+    "kos_id": "Kabelio ZDF",
+    "country": "Germany",
+    "package": "KABELIO.CH",
+    "encryption": "Panaccess",
+    "free": false,
+    "satellite_ar": "هوت بيرد"
+   },
+   {
+    "position": "19.2E",
+    "satellite": "Astra 1P",
+    "frequency": 11361,
+    "polarization": "H",
+    "symbol_rate": 22000,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "ZDF HD",
+    "kos_id": "ZDF HD",
+    "country": "Germany",
+    "package": "ZDF Vision",
+    "encryption": "Clear",
+    "free": true,
+    "satellite_ar": "أسترا 19.2"
+   }
+  ],
+  "checked": "2026-11-30T08:31:14.923619+00:00"
+ },
+ "TSN4": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-11-30T08:32:00.005290+00:00"
+ },
+ "ESPN 3 Netherlands": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-11-30T08:34:59.985039+00:00"
+ },
+ "ESPN 3": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-11-30T08:34:59.985618+00:00"
  }
 }
