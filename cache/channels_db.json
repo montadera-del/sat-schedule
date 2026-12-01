@@ -15384,5 +15384,331 @@
   "status": "unmatched",
   "sat": [],
   "checked": "2026-11-30T08:34:59.985618+00:00"
+ },
+ "Fubo Sports Network 2 Canada": {
+  "status": "online",
+  "sat": [],
+  "checked": "2026-12-01T02:14:24.029803+00:00"
+ },
+ "SuperSport Kosova 2": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "16.0E",
+    "satellite": "Eutelsat 16D",
+    "frequency": 10845,
+    "polarization": "H",
+    "symbol_rate": 30000,
+    "fec": "3/5",
+    "standard": "DVB-S2",
+    "name": "SuperSport HD-2",
+    "kos_id": "SS-2 HD",
+    "country": "Albania",
+    "package": "Digit Alb",
+    "encryption": "Conax",
+    "free": false,
+    "satellite_ar": "يوتل 16"
+   }
+  ],
+  "checked": "2026-12-01T02:14:24.031787+00:00"
+ },
+ "Sporttv": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-01T02:14:38.847377+00:00"
+ },
+ "Macau Cable TV 35 Sports": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-01T02:14:38.848013+00:00"
+ },
+ "112 mio Sports 2": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-01T02:14:38.848334+00:00"
+ },
+ "Gaora Sports": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-01T02:14:53.928047+00:00"
+ },
+ "113 mio Sports 3": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-01T02:14:53.928986+00:00"
+ },
+ "True Premier Football HD 5": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-01T02:14:53.929332+00:00"
+ },
+ "Macau Cable TV 34 Football": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-01T02:14:53.928414+00:00"
+ },
+ "Fubo Sports Network 3 Canada": {
+  "status": "online",
+  "sat": [],
+  "checked": "2026-12-01T02:15:23.965153+00:00"
+ },
+ "Sky Sport 4 NZ": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-01T02:15:23.965305+00:00"
+ },
+ "Viaplay 3 Urheilu": {
+  "status": "online",
+  "sat": [],
+  "checked": "2026-12-01T02:15:38.954794+00:00"
+ },
+ "Sky Sport 5 NZ": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-01T02:15:38.954176+00:00"
+ },
+ "Arena Sport 4 Slovenia": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "16.0E",
+    "satellite": "Eutelsat 16D",
+    "frequency": 11366,
+    "polarization": "V",
+    "symbol_rate": 30000,
+    "fec": "3/4",
+    "standard": "DVB-S2",
+    "name": "Arena Sport 4 HD",
+    "kos_id": "Arena Sport 4 HD",
+    "country": "Croatia",
+    "package": "Total TV",
+    "encryption": "Irdeto 2 / VideoGuard",
+    "free": false,
+    "satellite_ar": "يوتل 16"
+   },
+   {
+    "position": "16.0E",
+    "satellite": "Eutelsat 16D",
+    "frequency": 11554,
+    "polarization": "V",
+    "symbol_rate": 30000,
+    "fec": "5/6",
+    "standard": "DVB-S2",
+    "name": "Arena Sport 4 HD",
+    "kos_id": "Arena Sport 4 HD",
+    "country": "Croatia",
+    "package": "Total TV",
+    "encryption": "Conax / Irdeto 2 / Nagravision 3 / VideoGuard",
+    "free": false,
+    "satellite_ar": "يوتل 16"
+   },
+   {
+    "position": "23.5E",
+    "satellite": "Astra 3C",
+    "frequency": 12460,
+    "polarization": "H",
+    "symbol_rate": 30000,
+    "fec": "3/4",
+    "standard": "DVB-S2",
+    "name": "Arena Sport 4 HD",
+    "kos_id": "Arena Sport 4 HD",
+    "country": "Croatia",
+    "package": "M:Sat TV",
+    "encryption": "Conax / Nagravision 3",
+    "free": false,
+    "satellite_ar": "أسترا 23.5"
+   }
+  ],
+  "checked": "2026-12-01T02:15:38.954934+00:00"
+ },
+ "Sky Sport 3 NZ": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-01T02:15:54.037304+00:00"
+ },
+ "SuperSport Kosova 1": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "16.0E",
+    "satellite": "Eutelsat 16D",
+    "frequency": 10845,
+    "polarization": "H",
+    "symbol_rate": 30000,
+    "fec": "3/5",
+    "standard": "DVB-S2",
+    "name": "SuperSport HD-1",
+    "kos_id": "SS-1 HD",
+    "country": "Albania",
+    "package": "Digit Alb",
+    "encryption": "Conax",
+    "free": false,
+    "satellite_ar": "يوتل 16"
+   },
+   {
+    "position": "39.0E",
+    "satellite": "Hellas Sat 4",
+    "frequency": 10930,
+    "polarization": "H",
+    "symbol_rate": 30000,
+    "fec": "5/6",
+    "standard": "DVB-S2",
+    "name": "SuperSport HD-1",
+    "kos_id": "SS1-HD",
+    "country": "Albania",
+    "package": "Tring Digital",
+    "encryption": "Conax",
+    "free": false,
+    "satellite_ar": "هيلاس سات"
+   }
+  ],
+  "checked": "2026-12-01T02:15:54.037911+00:00"
+ },
+ "Supersport 7 Digitalb": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-01T02:16:08.884949+00:00"
+ },
+ "SuperSport Kosova 7": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-01T02:16:08.885331+00:00"
+ },
+ "SuperSport 6 Digitalb": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-01T02:16:54.034212+00:00"
+ },
+ "SuperSport Kosova 6": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-01T02:16:54.034767+00:00"
+ },
+ "Sky Sport UHD": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "19.2E",
+    "satellite": "Astra 1P",
+    "frequency": 11798,
+    "polarization": "H",
+    "symbol_rate": 27500,
+    "fec": "9/10",
+    "standard": "DVB-S2",
+    "name": "Sky Sport UHD",
+    "kos_id": "Sky Sport UHD",
+    "country": "Germany",
+    "package": "Sky Deutschland",
+    "encryption": "VideoGuard",
+    "free": false,
+    "satellite_ar": "أسترا 19.2"
+   }
+  ],
+  "checked": "2026-12-01T02:18:08.954392+00:00"
+ },
+ "Nova Sports Start": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-01T02:20:08.887774+00:00"
+ },
+ "Medeniyyet TV": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-01T02:21:38.936455+00:00"
+ },
+ "Nova Sports 6": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-01T02:22:38.857645+00:00"
+ },
+ "Novasports Extra 2": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "9.0E",
+    "satellite": "Eutelsat 9B",
+    "frequency": 12475,
+    "polarization": "H",
+    "symbol_rate": 27500,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "Novasports Extra 2 HD",
+    "kos_id": "Novasportsextra2HD",
+    "country": "Greece",
+    "package": "Cosmote",
+    "encryption": "VideoGuard",
+    "free": false,
+    "satellite_ar": "يوتل 9"
+   },
+   {
+    "position": "13.0E",
+    "satellite": "Hot Bird 13F",
+    "frequency": 11804,
+    "polarization": "V",
+    "symbol_rate": 30000,
+    "fec": "5/6",
+    "standard": "DVB-S2",
+    "name": "Novasports Extra 2 HD",
+    "kos_id": "Novasportsextra2HD",
+    "country": "Greece",
+    "package": "Nova",
+    "encryption": "Irdeto 2",
+    "free": false,
+    "satellite_ar": "هوت بيرد"
+   }
+  ],
+  "checked": "2026-12-01T02:23:08.906071+00:00"
+ },
+ "Kanal 1 Xtra": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "23.5E",
+    "satellite": "Astra 3C",
+    "frequency": 11973,
+    "polarization": "V",
+    "symbol_rate": 29900,
+    "fec": "3/4",
+    "standard": "DVB-S2",
+    "name": "Kanal 1 Xtra",
+    "kos_id": "Kanal1 Xtra",
+    "country": "Slovakia",
+    "package": "Canal+ Czechia Slovakia",
+    "encryption": "Conax / Irdeto 2 / Nagravision 3 / Viaccess 5.0",
+    "free": false,
+    "satellite_ar": "أسترا 23.5"
+   }
+  ],
+  "checked": "2026-12-01T02:25:08.846360+00:00"
+ },
+ "SportVot": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-01T02:25:08.847258+00:00"
+ },
+ "Bold+": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-01T02:25:08.846912+00:00"
+ },
+ "beIN Sports Connect Thailand": {
+  "status": "online",
+  "sat": [],
+  "checked": "2026-12-01T02:26:08.902530+00:00"
+ },
+ "Sport TV6": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-01T02:28:38.945390+00:00"
+ },
+ "Kanal 1 Sport": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-01T02:30:08.922014+00:00"
+ },
+ "beIN Sports 1 Australia": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-01T02:31:38.818416+00:00"
  }
 }
