@@ -811,11 +811,10 @@
     "country": "Austria",
     "package": "Sky Deutschland",
     "encryption": "VideoGuard",
-    "free": false,
-    "satellite_ar": "أسترا 19.2"
+    "free": false
    }
   ],
-  "checked": "2026-11-24T18:42:53.695168+00:00"
+  "checked": "2026-12-04T08:23:23.714957+00:00"
  },
  "Sky Sport Austria 2": {
   "status": "sat",
@@ -2411,7 +2410,7 @@
     "satellite_ar": "ثور"
    }
   ],
-  "checked": "2026-11-24T18:48:00.775512+00:00"
+  "checked": "2026-12-04T08:04:23.714659+00:00"
  },
  "Viaplay Sport": {
   "status": "online",
@@ -3049,7 +3048,7 @@
     "satellite_ar": "هيلاس سات"
    }
   ],
-  "checked": "2026-11-24T18:50:05.285755+00:00"
+  "checked": "2026-12-04T08:21:23.769476+00:00"
  },
  "TNT Sports 9": {
   "status": "sat",
@@ -3814,7 +3813,7 @@
     "satellite_ar": "SES-6"
    }
   ],
-  "checked": "2026-11-24T18:52:44.878261+00:00"
+  "checked": "2026-12-04T08:15:53.739451+00:00"
  },
  "Play Sports 5": {
   "status": "online",
@@ -4251,7 +4250,7 @@
     "satellite_ar": "أسترا 23.5"
    }
   ],
-  "checked": "2026-11-24T18:54:13.004649+00:00"
+  "checked": "2026-12-04T08:14:53.734876+00:00"
  },
  "Prima Sport 4": {
   "status": "sat",
@@ -4518,7 +4517,7 @@
     "satellite_ar": "ثور"
    }
   ],
-  "checked": "2026-11-24T18:55:38.686426+00:00"
+  "checked": "2026-12-04T08:04:08.766459+00:00"
  },
  "Migu": {
   "status": "unmatched",
@@ -4558,7 +4557,7 @@
  "HOY TV": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T18:58:05.698922+00:00"
+  "checked": "2026-12-04T08:00:38.512231+00:00"
  },
  "K-Vision": {
   "status": "unmatched",
@@ -4794,7 +4793,7 @@
  "Sportklub 3 Slovenia": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T18:58:57.494357+00:00"
+  "checked": "2026-12-04T08:00:23.573715+00:00"
  },
  "Astro Arena Bola": {
   "status": "unmatched",
@@ -4804,7 +4803,7 @@
  "Sportklub 3 Croatia": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T18:59:04.761399+00:00"
+  "checked": "2026-12-04T08:00:23.572935+00:00"
  },
  "Astro Grandstand": {
   "status": "unmatched",
@@ -4824,7 +4823,7 @@
  "ESPN4 Argentina": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T18:59:15.592798+00:00"
+  "checked": "2026-12-04T08:16:23.733354+00:00"
  },
  "ESPN 4 Sur": {
   "status": "unmatched",
@@ -4859,12 +4858,12 @@
  "SportKlub 5 Slovenia": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T18:59:27.754130+00:00"
+  "checked": "2026-12-04T08:07:38.751264+00:00"
  },
  "DAZN2 Germany": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T18:59:35.180473+00:00"
+  "checked": "2026-12-04T08:02:53.769300+00:00"
  },
  "Canal+ Sport": {
   "status": "unmatched",
@@ -4904,7 +4903,7 @@
  "ESPN2 Norte": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T18:59:52.725960+00:00"
+  "checked": "2026-12-04T08:11:53.688470+00:00"
  },
  "New World Sport3": {
   "status": "unmatched",
@@ -5211,7 +5210,7 @@
  "Talksport 2 Radio UK": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:01:38.639507+00:00"
+  "checked": "2026-12-04T08:16:08.724282+00:00"
  },
  "TUDN USA": {
   "status": "unmatched",
@@ -5251,12 +5250,12 @@
  "Fox Sports Argentina": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:01:58.554113+00:00"
+  "checked": "2026-12-04T08:14:23.753314+00:00"
  },
  "Fast Sports": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:02:02.222148+00:00"
+  "checked": "2026-12-04T08:00:38.510992+00:00"
  },
  "CBC Sport Azerbaijan": {
   "status": "unmatched",
@@ -5414,7 +5413,7 @@
  "Nova Sport 6 CZ": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:02:34.298217+00:00"
+  "checked": "2026-12-04T08:04:23.714156+00:00"
  },
  "TV3 Sport": {
   "status": "unmatched",
@@ -5457,7 +5456,7 @@
     "satellite_ar": "أسترا 4.8"
    }
   ],
-  "checked": "2026-11-24T19:02:38.251099+00:00"
+  "checked": "2026-12-04T08:00:53.560858+00:00"
  },
  "Silk Universal": {
   "status": "unmatched",
@@ -5504,7 +5503,7 @@
  "Virgin Media Two": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:02:55.775727+00:00"
+  "checked": "2026-12-04T08:14:23.753845+00:00"
  },
  "5Sport": {
   "status": "sat",
@@ -5546,7 +5545,7 @@
  "ART Sport 1": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:03:04.315230+00:00"
+  "checked": "2026-12-04T08:13:53.755451+00:00"
  },
  "Blue Sport 8 Live": {
   "status": "unmatched",
@@ -5586,7 +5585,7 @@
  "Ziggo Sport 3": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:03:25.159165+00:00"
+  "checked": "2026-12-04T08:15:53.740033+00:00"
  },
  "SuperSport Football Plus Nigeria": {
   "status": "unmatched",
@@ -5596,7 +5595,7 @@
  "TV2 Sport": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:03:32.048471+00:00"
+  "checked": "2026-12-04T08:00:23.573489+00:00"
  },
  "beIN Sports 1 Philippines": {
   "status": "unmatched",
@@ -5891,7 +5890,7 @@
  "ON Sports News": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:05:01.862468+00:00"
+  "checked": "2026-12-04T08:05:38.799566+00:00"
  },
  "MyTV Vietnam": {
   "status": "unmatched",
@@ -6104,7 +6103,7 @@
  "ESPN 6 Norte": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:06:06.383358+00:00"
+  "checked": "2026-12-04T08:12:38.692607+00:00"
  },
  "New World Sport 5": {
   "status": "unmatched",
@@ -6114,7 +6113,7 @@
  "ESPN6 Sur": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:06:09.651708+00:00"
+  "checked": "2026-12-04T08:12:38.692780+00:00"
  },
  "Arena Sport 8 Croatia": {
   "status": "sat",
@@ -6200,7 +6199,7 @@
  "ART Sport 6": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:06:21.174187+00:00"
+  "checked": "2026-12-04T08:09:08.724886+00:00"
  },
  "Blue Sport 3 Live": {
   "status": "unmatched",
@@ -6288,7 +6287,7 @@
  "TalkSport Radio UK": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:06:45.919126+00:00"
+  "checked": "2026-12-04T08:02:38.748494+00:00"
  },
  "BBC Radio 5 Live": {
   "status": "unmatched",
@@ -6371,7 +6370,7 @@
  "ART Sport 3": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:07:09.332433+00:00"
+  "checked": "2026-12-04T08:02:53.769889+00:00"
  },
  "Blue Sport 1 Live": {
   "status": "unmatched",
@@ -6386,7 +6385,7 @@
  "Ziggo Sport 5": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:07:14.586005+00:00"
+  "checked": "2026-12-04T08:16:08.724865+00:00"
  },
  "Digi Sport 3 Romania": {
   "status": "sat",
@@ -6443,7 +6442,7 @@
  "ESPN7 Sur": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:07:32.571954+00:00"
+  "checked": "2026-12-04T08:12:53.699000+00:00"
  },
  "Arena Sport 7 Croatia": {
   "status": "sat",
@@ -7071,7 +7070,7 @@
  "Nova Sport 3 CZ": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:09:28.339836+00:00"
+  "checked": "2026-12-04T08:04:08.766188+00:00"
  },
  "TV3+ HD": {
   "status": "unmatched",
@@ -7730,7 +7729,8 @@
     "country": "Greece",
     "package": "DIGEA",
     "encryption": "BISS",
-    "free": false
+    "free": false,
+    "satellite_ar": "هيلاس سات"
    }
   ],
   "checked": "2026-12-03T07:50:36.217055+00:00"
@@ -7829,7 +7829,7 @@
     "satellite_ar": "أسترا 23.5"
    }
   ],
-  "checked": "2026-11-24T19:39:18.666165+00:00"
+  "checked": "2026-12-04T08:01:33.357444+00:00"
  },
  "CANAL+ Austria": {
   "status": "unmatched",
@@ -8180,8 +8180,7 @@
     "country": "Qatar",
     "package": "beIN SPORTS",
     "encryption": "Irdeto 2 / VideoGuard",
-    "free": false,
-    "satellite_ar": "بدر / سهيل سات"
+    "free": false
    },
    {
     "position": "7.0W",
@@ -8196,11 +8195,10 @@
     "country": "Qatar",
     "package": "beIN",
     "encryption": "Irdeto 2 / VideoGuard",
-    "free": false,
-    "satellite_ar": "نايل سات"
+    "free": false
    }
   ],
-  "checked": "2026-11-24T19:49:49.002671+00:00"
+  "checked": "2026-12-04T08:23:23.714371+00:00"
  },
  "beIN Sports Arabia 6 HD": {
   "status": "sat",
@@ -8632,7 +8630,7 @@
  "Sport 2 CZ/SK": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:51:25.712605+00:00"
+  "checked": "2026-12-04T08:19:08.727327+00:00"
  },
  "Sky Sport 3/HD": {
   "status": "unmatched",
@@ -8833,7 +8831,7 @@
     "satellite_ar": "يوتل 8 غرب"
    }
   ],
-  "checked": "2026-11-24T19:51:47.183532+00:00"
+  "checked": "2026-12-04T08:20:08.778670+00:00"
  },
  "VRT MAX": {
   "status": "unmatched",
@@ -8860,7 +8858,7 @@
     "satellite_ar": "هوت بيرد"
    }
   ],
-  "checked": "2026-11-24T19:51:45.843949+00:00"
+  "checked": "2026-12-04T08:20:23.749446+00:00"
  },
  "Sky Sport 5/HD": {
   "status": "sat",
@@ -9027,7 +9025,7 @@
  "Celtic Player": {
   "status": "online",
   "sat": [],
-  "checked": "2026-11-24T19:52:15.740647+00:00"
+  "checked": "2026-12-04T08:18:53.751511+00:00"
  },
  "TNT Sports 3": {
   "status": "sat",
@@ -9059,7 +9057,7 @@
  "M4 Sports": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:52:25.866005+00:00"
+  "checked": "2026-12-04T08:22:08.721843+00:00"
  },
  "ŠTV 1": {
   "status": "unmatched",
@@ -9171,7 +9169,7 @@
  "JOJ play": {
   "status": "online",
   "sat": [],
-  "checked": "2026-11-24T19:53:25.830211+00:00"
+  "checked": "2026-12-04T08:21:08.754851+00:00"
  },
  "Sport 1 CZ": {
   "status": "sat",
@@ -9306,7 +9304,7 @@
     "satellite_ar": "ثور"
    }
   ],
-  "checked": "2026-11-24T19:53:25.830211+00:00"
+  "checked": "2026-12-04T08:21:08.754392+00:00"
  },
  "Claro Sports": {
   "status": "unmatched",
@@ -9648,7 +9646,7 @@
     "satellite_ar": "أسترا 19.2"
    }
   ],
-  "checked": "2026-11-24T19:55:16.070357+00:00"
+  "checked": "2026-12-04T08:21:23.768943+00:00"
  },
  "Arena Sport 9 Serbia": {
   "status": "sat",
@@ -9743,12 +9741,12 @@
  "Canal GOAT": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T21:23:03.247729+00:00"
+  "checked": "2026-12-04T08:00:38.511798+00:00"
  },
  "Xsports": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T21:23:18.273775+00:00"
+  "checked": "2026-12-04T08:00:53.560593+00:00"
  },
  "S Sport+": {
   "status": "unmatched",
@@ -11301,7 +11299,7 @@
     "satellite_ar": "نايل سات"
    }
   ],
-  "checked": "2026-11-24T21:25:48.362921+00:00"
+  "checked": "2026-12-04T08:04:23.713557+00:00"
  },
  "Sky Sports Football": {
   "status": "sat",
@@ -12191,7 +12189,7 @@
  "Sport.TV África": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T21:32:03.288559+00:00"
+  "checked": "2026-12-04T08:06:53.760481+00:00"
  },
  "Eleven Sports 1 Poland": {
   "status": "sat",
@@ -12347,7 +12345,7 @@
     "satellite_ar": "Eutelsat 3B"
    }
   ],
-  "checked": "2026-11-25T08:53:00.944114+00:00"
+  "checked": "2026-12-04T08:01:23.533787+00:00"
  },
  "Sporty TV App": {
   "status": "online",
@@ -12400,7 +12398,7 @@
  "RTNB TV": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-25T08:53:01.511271+00:00"
+  "checked": "2026-12-04T08:01:23.533940+00:00"
  },
  "YTV": {
   "status": "sat",
@@ -12438,7 +12436,7 @@
     "satellite_ar": "إنتل 68.5"
    }
   ],
-  "checked": "2026-11-25T08:53:00.943883+00:00"
+  "checked": "2026-12-04T08:01:23.533597+00:00"
  },
  "Télé Congo": {
   "status": "sat",
@@ -12508,7 +12506,7 @@
     "satellite_ar": "يوتل 8 غرب"
    }
   ],
-  "checked": "2026-11-25T08:53:02.925699+00:00"
+  "checked": "2026-12-04T08:01:24.724779+00:00"
  },
  "CCTV-5 Sports": {
   "status": "unmatched",
@@ -12535,32 +12533,32 @@
     "satellite_ar": "SES 4"
    }
   ],
-  "checked": "2026-11-25T08:53:03.585569+00:00"
+  "checked": "2026-12-04T08:01:25.344726+00:00"
  },
  "Tele Centrafrique": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-25T08:53:02.116807+00:00"
+  "checked": "2026-12-04T08:01:24.347475+00:00"
  },
  "RTC": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-25T08:53:01.720343+00:00"
+  "checked": "2026-12-04T08:01:23.928610+00:00"
  },
  "Gabon 1ère": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-25T08:53:04.742587+00:00"
+  "checked": "2026-12-04T08:01:26.540382+00:00"
  },
  "GRTS Gambia": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-25T08:53:05.116618+00:00"
+  "checked": "2026-12-04T08:01:26.976012+00:00"
  },
  "Benin TV": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-25T08:53:00.943705+00:00"
+  "checked": "2026-12-04T08:01:23.533474+00:00"
  },
  "RTG": {
   "status": "sat",
@@ -12582,7 +12580,7 @@
     "satellite_ar": "Amos 17"
    }
   ],
-  "checked": "2026-11-25T08:53:06.149756+00:00"
+  "checked": "2026-12-04T08:01:27.759829+00:00"
  },
  "RTNC": {
   "status": "sat",
@@ -12620,27 +12618,27 @@
     "satellite_ar": "Eutelsat 10B"
    }
   ],
-  "checked": "2026-11-25T08:53:03.118750+00:00"
+  "checked": "2026-12-04T08:01:24.948140+00:00"
  },
  "TPA": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-25T08:53:00.943446+00:00"
+  "checked": "2026-12-04T08:01:23.532100+00:00"
  },
  "EBC": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-25T08:53:04.391328+00:00"
+  "checked": "2026-12-04T08:01:26.139285+00:00"
  },
  "CIS TV": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-25T08:53:03.969097+00:00"
+  "checked": "2026-12-04T08:01:25.930180+00:00"
  },
  "MATV": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-25T08:53:06.724799+00:00"
+  "checked": "2026-12-04T08:01:29.361397+00:00"
  },
  "TV Miramar": {
   "status": "sat",
@@ -12662,27 +12660,27 @@
     "satellite_ar": "Eutelsat 3B"
    }
   ],
-  "checked": "2026-11-25T08:53:08.363484+00:00"
+  "checked": "2026-12-04T08:01:30.965508+00:00"
  },
  "K24 TV": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-25T08:53:06.363950+00:00"
+  "checked": "2026-12-04T08:01:28.930656+00:00"
  },
  "MBC 11": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-25T08:53:07.561337+00:00"
+  "checked": "2026-12-04T08:01:30.243170+00:00"
  },
  "GTV Sports+": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-25T08:53:05.514001+00:00"
+  "checked": "2026-12-04T08:01:27.346083+00:00"
  },
  "ORTM Mali": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-25T08:53:07.345449+00:00"
+  "checked": "2026-12-04T08:01:29.916627+00:00"
  },
  "NTA Sports 24": {
   "status": "sat",
@@ -12704,22 +12702,22 @@
     "satellite_ar": "Eutelsat 3B"
    }
   ],
-  "checked": "2026-11-25T08:53:09.518847+00:00"
+  "checked": "2026-12-04T08:01:32.149756+00:00"
  },
  "RTV Rwanda": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-25T08:53:09.933938+00:00"
+  "checked": "2026-12-04T08:01:32.564624+00:00"
  },
  "SBC+": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-25T08:53:10.774261+00:00"
+  "checked": "2026-12-04T08:01:33.703302+00:00"
  },
  "SBC 3": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-25T08:53:11.163926+00:00"
+  "checked": "2026-12-04T08:01:34.104857+00:00"
  },
  "TVM": {
   "status": "sat",
@@ -12757,7 +12755,7 @@
     "satellite_ar": "Eutelsat 3B"
    }
   ],
-  "checked": "2026-11-25T08:53:07.960334+00:00"
+  "checked": "2026-12-04T08:01:30.501498+00:00"
  },
  "223 Hub Premier 3": {
   "status": "unmatched",
@@ -12772,7 +12770,7 @@
  "One Africa TV": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-25T08:53:08.762304+00:00"
+  "checked": "2026-12-04T08:01:31.383288+00:00"
  },
  "Télé Sahel": {
   "status": "sat",
@@ -12810,12 +12808,12 @@
     "satellite_ar": "بدر / سهيل سات"
    }
   ],
-  "checked": "2026-11-25T08:53:09.118560+00:00"
+  "checked": "2026-12-04T08:01:31.744532+00:00"
  },
  "Eswatini TV": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-25T08:53:13.150335+00:00"
+  "checked": "2026-12-04T08:01:34.954761+00:00"
  },
  "SABC Plus": {
   "status": "unmatched",
@@ -12830,12 +12828,12 @@
  "KC2 Rwanda": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-25T08:53:10.361864+00:00"
+  "checked": "2026-12-04T08:01:32.939230+00:00"
  },
  "ZNBC TV1 Zambia": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-25T08:53:13.947197+00:00"
+  "checked": "2026-12-04T08:01:35.922282+00:00"
  },
  "UTV": {
   "status": "sat",
@@ -12905,7 +12903,7 @@
     "satellite_ar": "Telstar 12 Vantage"
    }
   ],
-  "checked": "2026-11-25T08:53:13.561452+00:00"
+  "checked": "2026-12-04T08:01:35.346573+00:00"
  },
  "623 Now Premier League 3": {
   "status": "online",
@@ -13060,7 +13058,7 @@
  "DAZN4 Spain": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-25T08:53:33.788048+00:00"
+  "checked": "2026-12-04T08:01:53.731627+00:00"
  },
  "224 Hub Premier 4": {
   "status": "unmatched",
@@ -13124,7 +13122,7 @@
  "SuperSport Events": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-25T08:53:34.539097+00:00"
+  "checked": "2026-12-04T08:21:38.752880+00:00"
  },
  "Canal+ Sport 7": {
   "status": "unmatched",
@@ -13211,7 +13209,7 @@
  "DAZN2 Spain": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-25T22:02:18.102957+00:00"
+  "checked": "2026-12-04T08:01:34.510644+00:00"
  },
  "DIRECTV Sports Chile": {
   "status": "unmatched",
@@ -13226,7 +13224,7 @@
  "Startimes Sports Premium": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-25T22:02:48.060939+00:00"
+  "checked": "2026-12-04T08:00:23.572537+00:00"
  },
  "DIRECTV Sports Venezuela": {
   "status": "unmatched",
@@ -13336,7 +13334,7 @@
     "satellite_ar": "أسترا 23.5"
    }
   ],
-  "checked": "2026-11-26T08:26:50.759060+00:00"
+  "checked": "2026-12-04T08:12:08.683068+00:00"
  },
  "Sport 6": {
   "status": "sat",
@@ -13358,22 +13356,22 @@
     "satellite_ar": "Hispasat 30W-5"
    }
   ],
-  "checked": "2026-11-26T08:26:50.763139+00:00"
+  "checked": "2026-12-04T08:04:38.717214+00:00"
  },
  "ESPN3 Mexico": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-26T08:26:50.762003+00:00"
+  "checked": "2026-12-04T08:07:08.694418+00:00"
  },
  "ESPN Extra": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-26T08:26:50.761713+00:00"
+  "checked": "2026-12-04T08:07:08.694229+00:00"
  },
  "Watch ESPN Netherlands": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-26T08:26:50.761408+00:00"
+  "checked": "2026-12-04T08:07:08.693980+00:00"
  },
  "Nova Sports 2": {
   "status": "sat",
@@ -13411,17 +13409,17 @@
     "satellite_ar": "هوت بيرد"
    }
   ],
-  "checked": "2026-11-26T08:26:50.762304+00:00"
+  "checked": "2026-12-04T08:01:38.755378+00:00"
  },
  "ESPN2 Mexico": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-26T08:27:05.745206+00:00"
+  "checked": "2026-12-04T08:11:53.687846+00:00"
  },
  "Setanta Sports 2": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-26T08:27:05.745603+00:00"
+  "checked": "2026-12-04T08:00:53.559975+00:00"
  },
  "ESPN 2 Netherlands": {
   "status": "sat",
@@ -13443,67 +13441,67 @@
     "satellite_ar": "أسترا 23.5"
    }
   ],
-  "checked": "2026-11-26T08:27:20.731223+00:00"
+  "checked": "2026-12-04T08:07:08.693420+00:00"
  },
  "Star Sports 3 Asia": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-26T21:39:50.892755+00:00"
+  "checked": "2026-12-04T08:02:08.750822+00:00"
  },
  "Setanta Sports 1": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-26T21:39:50.890338+00:00"
+  "checked": "2026-12-04T08:02:08.750014+00:00"
  },
  "Idman TV": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-26T21:39:50.892447+00:00"
+  "checked": "2026-12-04T08:02:08.750486+00:00"
  },
  "Max": {
   "status": "online",
   "sat": [],
-  "checked": "2026-11-26T21:40:05.893716+00:00"
+  "checked": "2026-12-04T08:01:23.532971+00:00"
  },
  "Disney+ Premium Turkey": {
   "status": "online",
   "sat": [],
-  "checked": "2026-11-26T21:40:20.903626+00:00"
+  "checked": "2026-12-04T08:00:24.040581+00:00"
  },
  "One Sport": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-26T21:40:20.903048+00:00"
+  "checked": "2026-12-04T08:00:23.573163+00:00"
  },
  "Canal+ Sport 4 Afrique": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-26T21:40:35.912294+00:00"
+  "checked": "2026-12-04T08:02:08.751040+00:00"
  },
  "Canal+ Sport 3 Afrique": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-26T21:40:50.883751+00:00"
+  "checked": "2026-12-04T08:02:23.785219+00:00"
  },
  "TV4 Fotball": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-26T21:41:05.868757+00:00"
+  "checked": "2026-12-04T08:03:38.721247+00:00"
  },
  "Unite8 Sports 1": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-26T21:41:20.884555+00:00"
+  "checked": "2026-12-04T08:03:53.752664+00:00"
  },
  "ONE2": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-26T21:41:20.885478+00:00"
+  "checked": "2026-12-04T08:03:38.720701+00:00"
  },
  "Unite8 Sports 1 HD": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-26T21:41:20.884992+00:00"
+  "checked": "2026-12-04T08:03:53.753269+00:00"
  },
  "Sky Sport Bundesliga 1": {
   "status": "sat",
@@ -13525,7 +13523,7 @@
     "satellite_ar": "أسترا 19.2"
    }
   ],
-  "checked": "2026-11-26T21:41:35.896028+00:00"
+  "checked": "2026-12-04T08:04:08.764819+00:00"
  },
  "Sky Sport Bundesliga UHD": {
   "status": "sat",
@@ -13547,12 +13545,12 @@
     "satellite_ar": "أسترا 19.2"
    }
   ],
-  "checked": "2026-11-26T21:41:35.896407+00:00"
+  "checked": "2026-12-04T08:04:08.765495+00:00"
  },
  "Canal+ Sport 1 Afrique": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-26T21:41:35.897206+00:00"
+  "checked": "2026-12-04T08:04:38.716841+00:00"
  },
  "Sky Sport Top Event": {
   "status": "sat",
@@ -13579,7 +13577,7 @@
  "SportyNet": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-26T21:41:35.897676+00:00"
+  "checked": "2026-12-04T08:03:08.780125+00:00"
  },
  "Sky Sport Bundesliga 4": {
   "status": "sat",
@@ -13606,7 +13604,7 @@
  "Startimes Sports Focus": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-26T21:41:50.843276+00:00"
+  "checked": "2026-12-04T08:00:38.512020+00:00"
  },
  "Sky Sport Bundesliga 3": {
   "status": "sat",
@@ -13628,7 +13626,7 @@
     "satellite_ar": "أسترا 19.2"
    }
   ],
-  "checked": "2026-11-26T21:42:05.875482+00:00"
+  "checked": "2026-12-04T08:04:38.716247+00:00"
  },
  "Unite8 Sports 2": {
   "status": "sat",
@@ -13650,22 +13648,22 @@
     "satellite_ar": "إنتل 68.5"
    }
   ],
-  "checked": "2026-11-26T21:42:20.898858+00:00"
+  "checked": "2026-12-04T08:05:08.732621+00:00"
  },
  "Unite8 Sports 2 HD": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-26T21:42:20.899306+00:00"
+  "checked": "2026-12-04T08:05:08.733325+00:00"
  },
  "Star Sports Select HD2": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-26T21:43:20.871980+00:00"
+  "checked": "2026-12-04T08:01:23.532663+00:00"
  },
  "Star Sports Select 2": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-26T21:43:20.872358+00:00"
+  "checked": "2026-12-04T08:01:28.322840+00:00"
  },
  "Eurosport": {
   "status": "sat",
@@ -13703,7 +13701,7 @@
     "satellite_ar": "هيلاس سات"
    }
   ],
-  "checked": "2026-11-26T21:43:35.832262+00:00"
+  "checked": "2026-12-04T08:07:08.694814+00:00"
  },
  "Sportklub 8 Croatia": {
   "status": "unmatched",
@@ -13713,7 +13711,7 @@
  "Startimes Sports Arena": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-26T21:44:50.825265+00:00"
+  "checked": "2026-12-04T08:04:08.765786+00:00"
  },
  "Sky Sport 6/HD": {
   "status": "sat",
@@ -13784,7 +13782,7 @@
  "Canal+ Sport 5 Afrique": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-26T21:46:35.934763+00:00"
+  "checked": "2026-12-04T08:01:53.730464+00:00"
  },
  "ESPN Mexico": {
   "status": "unmatched",
@@ -13838,17 +13836,17 @@
     "satellite_ar": "نايل سات"
    }
   ],
-  "checked": "2026-11-26T21:50:20.823515+00:00"
+  "checked": "2026-12-04T08:06:38.680457+00:00"
  },
  "Vamos 2": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-26T21:52:20.852094+00:00"
+  "checked": "2026-12-04T08:00:38.512424+00:00"
  },
  "Canal+ Sport 4": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-26T21:52:20.852470+00:00"
+  "checked": "2026-12-04T08:08:23.745244+00:00"
  },
  "Canal+ Sport 5": {
   "status": "unmatched",
@@ -13921,7 +13919,7 @@
     "satellite_ar": "هيلاس سات"
    }
   ],
-  "checked": "2026-11-27T07:54:35.313876+00:00"
+  "checked": "2026-12-04T08:00:23.570663+00:00"
  },
  "SuperSport Kosova 3": {
   "status": "sat",
@@ -13959,7 +13957,7 @@
     "satellite_ar": "هيلاس سات"
    }
   ],
-  "checked": "2026-11-27T07:54:35.315637+00:00"
+  "checked": "2026-12-04T08:02:23.785867+00:00"
  },
  "SuperSport 2 Digitalb": {
   "status": "sat",
@@ -14109,7 +14107,7 @@
  "Nova Sport 1 CZ": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-27T07:54:57.092783+00:00"
+  "checked": "2026-12-04T08:06:23.674001+00:00"
  },
  "Go3 Sport 2": {
   "status": "sat",
@@ -14185,7 +14183,7 @@
     "satellite_ar": "ثور"
    }
   ],
-  "checked": "2026-11-27T07:54:57.093774+00:00"
+  "checked": "2026-12-04T08:06:23.674546+00:00"
  },
  "L'Equipe": {
   "status": "sat",
@@ -14250,12 +14248,12 @@
  "ESPN2 Africa": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-27T07:55:27.080869+00:00"
+  "checked": "2026-12-04T08:12:38.691637+00:00"
  },
  "Nova Sport 2 CZ": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-27T07:55:27.081563+00:00"
+  "checked": "2026-12-04T08:06:38.679917+00:00"
  },
  "Nova Sport 2": {
   "status": "sat",
@@ -14293,7 +14291,7 @@
     "satellite_ar": "ثور"
    }
   ],
-  "checked": "2026-11-27T07:55:27.081866+00:00"
+  "checked": "2026-12-04T08:06:38.680771+00:00"
  },
  "ARD Mediathek": {
   "status": "unmatched",
@@ -16052,5 +16050,133 @@
   "status": "unmatched",
   "sat": [],
   "checked": "2026-12-03T07:47:36.175539+00:00"
+ },
+ "SporTV 2": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-04T08:00:38.511564+00:00"
+ },
+ "Abu Dhabi Sports 1": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-04T08:01:08.521364+00:00"
+ },
+ "Triller TV+": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-04T08:01:08.522005+00:00"
+ },
+ "Moji": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-04T08:01:28.541131+00:00"
+ },
+ "TV Nova": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "13.0E",
+    "satellite": "Hot Bird 13F",
+    "frequency": 12635,
+    "polarization": "V",
+    "symbol_rate": 30000,
+    "fec": "5/6",
+    "standard": "DVB-S2",
+    "name": "Nova TV",
+    "kos_id": "NOVA TV",
+    "country": "Bulgaria",
+    "package": "Vivacom",
+    "encryption": "Irdeto 2 / VideoGuard",
+    "free": false,
+    "satellite_ar": "هوت بيرد"
+   },
+   {
+    "position": "16.0E",
+    "satellite": "Eutelsat 16D",
+    "frequency": 12537,
+    "polarization": "V",
+    "symbol_rate": 13917,
+    "fec": "3/4",
+    "standard": "DVB-S2",
+    "name": "Nova TV",
+    "kos_id": "Nova TV",
+    "country": "Bulgaria",
+    "package": "NOVA Broadcasting Group",
+    "encryption": "Clear",
+    "free": true,
+    "satellite_ar": "يوتل 16"
+   }
+  ],
+  "checked": "2026-12-04T08:01:53.731170+00:00"
+ },
+ "Abu Dhabi Sports 2": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "26.0E",
+    "satellite": "Badr 8",
+    "frequency": 11805,
+    "polarization": "H",
+    "symbol_rate": 30000,
+    "fec": "3/4",
+    "standard": "DVB-S2",
+    "name": "Abu Dhabi Sports 2 HD",
+    "kos_id": "AD Sport 2 HD",
+    "country": "Abu Dhabi",
+    "package": "ADMC",
+    "encryption": "Clear",
+    "free": true,
+    "satellite_ar": "بدر / سهيل سات"
+   },
+   {
+    "position": "7.0W",
+    "satellite": "Eutelsat 7 West A",
+    "frequency": 11410,
+    "polarization": "H",
+    "symbol_rate": 30000,
+    "fec": "3/4",
+    "standard": "DVB-S2",
+    "name": "Abu Dhabi Sports 2 HD",
+    "kos_id": "AD Sport 2 HD",
+    "country": "Abu Dhabi",
+    "package": "ADMC",
+    "encryption": "Clear",
+    "free": true,
+    "satellite_ar": "نايل سات"
+   }
+  ],
+  "checked": "2026-12-04T08:08:08.670479+00:00"
+ },
+ "Sharjah Sports": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-04T08:08:08.671086+00:00"
+ },
+ "FOX Sports 3 Argentina": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "40.5W",
+    "satellite": "SES-6",
+    "frequency": 3978,
+    "polarization": "L",
+    "symbol_rate": 23300,
+    "fec": "5/6",
+    "standard": "DVB-S2",
+    "name": "Fox Sports 3 Argentina",
+    "kos_id": "FS3 Argentina",
+    "country": "Argentina",
+    "package": "",
+    "encryption": "PowerVu",
+    "free": false,
+    "satellite_ar": "SES-6"
+   }
+  ],
+  "checked": "2026-12-04T08:12:38.692362+00:00"
+ },
+ "RTBF Auvio Direct": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-04T08:20:23.750028+00:00"
  }
 }
