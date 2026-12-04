@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T11:27:23+03:00",
+ "generated": "2026-12-05T00:22:48+03:00",
  "timezone": "Asia/Baghdad",
  "satellites": [
   {
@@ -10,22 +10,22 @@
   {
    "position": "26.0E",
    "name_ar": "بدر / سهيل سات",
-   "channels": 110
+   "channels": 107
   },
   {
    "position": "13.0E",
    "name_ar": "هوت بيرد",
-   "channels": 132
+   "channels": 138
   },
   {
    "position": "19.2E",
    "name_ar": "أسترا 19.2",
-   "channels": 128
+   "channels": 129
   },
   {
    "position": "16.0E",
    "name_ar": "يوتل 16",
-   "channels": 209
+   "channels": 225
   },
   {
    "position": "42.0E",
@@ -35,7 +35,7 @@
   {
    "position": "39.0E",
    "name_ar": "هيلاس سات",
-   "channels": 157
+   "channels": 166
   },
   {
    "position": "9.0E",
@@ -50,12 +50,12 @@
   {
    "position": "23.5E",
    "name_ar": "أسترا 23.5",
-   "channels": 224
+   "channels": 225
   },
   {
    "position": "8.0W",
    "name_ar": "يوتل 8 غرب",
-   "channels": 77
+   "channels": 75
   },
   {
    "position": "51.5E",
@@ -70,12 +70,12 @@
   {
    "position": "0.8W",
    "name_ar": "ثور",
-   "channels": 134
+   "channels": 135
   },
   {
    "position": "46.0E",
    "name_ar": "أزر سبيس 46",
-   "channels": 27
+   "channels": 28
   },
   {
    "position": "10.0E",
@@ -975,7 +975,7 @@
        "kickoff": "2026-12-04T18:15:00+03:00",
        "time_ar": "6:15 م",
        "venue": "King Abdullah Sports City",
-       "status": "EventScheduled",
+       "status": "EventCompleted",
        "broadcast_on": [
         "Thmanyah",
         "DStv Now"
@@ -1148,7 +1148,7 @@
        "kickoff": "2026-12-04T20:30:00+03:00",
        "time_ar": "8:30 م",
        "venue": "King Saud University Stadium",
-       "status": "EventScheduled",
+       "status": "EventCompleted",
        "broadcast_on": [
         "Thmanyah",
         "DStv Now",
@@ -1299,6 +1299,32 @@
            "encryption": "Irdeto 2 / Nagravision 3",
            "free": false,
            "satellite_ar": "هوت بيرد"
+          }
+         ]
+        },
+        {
+         "name": "Vamos",
+         "countries": [
+          "Spain"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "19.2E",
+           "satellite": "Astra 1P",
+           "frequency": 11156,
+           "polarization": "V",
+           "symbol_rate": 22000,
+           "fec": "5/6",
+           "standard": "DVB-S",
+           "name": "#Vamos",
+           "kos_id": "M+ VAMOS",
+           "country": "Spain",
+           "package": "Movistar+",
+           "encryption": "Nagravision 3",
+           "free": false,
+           "satellite_ar": "أسترا 19.2"
           }
          ]
         },
@@ -1562,7 +1588,7 @@
        "kickoff": "2026-12-04T18:25:00+03:00",
        "time_ar": "6:25 م",
        "venue": "Al Maktoum Stadium",
-       "status": "EventScheduled",
+       "status": "EventCompleted",
        "broadcast_on": [
         "Abu Dhabi Sports 1",
         "STARZPLAY"
@@ -2436,6 +2462,49 @@
            "encryption": "Conax / Nagravision 3",
            "free": false,
            "satellite_ar": "أسترا 23.5"
+          }
+         ]
+        },
+        {
+         "name": "SuperSport 4 Digitalb",
+         "countries": [
+          "Albania",
+          "Kosovo"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutelsat 16D",
+           "frequency": 10845,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "3/5",
+           "standard": "DVB-S2",
+           "name": "SuperSport HD-4",
+           "kos_id": "SS-4 HD",
+           "country": "Albania",
+           "package": "Digit Alb",
+           "encryption": "Conax",
+           "free": false,
+           "satellite_ar": "يوتل 16"
+          },
+          {
+           "position": "39.0E",
+           "satellite": "Hellas Sat 4",
+           "frequency": 10930,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "5/6",
+           "standard": "DVB-S2",
+           "name": "SuperSport HD-4",
+           "kos_id": "SS4-HD",
+           "country": "Albania",
+           "package": "Tring Digital",
+           "encryption": "Conax",
+           "free": false,
+           "satellite_ar": "هيلاس سات"
           }
          ]
         },
@@ -4019,6 +4088,49 @@
            "encryption": "Conax / Nagravision 3",
            "free": false,
            "satellite_ar": "أسترا 23.5"
+          }
+         ]
+        },
+        {
+         "name": "SuperSport 3 Digitalb",
+         "countries": [
+          "Albania",
+          "Kosovo"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutelsat 16D",
+           "frequency": 10845,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "3/5",
+           "standard": "DVB-S2",
+           "name": "SuperSport HD-3",
+           "kos_id": "SS-3 HD",
+           "country": "Albania",
+           "package": "Digit Alb",
+           "encryption": "Conax",
+           "free": false,
+           "satellite_ar": "يوتل 16"
+          },
+          {
+           "position": "39.0E",
+           "satellite": "Hellas Sat 4",
+           "frequency": 10930,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "5/6",
+           "standard": "DVB-S2",
+           "name": "SuperSport HD-3",
+           "kos_id": "SS3-HD",
+           "country": "Albania",
+           "package": "Tring Digital",
+           "encryption": "Conax",
+           "free": false,
+           "satellite_ar": "هيلاس سات"
           }
          ]
         },
@@ -6193,6 +6305,32 @@
          ]
         },
         {
+         "name": "SuperSport 2 Digitalb",
+         "countries": [
+          "Albania"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutelsat 16D",
+           "frequency": 10845,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "3/5",
+           "standard": "DVB-S2",
+           "name": "SuperSport HD-2",
+           "kos_id": "SS-2 HD",
+           "country": "Albania",
+           "package": "Digit Alb",
+           "encryption": "Conax",
+           "free": false,
+           "satellite_ar": "يوتل 16"
+          }
+         ]
+        },
+        {
          "name": "Prima Sport 3",
          "countries": [
           "Romania"
@@ -6720,6 +6858,32 @@
            "encryption": "Conax / Nagravision 3",
            "free": false,
            "satellite_ar": "أسترا 23.5"
+          }
+         ]
+        },
+        {
+         "name": "SuperSport 2 Digitalb",
+         "countries": [
+          "Albania"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutelsat 16D",
+           "frequency": 10845,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "3/5",
+           "standard": "DVB-S2",
+           "name": "SuperSport HD-2",
+           "kos_id": "SS-2 HD",
+           "country": "Albania",
+           "package": "Digit Alb",
+           "encryption": "Conax",
+           "free": false,
+           "satellite_ar": "يوتل 16"
           }
          ]
         },
@@ -7331,6 +7495,32 @@
            "encryption": "Conax / Nagravision 3",
            "free": false,
            "satellite_ar": "أسترا 23.5"
+          }
+         ]
+        },
+        {
+         "name": "SuperSport 2 Digitalb",
+         "countries": [
+          "Albania"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutelsat 16D",
+           "frequency": 10845,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "3/5",
+           "standard": "DVB-S2",
+           "name": "SuperSport HD-2",
+           "kos_id": "SS-2 HD",
+           "country": "Albania",
+           "package": "Digit Alb",
+           "encryption": "Conax",
+           "free": false,
+           "satellite_ar": "يوتل 16"
           }
          ]
         },
@@ -10658,6 +10848,38 @@
          ]
         },
         {
+         "name": "Azam Sports 3 HD",
+         "countries": [
+          "Kenya",
+          "Malawi",
+          "Rwanda",
+          "Tanzania",
+          "Uganda",
+          "Zambia",
+          "Zimbabwe"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "46.0E",
+           "satellite": "Azerspace-1",
+           "frequency": 4180,
+           "polarization": "V",
+           "symbol_rate": 16325,
+           "fec": "3/4",
+           "standard": "DVB-S2",
+           "name": "Azam Sports 3 HD",
+           "kos_id": "",
+           "country": "",
+           "package": "Azam Digital",
+           "encryption": "Nagravision 3",
+           "free": false,
+           "satellite_ar": "أزر سبيس 46"
+          }
+         ]
+        },
+        {
          "name": "TV 360",
          "countries": [
           "Vietnam"
@@ -12518,9 +12740,101 @@
        "venue": "Stade Jean Bouin",
        "status": "EventScheduled",
        "broadcast_on": [
+        "TV5Monde Europe",
         "beIN SPORTS 4"
        ],
        "channels": [
+        {
+         "name": "TV5Monde Europe",
+         "countries": [
+          "Great Britain",
+          "Germany",
+          "Albania",
+          "Algeria",
+          "Andorra",
+          "Armenia",
+          "Austria",
+          "Azerbaijan",
+          "Belarus",
+          "Belgium",
+          "Bosnia and Herzegovina",
+          "Bulgaria",
+          "Croatia",
+          "Cyprus",
+          "Czech Republic",
+          "Denmark",
+          "Estonia",
+          "Faroe Islands",
+          "Finland",
+          "Georgia",
+          "Gibraltar",
+          "Greece",
+          "Hungary",
+          "Iceland",
+          "Ireland Republic",
+          "Israel",
+          "Italy",
+          "Latvia",
+          "Liechtenstein",
+          "Lithuania",
+          "Macedonia",
+          "Malta",
+          "Moldova",
+          "Montenegro",
+          "Netherlands",
+          "Norway",
+          "Poland",
+          "Portugal",
+          "Romania",
+          "Russia",
+          "San Marino",
+          "Serbia",
+          "Slovakia",
+          "Slovenia",
+          "Spain",
+          "Svalbard and Jan Mayen",
+          "Sweden",
+          "Turkey",
+          "Ukraine",
+          "Vatican"
+         ],
+         "arab_rights": true,
+         "free": true,
+         "sat": [
+          {
+           "position": "13.0E",
+           "satellite": "Hot Bird 13G",
+           "frequency": 11727,
+           "polarization": "V",
+           "symbol_rate": 29900,
+           "fec": "3/4",
+           "standard": "DVB-S2",
+           "name": "TV5 Monde Europe",
+           "kos_id": "TV5MONDE EUROPE",
+           "country": "France",
+           "package": "Globecast",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "هوت بيرد"
+          },
+          {
+           "position": "0.8W",
+           "satellite": "Intelsat 10-02",
+           "frequency": 12643,
+           "polarization": "V",
+           "symbol_rate": 28800,
+           "fec": "3/4",
+           "standard": "DVB-S2",
+           "name": "TV5 Monde Europe HD",
+           "kos_id": "TV5MONDE EUROPE HD",
+           "country": "France",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "ثور"
+          }
+         ]
+        },
         {
          "name": "beIN SPORTS 4",
          "countries": [
@@ -12753,6 +13067,48 @@
            "encryption": "Conax / Nagravision 3",
            "free": false,
            "satellite_ar": "أسترا 23.5"
+          }
+         ]
+        },
+        {
+         "name": "SuperSport 4 Digitalb",
+         "countries": [
+          "Albania"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutelsat 16D",
+           "frequency": 10845,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "3/5",
+           "standard": "DVB-S2",
+           "name": "SuperSport HD-4",
+           "kos_id": "SS-4 HD",
+           "country": "Albania",
+           "package": "Digit Alb",
+           "encryption": "Conax",
+           "free": false,
+           "satellite_ar": "يوتل 16"
+          },
+          {
+           "position": "39.0E",
+           "satellite": "Hellas Sat 4",
+           "frequency": 10930,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "5/6",
+           "standard": "DVB-S2",
+           "name": "SuperSport HD-4",
+           "kos_id": "SS4-HD",
+           "country": "Albania",
+           "package": "Tring Digital",
+           "encryption": "Conax",
+           "free": false,
+           "satellite_ar": "هيلاس سات"
           }
          ]
         },
@@ -15251,6 +15607,49 @@
          ]
         },
         {
+         "name": "SuperSport 4 Digitalb",
+         "countries": [
+          "Albania",
+          "Kosovo"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutelsat 16D",
+           "frequency": 10845,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "3/5",
+           "standard": "DVB-S2",
+           "name": "SuperSport HD-4",
+           "kos_id": "SS-4 HD",
+           "country": "Albania",
+           "package": "Digit Alb",
+           "encryption": "Conax",
+           "free": false,
+           "satellite_ar": "يوتل 16"
+          },
+          {
+           "position": "39.0E",
+           "satellite": "Hellas Sat 4",
+           "frequency": 10930,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "5/6",
+           "standard": "DVB-S2",
+           "name": "SuperSport HD-4",
+           "kos_id": "SS4-HD",
+           "country": "Albania",
+           "package": "Tring Digital",
+           "encryption": "Conax",
+           "free": false,
+           "satellite_ar": "هيلاس سات"
+          }
+         ]
+        },
+        {
          "name": "Arena Sport 4 Croatia",
          "countries": [
           "Croatia"
@@ -16945,6 +17344,32 @@
          ]
         },
         {
+         "name": "SuperSport 2 Digitalb",
+         "countries": [
+          "Albania"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutelsat 16D",
+           "frequency": 10845,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "3/5",
+           "standard": "DVB-S2",
+           "name": "SuperSport HD-2",
+           "kos_id": "SS-2 HD",
+           "country": "Albania",
+           "package": "Digit Alb",
+           "encryption": "Conax",
+           "free": false,
+           "satellite_ar": "يوتل 16"
+          }
+         ]
+        },
+        {
          "name": "Prima Sport 2",
          "countries": [
           "Romania"
@@ -17569,6 +17994,32 @@
          ]
         },
         {
+         "name": "SuperSport 2 Digitalb",
+         "countries": [
+          "Albania"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutelsat 16D",
+           "frequency": 10845,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "3/5",
+           "standard": "DVB-S2",
+           "name": "SuperSport HD-2",
+           "kos_id": "SS-2 HD",
+           "country": "Albania",
+           "package": "Digit Alb",
+           "encryption": "Conax",
+           "free": false,
+           "satellite_ar": "يوتل 16"
+          }
+         ]
+        },
+        {
          "name": "Prima Sport 2",
          "countries": [
           "Romania"
@@ -18112,6 +18563,32 @@
            "encryption": "Nagravision 3",
            "free": false,
            "satellite_ar": "أسترا 19.2"
+          }
+         ]
+        },
+        {
+         "name": "SuperSport 2 Digitalb",
+         "countries": [
+          "Albania"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutelsat 16D",
+           "frequency": 10845,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "3/5",
+           "standard": "DVB-S2",
+           "name": "SuperSport HD-2",
+           "kos_id": "SS-2 HD",
+           "country": "Albania",
+           "package": "Digit Alb",
+           "encryption": "Conax",
+           "free": false,
+           "satellite_ar": "يوتل 16"
           }
          ]
         },
@@ -22329,6 +22806,48 @@
          ]
         },
         {
+         "name": "SuperSport 3 Digitalb",
+         "countries": [
+          "Albania"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutelsat 16D",
+           "frequency": 10845,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "3/5",
+           "standard": "DVB-S2",
+           "name": "SuperSport HD-3",
+           "kos_id": "SS-3 HD",
+           "country": "Albania",
+           "package": "Digit Alb",
+           "encryption": "Conax",
+           "free": false,
+           "satellite_ar": "يوتل 16"
+          },
+          {
+           "position": "39.0E",
+           "satellite": "Hellas Sat 4",
+           "frequency": 10930,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "5/6",
+           "standard": "DVB-S2",
+           "name": "SuperSport HD-3",
+           "kos_id": "SS3-HD",
+           "country": "Albania",
+           "package": "Tring Digital",
+           "encryption": "Conax",
+           "free": false,
+           "satellite_ar": "هيلاس سات"
+          }
+         ]
+        },
+        {
          "name": "Arena Sport 4",
          "countries": [
           "Bosnia and Herzegovina"
@@ -24057,6 +24576,48 @@
            "encryption": "Clear",
            "free": true,
            "satellite_ar": "أسترا 4.8"
+          }
+         ]
+        },
+        {
+         "name": "SuperSport 4 Digitalb",
+         "countries": [
+          "Albania"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutelsat 16D",
+           "frequency": 10845,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "3/5",
+           "standard": "DVB-S2",
+           "name": "SuperSport HD-4",
+           "kos_id": "SS-4 HD",
+           "country": "Albania",
+           "package": "Digit Alb",
+           "encryption": "Conax",
+           "free": false,
+           "satellite_ar": "يوتل 16"
+          },
+          {
+           "position": "39.0E",
+           "satellite": "Hellas Sat 4",
+           "frequency": 10930,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "5/6",
+           "standard": "DVB-S2",
+           "name": "SuperSport HD-4",
+           "kos_id": "SS4-HD",
+           "country": "Albania",
+           "package": "Tring Digital",
+           "encryption": "Conax",
+           "free": false,
+           "satellite_ar": "هيلاس سات"
           }
          ]
         },
@@ -32830,6 +33391,62 @@
          ]
         },
         {
+         "name": "SRF zwei",
+         "countries": [
+          "Germany",
+          "Austria",
+          "Liechtenstein",
+          "Switzerland"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "13.0E",
+           "satellite": "Hot Bird 13G",
+           "frequency": 10971,
+           "polarization": "H",
+           "symbol_rate": 29700,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "SRF zwei HD",
+           "kos_id": "SRF zwei HD",
+           "country": "Switzerland",
+           "package": "SSR/SRG",
+           "encryption": "Panaccess / Viaccess 5.0 / Viaccess 6.0",
+           "free": false,
+           "satellite_ar": "هوت بيرد"
+          }
+         ]
+        },
+        {
+         "name": "RSI La 2",
+         "countries": [
+          "Liechtenstein",
+          "Switzerland"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "13.0E",
+           "satellite": "Hot Bird 13G",
+           "frequency": 10971,
+           "polarization": "H",
+           "symbol_rate": 29700,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "RSI La 2 HD",
+           "kos_id": "RSI LA 2 HD",
+           "country": "Switzerland",
+           "package": "Radiotelevisione svizzera",
+           "encryption": "Panaccess / Viaccess 5.0 / Viaccess 6.0",
+           "free": false,
+           "satellite_ar": "هوت بيرد"
+          }
+         ]
+        },
+        {
          "name": "RTS 2",
          "countries": [
           "Liechtenstein",
@@ -33217,8 +33834,8 @@
        "id": "5775587",
        "kickoff": "2026-12-10T20:45:00+03:00",
        "time_ar": "8:45 م",
-       "venue": "",
-       "status": "",
+       "venue": "Orange Vélodrome (Marseille)",
+       "status": "EventScheduled",
        "broadcast_on": [
         "beIN SPORTS 2"
        ],
@@ -33397,8 +34014,8 @@
         {
          "name": "Canal+ Foot",
          "countries": [
-          "Andorra",
           "France",
+          "Andorra",
           "Switzerland"
          ],
          "arab_rights": false,
@@ -33579,7 +34196,6 @@
        "venue": "Superbet Arena - Giulesti",
        "status": "EventScheduled",
        "broadcast_on": [
-        "beIN SPORTS CONNECT Arabia",
         "beIN SPORTS CONNECT"
        ],
        "channels": [
@@ -33915,7 +34531,6 @@
         {
          "name": "beIN SPORTS XTRA 2",
          "countries": [
-          "United Arab Emirates",
           "Algeria",
           "Bahrain",
           "Chad",
@@ -33936,6 +34551,7 @@
           "Sudan",
           "Syria",
           "Tunisia",
+          "United Arab Emirates",
           "Yemen"
          ],
          "arab_rights": true,
@@ -34068,7 +34684,6 @@
         {
          "name": "beIN SPORTS 4",
          "countries": [
-          "United Arab Emirates",
           "Algeria",
           "Bahrain",
           "Chad",
@@ -34091,6 +34706,7 @@
           "Sudan",
           "Syria",
           "Tunisia",
+          "United Arab Emirates",
           "Yemen"
          ],
          "arab_rights": true,
@@ -34187,9 +34803,10 @@
        "id": "5775594",
        "kickoff": "2026-12-10T20:45:00+03:00",
        "time_ar": "8:45 م",
-       "venue": "",
-       "status": "",
+       "venue": "Stadion Z'dežele (Celje)",
+       "status": "EventScheduled",
        "broadcast_on": [
+        "beIN SPORTS CONNECT Arabia",
         "beIN SPORTS CONNECT"
        ],
        "channels": [],
@@ -34206,8 +34823,8 @@
        "id": "5775590",
        "kickoff": "2026-12-10T23:00:00+03:00",
        "time_ar": "11:00 م",
-       "venue": "",
-       "status": "",
+       "venue": "Stadio Giuseppe Meazza (Milano)",
+       "status": "EventScheduled",
        "broadcast_on": [
         "SuperSport MaXimo 2",
         "DStv Now"
@@ -34347,7 +34964,6 @@
         {
          "name": "beIN SPORTS 2",
          "countries": [
-          "United Arab Emirates",
           "Algeria",
           "Bahrain",
           "Chad",
@@ -34370,6 +34986,7 @@
           "Sudan",
           "Syria",
           "Tunisia",
+          "United Arab Emirates",
           "Yemen"
          ],
          "arab_rights": true,
@@ -34707,9 +35324,10 @@
        "id": "5775592",
        "kickoff": "2026-12-10T23:00:00+03:00",
        "time_ar": "11:00 م",
-       "venue": "",
-       "status": "",
+       "venue": "Estádio do Sport Lisboa e Benfica (da Luz) (Lisboa)",
+       "status": "EventScheduled",
        "broadcast_on": [
+        "beIN SPORTS CONNECT Arabia",
         "beIN SPORTS CONNECT"
        ],
        "channels": [
@@ -35530,6 +36148,121 @@
         "beIN SPORTS CONNECT"
        ],
        "channels": [
+        {
+         "name": "RSI La 2",
+         "countries": [
+          "Switzerland",
+          "Liechtenstein"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "13.0E",
+           "satellite": "Hot Bird 13G",
+           "frequency": 10971,
+           "polarization": "H",
+           "symbol_rate": 29700,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "RSI La 2 HD",
+           "kos_id": "RSI LA 2 HD",
+           "country": "Switzerland",
+           "package": "Radiotelevisione svizzera",
+           "encryption": "Panaccess / Viaccess 5.0 / Viaccess 6.0",
+           "free": false,
+           "satellite_ar": "هوت بيرد"
+          }
+         ]
+        },
+        {
+         "name": "SRF zwei",
+         "countries": [
+          "Switzerland",
+          "Germany",
+          "Austria",
+          "Liechtenstein"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "13.0E",
+           "satellite": "Hot Bird 13G",
+           "frequency": 10971,
+           "polarization": "H",
+           "symbol_rate": 29700,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "SRF zwei HD",
+           "kos_id": "SRF zwei HD",
+           "country": "Switzerland",
+           "package": "SSR/SRG",
+           "encryption": "Panaccess / Viaccess 5.0 / Viaccess 6.0",
+           "free": false,
+           "satellite_ar": "هوت بيرد"
+          }
+         ]
+        },
+        {
+         "name": "RTS 2",
+         "countries": [
+          "Switzerland",
+          "Liechtenstein"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "13.0E",
+           "satellite": "Hot Bird 13G",
+           "frequency": 10971,
+           "polarization": "H",
+           "symbol_rate": 29700,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "RTS Deux HD",
+           "kos_id": "RTS 2 HD",
+           "country": "Switzerland",
+           "package": "SSR/SRG",
+           "encryption": "Panaccess / Viaccess 5.0 / Viaccess 6.0",
+           "free": false,
+           "satellite_ar": "هوت بيرد"
+          },
+          {
+           "position": "16.0E",
+           "satellite": "Eutelsat 16D",
+           "frequency": 11554,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "3/4",
+           "standard": "DVB-S2",
+           "name": "RTS 2 HD Serbia",
+           "kos_id": "RTS 2 HD",
+           "country": "Serbia",
+           "package": "Total TV",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "يوتل 16"
+          },
+          {
+           "position": "23.5E",
+           "satellite": "Astra 3C",
+           "frequency": 11914,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "3/4",
+           "standard": "DVB-S2",
+           "name": "RTS 2 HD Serbia",
+           "kos_id": "RTS 2 HD",
+           "country": "Serbia",
+           "package": "M:Sat TV",
+           "encryption": "Conax / Nagravision 3",
+           "free": false,
+           "satellite_ar": "أسترا 23.5"
+          }
+         ]
+        },
         {
          "name": "Sky Sport Austria 1",
          "countries": [

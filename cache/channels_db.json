@@ -811,7 +811,8 @@
     "country": "Austria",
     "package": "Sky Deutschland",
     "encryption": "VideoGuard",
-    "free": false
+    "free": false,
+    "satellite_ar": "أسترا 19.2"
    }
   ],
   "checked": "2026-12-04T08:23:23.714957+00:00"
@@ -4547,7 +4548,7 @@
  "Silk Sport HD 1": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T18:58:02.246247+00:00"
+  "checked": "2026-12-04T20:59:03.801066+00:00"
  },
  "M Plus Live": {
   "status": "unmatched",
@@ -5225,7 +5226,7 @@
  "Solh Sports 1": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:01:46.194529+00:00"
+  "checked": "2026-12-04T20:56:18.779077+00:00"
  },
  "SuperSport MaXimo 1": {
   "status": "unmatched",
@@ -5461,7 +5462,7 @@
  "Silk Universal": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:02:41.736702+00:00"
+  "checked": "2026-12-04T20:55:48.797889+00:00"
  },
  "MagentaSport 3": {
   "status": "sat",
@@ -5695,7 +5696,7 @@
  "Movistar Liga de Campeones 4": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:04:18.185330+00:00"
+  "checked": "2026-12-04T21:10:18.793918+00:00"
  },
  "New World Sport 7": {
   "status": "unmatched",
@@ -6267,7 +6268,7 @@
  "Movistar Liga de Campeones 8": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:06:36.794256+00:00"
+  "checked": "2026-12-04T21:11:48.795523+00:00"
  },
  "MEGOGO Football 5": {
   "status": "unmatched",
@@ -6412,7 +6413,7 @@
  "Movistar Liga de Campeones 5": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:07:20.122960+00:00"
+  "checked": "2026-12-04T21:11:33.847150+00:00"
  },
  "V Sport Football": {
   "status": "unmatched",
@@ -6693,7 +6694,7 @@
  "Movistar Liga de Campeones 6": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:08:05.715904+00:00"
+  "checked": "2026-12-04T21:11:18.791778+00:00"
  },
  "MEGOGO Football 7": {
   "status": "unmatched",
@@ -6776,7 +6777,7 @@
  "ESPN2 Chile": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:08:29.223670+00:00"
+  "checked": "2026-12-04T20:57:48.798268+00:00"
  },
  "Arena Sport 5 Croatia": {
   "status": "sat",
@@ -6951,7 +6952,7 @@
  "Movistar Liga de Campeones 7": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:08:56.364599+00:00"
+  "checked": "2026-12-04T21:10:18.794539+00:00"
  },
  "MEGOGO Football 6": {
   "status": "unmatched",
@@ -7604,7 +7605,7 @@
  "Movistar Liga de Campeones 9": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:38:55.859750+00:00"
+  "checked": "2026-12-04T21:10:33.839556+00:00"
  },
  "Canal+ France": {
   "status": "unmatched",
@@ -8040,7 +8041,7 @@
     "satellite_ar": "هوت بيرد"
    }
   ],
-  "checked": "2026-11-24T19:39:34.379125+00:00"
+  "checked": "2026-12-04T21:14:03.806197+00:00"
  },
  "SÝN Sport 4": {
   "status": "unmatched",
@@ -8067,7 +8068,7 @@
     "satellite_ar": "هوت بيرد"
    }
   ],
-  "checked": "2026-11-24T19:39:37.830026+00:00"
+  "checked": "2026-12-04T21:14:03.806795+00:00"
  },
  "TVMSport+": {
   "status": "unmatched",
@@ -8077,12 +8078,12 @@
  "RTS Sport": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:39:41.457474+00:00"
+  "checked": "2026-12-04T21:14:03.807206+00:00"
  },
  "SRF Play": {
   "status": "online",
   "sat": [],
-  "checked": "2026-11-24T19:39:42.799855+00:00"
+  "checked": "2026-12-04T21:14:03.807561+00:00"
  },
  "Arena Sport 9 Croatia": {
   "status": "sat",
@@ -8180,7 +8181,8 @@
     "country": "Qatar",
     "package": "beIN SPORTS",
     "encryption": "Irdeto 2 / VideoGuard",
-    "free": false
+    "free": false,
+    "satellite_ar": "بدر / سهيل سات"
    },
    {
     "position": "7.0W",
@@ -8195,7 +8197,8 @@
     "country": "Qatar",
     "package": "beIN",
     "encryption": "Irdeto 2 / VideoGuard",
-    "free": false
+    "free": false,
+    "satellite_ar": "نايل سات"
    }
   ],
   "checked": "2026-12-04T08:23:23.714371+00:00"
@@ -13787,7 +13790,7 @@
  "ESPN Mexico": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-26T21:47:35.884467+00:00"
+  "checked": "2026-12-04T21:05:03.822720+00:00"
  },
  "TV4 Sportkanalen": {
   "status": "sat",
@@ -13979,7 +13982,7 @@
     "satellite_ar": "يوتل 16"
    }
   ],
-  "checked": "2026-11-27T07:54:36.369591+00:00"
+  "checked": "2026-12-04T20:58:18.789201+00:00"
  },
  "SuperSport 4 Digitalb": {
   "status": "sat",
@@ -14017,7 +14020,7 @@
     "satellite_ar": "هيلاس سات"
    }
   ],
-  "checked": "2026-11-27T07:54:37.117536+00:00"
+  "checked": "2026-12-04T20:56:48.790672+00:00"
  },
  "SuperSport 1 Digitalb": {
   "status": "sat",
@@ -16178,5 +16181,25 @@
   "status": "unmatched",
   "sat": [],
   "checked": "2026-12-04T08:20:23.750028+00:00"
+ },
+ "ESPN4 Mexico": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-04T21:05:33.843041+00:00"
+ },
+ "RSI Play": {
+  "status": "online",
+  "sat": [],
+  "checked": "2026-12-04T21:14:03.808331+00:00"
+ },
+ "Movistar Liga de Campeones 10": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-04T21:16:18.771739+00:00"
+ },
+ "Movistar Liga de Campeones 11": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-04T21:19:18.739876+00:00"
  }
 }
