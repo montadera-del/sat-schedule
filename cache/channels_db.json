@@ -7174,7 +7174,8 @@
     "country": "Qatar",
     "package": "beIN SPORTS",
     "encryption": "Irdeto 2 / VideoGuard",
-    "free": false
+    "free": false,
+    "satellite_ar": "بدر / سهيل سات"
    },
    {
     "position": "8.0W",
@@ -7189,7 +7190,8 @@
     "country": "Qatar",
     "package": "beIN SPORTS",
     "encryption": "Irdeto 2 / VideoGuard",
-    "free": false
+    "free": false,
+    "satellite_ar": "يوتل 8 غرب"
    }
   ],
   "checked": "2026-12-03T07:50:36.216701+00:00"
@@ -11857,7 +11859,7 @@
  "Fox Sports 2 USA": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T21:28:03.258947+00:00"
+  "checked": "2026-12-05T07:54:23.843460+00:00"
  },
  "True Premier Football HD 4": {
   "status": "unmatched",
@@ -11867,7 +11869,7 @@
  "Fox Sports 2": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T21:28:03.260823+00:00"
+  "checked": "2026-12-05T07:54:23.843748+00:00"
  },
  "Sport TV2": {
   "status": "unmatched",
@@ -14347,42 +14349,42 @@
  "FOX Costa Rica": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-27T21:23:08.274927+00:00"
+  "checked": "2026-12-05T07:53:43.570868+00:00"
  },
  "FOX El Salvador": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-27T21:23:08.277691+00:00"
+  "checked": "2026-12-05T07:53:43.571106+00:00"
  },
  "FOX Panama": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-27T21:23:08.279263+00:00"
+  "checked": "2026-12-05T07:53:44.420034+00:00"
  },
  "FOX Nicaragua": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-27T21:23:08.278932+00:00"
+  "checked": "2026-12-05T07:53:43.571614+00:00"
  },
  "FOX Guatemala": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-27T21:23:08.278190+00:00"
+  "checked": "2026-12-05T07:53:43.571256+00:00"
  },
  "FOX Honduras": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-27T21:23:08.278544+00:00"
+  "checked": "2026-12-05T07:53:43.571379+00:00"
  },
  "M+ LALIGA TV 2": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-27T21:23:53.260202+00:00"
+  "checked": "2026-12-05T07:53:47.421108+00:00"
  },
  "ANTV": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-27T21:24:38.273950+00:00"
+  "checked": "2026-12-05T07:53:53.980108+00:00"
  },
  "beIN SPORTS MAX 1": {
   "status": "sat",
@@ -14436,7 +14438,7 @@
     "satellite_ar": "يوتل 8 غرب"
    }
   ],
-  "checked": "2026-11-27T21:25:53.228227+00:00"
+  "checked": "2026-12-05T07:53:48.742204+00:00"
  },
  "beIN Sports 5 Turkey": {
   "status": "sat",
@@ -14496,17 +14498,17 @@
     "satellite_ar": "ثور"
    }
   ],
-  "checked": "2026-11-27T21:26:38.271739+00:00"
+  "checked": "2026-12-05T07:53:48.741762+00:00"
  },
  "ESPN3 Norte": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-27T21:26:53.169193+00:00"
+  "checked": "2026-12-05T07:53:49.789989+00:00"
  },
  "Kompas TV": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-27T21:26:53.169750+00:00"
+  "checked": "2026-12-05T07:53:49.790308+00:00"
  },
  "SuperSport Kosova 4": {
   "status": "sat",
@@ -14544,7 +14546,7 @@
     "satellite_ar": "هيلاس سات"
    }
   ],
-  "checked": "2026-11-27T21:28:53.283624+00:00"
+  "checked": "2026-12-05T07:53:40.664291+00:00"
  },
  "beIN SPORTS MAX 2": {
   "status": "sat",
@@ -14582,7 +14584,7 @@
     "satellite_ar": "يوتل 8 غرب"
    }
   ],
-  "checked": "2026-11-27T21:28:53.284118+00:00"
+  "checked": "2026-12-05T07:53:40.665879+00:00"
  },
  "Sky Sport 259": {
   "status": "unmatched",
@@ -14592,12 +14594,12 @@
  "SuperSport 5 Digitalb": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-27T21:29:23.278289+00:00"
+  "checked": "2026-12-05T07:53:42.122830+00:00"
  },
  "SuperSport Kosova 5": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-27T21:29:23.278823+00:00"
+  "checked": "2026-12-05T07:53:42.123369+00:00"
  },
  "Go3 Sport Open": {
   "status": "sat",
@@ -14624,17 +14626,17 @@
  "ZSPORT 1": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-27T21:31:53.212632+00:00"
+  "checked": "2026-12-05T07:53:48.153405+00:00"
  },
  "Tubi Mexico": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-27T21:31:53.213068+00:00"
+  "checked": "2026-12-05T07:53:43.571503+00:00"
  },
  "QN-Sports": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-27T21:32:53.213545+00:00"
+  "checked": "2026-12-05T07:53:46.756956+00:00"
  },
  "ERT 2": {
   "status": "unmatched",
