@@ -9,7 +9,10 @@
 AF Sports	Afghanistan
 ANTV	Indonesia
 ART Sport 1	Kosovo
+ART Sport 2	Kosovo
 ART Sport 3	Kosovo
+ART Sport 4	Kosovo
+ART Sport 5	Kosovo
 ART Sport 6	Kosovo
 Almanasa	Iraq
 Amazon Prime Video	Italy, San Marino
@@ -146,6 +149,9 @@ FOX+	Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua, Panama
 FanCode	Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, Sri Lanka
 Fanatiz Canada	Canada
 Fandango	USA
+Fast Sports	Armenia
+Fast Sports 1	Armenia
+Fast Sports 2	Armenia
 Fox Soccer Plus	USA
 Fox Sports 2	Puerto Rico, USA
 Fox Sports 2 USA	USA
@@ -154,13 +160,17 @@ GRTS Gambia	Gambia
 GTV Sports	Indonesia
 GTV Sports+	Ghana
 Gabon 1ère	Gabon
+Globoplay	Brazil
 Go3 Extra Sports Estonia	Estonia
 Go3 Extra Sports Latvia	Latvia
 Go3 Extra Sports Lithuania	Lithuania
+ICE Plus	Maldives
 ICE Xtra	Maldives
+Ice Sports	Maldives
 Ictimai TV	Azerbaijan
 Idman TV	Azerbaijan, Turkey
 JioHotstar	India
+K-Vision	Indonesia
 K24 TV	Kenya
 KC2 Rwanda	Rwanda
 Kanal 1 Sport	Czech Republic, Slovakia
@@ -198,6 +208,7 @@ Match! Football 3	Russia
 Medeniyyet TV	Azerbaijan
 Medianet	Maldives
 Megogo	Ukraine
+Meraj Sport	Afghanistan
 Migu	China
 Moji	Indonesia
 Molotov	France
@@ -245,6 +256,8 @@ Premier Sports 3	Mongolia
 Premier Sports 4	Mongolia
 Premier Sports 5	Mongolia
 Prima Sport 5	Romania
+Q Sport 1 League	Armenia, Azerbaijan, Belarus, Georgia, Kazakhstan, Kyrgyzstan, Moldova, Tajikistan, Turkmenistan, Uzbekistan
+Q Sport 2 Arena	Armenia, Azerbaijan, Belarus, Georgia, Kazakhstan, Kyrgyzstan, Moldova, Tajikistan, Turkmenistan, Uzbekistan
 QN-Sports	Suriname
 Qazsport	Kazakhstan
 RCTI	Indonesia
@@ -271,14 +284,19 @@ Salom TV	Uzbekistan
 Selekt	Hungary
 Setanta Sports 1	Armenia, Azerbaijan, Belarus, Estonia, Georgia, Kazakhstan, Kyrgyzstan, Latvia, Lithuania, Moldova, Tajikistan, Turkmenistan, Uzbekistan
 Setanta Sports 2	Armenia, Azerbaijan, Belarus, Estonia, Georgia, Kazakhstan, Kyrgyzstan, Latvia, Lithuania, Moldova, Tajikistan, Turkmenistan, Uzbekistan
+Setanta Sports 2 Georgia	Georgia
+Setanta Sports 3 Georgia	Georgia
 Setanta Sports Philippine	Philippines
 Setanta Sports Premium	Ukraine
 Setanta Sports+	Ukraine
+Shabake 3	Iran
 Sharjah Sports	United Arab Emirates
 Silk Sport HD 1	Georgia
 Silk Universal	Georgia
 SiriusXM FC	USA
 Sky Sport 251	Italy, San Marino
+Sky Sport 257	Italy, San Marino
+Sky Sport 258	Italy, San Marino
 Sky Sport 4 NZ	Cook Islands, Fiji, Kiribati, Marshall Islands, Nauru, New Zealand, Niue, Palau, Samoa, Solomon Islands, Tonga, Tuvalu, Vanuatu
 Sky Sport 5 NZ	Cook Islands, Fiji, Kiribati, Marshall Islands, Nauru, New Zealand, Niue, Palau, Samoa, Solomon Islands, Tonga, Tuvalu, Vanuatu
 Sky Sport 6 NZ	Cocos Islands, Fiji, Kiribati, Marshall Islands, Nauru, New Zealand, Niue, Palau, Samoa, Solomon Islands, Tonga, Tuvalu, Vanuatu
@@ -289,6 +307,7 @@ Sky Sports Norte	Costa Rica, Dominican Republic, El Salvador, Guatemala, Hondura
 Sky Ultra HD	Great Britain, Ireland Republic
 Sky+	Mexico
 Skylink	Czech Republic, Slovakia
+Solh Sports 1	Afghanistan
 SporTV	Brazil
 Sport 2 CZ/SK	Czech Republic, Slovakia
 Sport 5max	Israel
@@ -302,11 +321,19 @@ Sport TV6	Portugal
 Sport TV7	Portugal
 Sport.TV África	Angola, Cape Verde Islands, Mozambique
 Sport1 Lithuania	Lithuania
+SportKlub 1 Slovenia	Slovenia
 SportKlub 5 Slovenia	Slovenia
 SportVot	India, Maldives, Sri Lanka
 Sportbox.ru	Russia
 Sportdigital FUSSBALL 2	Germany, Austria, Switzerland
+Sportklub 1 Croatia	Croatia
+Sportklub 12 Croatia	Croatia
+Sportklub 2 Croatia	Croatia
 Sportklub 3 Croatia	Croatia
+Sportklub 3 Slovenia	Slovenia
+Sportklub 5 Croatia	Croatia
+Sportklub 7 Croatia	Croatia
+Sportklub 9 Croatia	Croatia
 SportyNet	Brazil
 Spíler1	Hungary
 Star Sports 3 Asia	Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, Sri Lanka
@@ -361,9 +388,11 @@ TSN6 Malta	Malta
 TSN7 Malta	Malta
 TSN8 Malta	Malta
 TUDN USA	USA
+TV2 Sport	Norway
 TV2 Sport X	Denmark, Faroe Islands
 TV3 Sport	Denmark, Faroe Islands
 TV3+ HD	Denmark, Faroe Islands
+TV3+ Norway	Norway
 TV4 Fotball	Sweden
 TalkSport Radio UK	Great Britain, Ireland Republic
 Talksport 2 Radio UK	Great Britain, Ireland Republic
@@ -391,6 +420,7 @@ VG+	Norway
 VIVA	Canada
 Vamos 2	Spain
 Virgin Media Two	Ireland Republic
+Vision+	Indonesia, Papua New Guinea, Timor-leste
 Watania 1	Tunisia
 Watch ESPN	Netherlands
 Watch ESPN Netherlands	Netherlands
@@ -399,6 +429,7 @@ ZAP	Andorra, Angola, Cape Verde Islands, Guinea-Bissau, Mozambique, São Tomé a
 ZEE5	Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Sri Lanka
 ZNBC TV1 Zambia	Zambia
 ZSPORT 1	Angola
+ZSPORTS 2	Angola
 Ziggo Sport	Netherlands
 Ziggo Sport 3	Netherlands
 Ziggo Sport 4	Netherlands
