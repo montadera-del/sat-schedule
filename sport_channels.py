@@ -457,6 +457,16 @@ def country_ok(kos_country: str, lst_countries: list[str]) -> bool:
     return any(k in g and (want & g) for g in _COUNTRY_GROUPS)
 
 
+# دول يصلها بث الأقمار التي يختارها المستخدم: قناة بلا بلد معروف تُقبل فقط لهذه الدول
+SAT_REGION = {c.lower() for c in ARAB_COUNTRIES} | {x.lower() for x in (
+    "Albania Andorra Armenia Austria Azerbaijan Belarus Belgium Bulgaria Croatia Cyprus Denmark Estonia Finland France "
+    "Georgia Germany Greece Hungary Iceland Iran Ireland Israel Italy Kazakhstan Kosovo Kyrgyzstan Latvia Lithuania "
+    "Luxembourg Malta Moldova Monaco Montenegro Netherlands Norway Poland Portugal Romania Russia Serbia Slovakia "
+    "Slovenia Spain Sweden Switzerland Tajikistan Turkey Turkmenistan Ukraine Uzbekistan Afghanistan Pakistan").split()} | {
+    "great britain", "ireland republic", "czech republic", "bosnia and herzegovina", "macedonia", "north macedonia",
+    "san marino", "united kingdom"}
+
+
 def rights_for(comp_ar: str) -> dict | None:
     """صاحب الحقوق في الوطن العربي من config (arab_rights) — مثل جدول الحقوق في Sat Air."""
     for r in CFG.get("arab_rights", []):
@@ -593,12 +603,16 @@ def build_match(m: dict, db: dict, unmatched: dict, sat_count: dict, sat_names: 
             continue
         if any(h.fullmatch(name) for h in hidden):
             continue
+        reach = not countries or any(c.lower() in SAT_REGION for c in countries)
         book = [x for x in channel_book.lookup(name, tokens, arab_sources.ar_norm)
-                if country_ok(x.get("country", ""), countries)]
+                if country_ok(x.get("country", ""), countries) and (x.get("country") or reach)]
+        if any(x.get("country") for x in book):           # بلدها معروف ومطابق: لا نخلط معها قنوات بنفس الاسم بلا بلد
+            book = [x for x in book if x.get("country")]
         info = {"status": "sat", "sat": book} if book else resolve_channel(name, db, countries)
         if info["status"] == "sat":
             # تردد لقناة بنفس الاسم في بلد آخر (Canal+ فرنسا بدل بولندا، beIN العربية بدل أستراليا…) يُرفض
-            good = [x for x in info["sat"] if country_ok(x.get("country", ""), countries)]
+            good = [x for x in info["sat"] if country_ok(x.get("country", ""), countries)
+                    and (x.get("country") not in ("", "undefined", None) or reach)]
             if not good:
                 info = {"status": "unmatched", "sat": []}
             else:
@@ -716,6 +730,41 @@ def apply_arab(r: dict, tv: list[dict], comp_ar: str, db: dict, unmatched: dict,
     r["commentator"] = next((a["commentator"] for a in arab_info if a["commentator"]), "")
 
 
+NETWORKS: list[dict] = []
+
+
+def add_networks(r: dict, comp_ar: str, sat_count: dict, sat_names: dict):
+    """الشبكات التي تنقل البطولة (networks.json) تُضاف للمباراة إذا لم تكن قنواتها فيها أصلاً."""
+    n = arab_sources.ar_norm(comp_ar)
+    if not n:
+        return
+    have = {(s["position"], int(s["frequency"])) for c in r["channels"] for s in c["sat"]}
+    names = {frozenset(tokens(c["name"])) for c in r["channels"]}
+    for net in NETWORKS:
+        hit = False
+        for c in net.get("competitions", []):
+            m = arab_sources.ar_norm(c)
+            if m == n or (len(n) >= 8 and len(m) >= 8 and (m.startswith(n) or n.startswith(m))):
+                hit = True
+                break
+        if not hit or frozenset(tokens(net["network"])) in names:
+            continue
+        sats = []
+        for x in fix_positions(net.get("satellites", [])):
+            if (x["position"], int(x["frequency"])) in have:
+                continue
+            x.setdefault("fec", ""); x.setdefault("standard", ""); x.setdefault("country", "")
+            x["satellite_ar"] = CFG["satellites_ar"].get(x["position"], x.get("satellite_ar") or x["satellite"])
+            sat_count[x["position"]] = sat_count.get(x["position"], 0) + 1
+            sat_names.setdefault(x["position"], x["satellite_ar"])
+            have.add((x["position"], int(x["frequency"])))
+            sats.append(x)
+        if sats:
+            sats.sort(key=sat_sort_key)
+            r["channels"].append({"name": net["network"], "countries": [], "arab_rights": False, "network": True,
+                                  "free": any(x["free"] for x in sats), "sat": sats})
+
+
 def day_label(d: date, today: date) -> str:
     return {-1: "أمس", 0: "اليوم", 1: "غداً"}.get((d - today).days, ar_date(datetime.combine(d, datetime.min.time())))
 
@@ -733,6 +782,9 @@ def main():
     CFG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
     DEBUG = args.debug
     channel_book.load(ROOT, tokens, arab_sources.ar_norm, log)
+    nf = ROOT / "networks.json"
+    NETWORKS[:] = json.loads(nf.read_text(encoding="utf-8")).get("networks", []) if nf.exists() else []
+    log(f"• جدول الحقوق: {len(NETWORKS)} شبكة")
     tz = ZoneInfo(CFG["timezone"])
     today = datetime.now(tz).date()
     first = date.fromisoformat(args.date) if args.date else today
@@ -848,6 +900,7 @@ def main():
                 e[3], e[1] = comp_rank[e[5]]
             apply_arab(r, arab_sources.merge_tv(arab_all, r["home"], r["away"], r["_ko"]), e[1], db,
                        unmatched, sat_count, sat_names)
+            add_networks(r, e[1], sat_count, sat_names)
             if not r.get("venue"):
                 r["venue"] = arab_sources.stadium(arab_all, r["home"], r["away"], r["_ko"])
             r.pop("_ko", None)

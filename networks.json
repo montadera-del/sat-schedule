@@ -1,0 +1,3066 @@
+{
+ "_readme": "جدول الحقوق: كل شبكة والبطولات التي تنقلها. بدايته من Sat Air (بإذن صاحبه) في 2026-12-06، وبعدها أنت تعدّله. تُضاف الشبكة لكل مباراة من بطولاتها إذا لم تكن قنواتها موجودة.",
+ "networks": [
+  {
+   "network": "CANAL+SPORT",
+   "competitions": [
+    "الدوري البولندي الممتاز",
+    "الدوري الإسباني",
+    "الدوري الإسباني الدرجة الثانية"
+   ],
+   "satellites": [
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 11278,
+     "polarization": "V",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 11488,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 11449,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 10719,
+     "polarization": "V",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "CANAL+EXTRA",
+   "competitions": [
+    "الدوري الإنجليزي الممتاز",
+    "دوري أبطال أوروبا",
+    "كأس السوبر الأوروبي"
+   ],
+   "satellites": [
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 11278,
+     "polarization": "V",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 11411,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "Eleven Sports",
+   "competitions": [
+    "الدوري الإيطالي",
+    "الدوري الفرنسي",
+    "الدوري الألماني",
+    "الدوري البرتغالي الممتاز",
+    "الدوري البلجيكي",
+    "كأس السوبر الإسباني",
+    "كأس فرنسا",
+    "كأس السوبر الفرنسي",
+    "الدوري الألماني الدرجة الثانية"
+   ],
+   "satellites": [
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 10796,
+     "polarization": "V",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 11117,
+     "polarization": "V",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "Nova Sprots",
+   "competitions": [
+    "الدوري الإنجليزي الممتاز",
+    "الدوري الألماني",
+    "الدوري الفرنسي",
+    "الدوري الهولندي الممتاز",
+    "الدوري البلجيكي",
+    "دوري البطولة الإنجليزية",
+    "الدوري الإنجليزي الدرجة الثانية",
+    "كأس الرابطة الإنجليزية",
+    "كأس إيطاليا",
+    "كأس السوبر الإيطالي",
+    "كأس فرنسا",
+    "كأس السوبر الفرنسي"
+   ],
+   "satellites": [
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 11804,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Apollo",
+     "package": "ضيقة"
+    },
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 12130,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Apollo",
+     "package": "ضيقة"
+    },
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 12169,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Apollo",
+     "package": "ضيقة"
+    },
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 11938,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Apollo",
+     "package": "ضيقة"
+    }
+   ]
+  },
+  {
+   "network": "Sport 1–6 (Israel)",
+   "competitions": [
+    "الدوري الإنجليزي الممتاز",
+    "الدوري الإيطالي",
+    "الدوري الألماني",
+    "الدوري التركي الممتاز",
+    "الدوري البرتغالي الممتاز",
+    "الدوري الهولندي الممتاز",
+    "الدوري البلجيكي",
+    "دوري الدرجة الأولى الأرجنتيني",
+    "الدوري البرازيلي",
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي",
+    "دوري أبطال آسيا للنخبة",
+    "دوري البطولة الإنجليزية",
+    "الدوري الإنجليزي الدرجة الثانية",
+    "كأس الاتحاد الإنجليزي",
+    "كأس الرابطة الإنجليزية",
+    "درع الاتحاد الإنجليزي",
+    "كوبا ليبرتادوريس",
+    "كوبا سودا أمريكانا",
+    "كأس ملك إسبانيا",
+    "كأس السوبر الإسباني",
+    "كأس إيطاليا",
+    "كأس السوبر الإيطالي",
+    "كأس ألمانيا",
+    "كأس السوبر الألماني",
+    "كأس فرنسا"
+   ],
+   "satellites": [
+    {
+     "position": "4.0W",
+     "satellite": "Amos 4.0W",
+     "satellite_ar": "اموس",
+     "frequency": 11258,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "ONE / ONE 2 (Israel)",
+   "competitions": [
+    "الدوري الإسباني",
+    "الدوري الإيطالي",
+    "الدوري الإسباني الدرجة الثانية"
+   ],
+   "satellites": [
+    {
+     "position": "4.0W",
+     "satellite": "Amos 4.0W",
+     "satellite_ar": "اموس",
+     "frequency": 11258,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "Cosmote Sport",
+   "competitions": [
+    "الدوري الإسباني",
+    "الدوري الإيطالي",
+    "الدوري البرتغالي الممتاز",
+    "الدوري السعودي للمحترفين",
+    "الدوري اليوناني",
+    "دوري أبطال أوروبا",
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي",
+    "كأس السوبر الأوروبي",
+    "كوبا ليبرتادوريس",
+    "دوري البطولة الإنجليزية",
+    "كأس الاتحاد الإنجليزي",
+    "الدوري الإسباني الدرجة الثانية"
+   ],
+   "satellites": [
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 11804,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Apollo",
+     "package": "ضيقة"
+    },
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 12130,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Apollo",
+     "package": "ضيقة"
+    },
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 12169,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Apollo",
+     "package": "ضيقة"
+    },
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 11938,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Apollo",
+     "package": "ضيقة"
+    }
+   ]
+  },
+  {
+   "network": "Polsat Sport",
+   "competitions": [
+    "الدوري الهولندي الممتاز",
+    "الدوري الإسكتلندي الممتاز",
+    "الدوري السعودي للمحترفين",
+    "الدوري البرازيلي",
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي",
+    "كوبا ليبرتادوريس",
+    "كوبا سودا أمريكانا",
+    "كأس فرنسا"
+   ],
+   "satellites": [
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 11117,
+     "polarization": "V",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 12265,
+     "polarization": "V",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 12284,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 10911,
+     "polarization": "V",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "TVP SPORT",
+   "competitions": [
+    "الدوري البولندي الممتاز",
+    "دوري أبطال أوروبا",
+    "كأس ملك إسبانيا"
+   ],
+   "satellites": [
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 11449,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 10719,
+     "polarization": "V",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 12265,
+     "polarization": "V",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "Sky Sport Italy",
+   "competitions": [
+    "الدوري الإنجليزي الممتاز",
+    "الدوري الإيطالي",
+    "الدوري الألماني",
+    "الدوري الفرنسي",
+    "دوري أبطال أوروبا",
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي",
+    "كأس ألمانيا",
+    "كأس السوبر الألماني",
+    "الدوري الألماني الدرجة الثانية",
+    "الدوري الإيطالي الدرجة الثانية"
+   ],
+   "satellites": [
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 11958,
+     "polarization": "V",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "ليست مكسورة",
+     "package": "عامة"
+    },
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 11996,
+     "polarization": "V",
+     "symbol_rate": 29900,
+     "free": false,
+     "encryption": "ليست مكسورة",
+     "package": "عامة"
+    },
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 12073,
+     "polarization": "V",
+     "symbol_rate": 29900,
+     "free": false,
+     "encryption": "ليست مكسورة",
+     "package": "عامة"
+    },
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 12341,
+     "polarization": "V",
+     "symbol_rate": 29900,
+     "free": false,
+     "encryption": "ليست مكسورة",
+     "package": "عامة"
+    },
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 11843,
+     "polarization": "V",
+     "symbol_rate": 29900,
+     "free": false,
+     "encryption": "ليست مكسورة",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "Diema Sport",
+   "competitions": [
+    "الدوري الإنجليزي الممتاز",
+    "الدوري الألماني",
+    "الدوري الفرنسي",
+    "دوري أبطال آسيا للنخبة",
+    "دوري البطولة الإنجليزية",
+    "الدوري الإنجليزي الدرجة الثانية",
+    "كأس الاتحاد الإنجليزي",
+    "كأس الرابطة الإنجليزية",
+    "درع الاتحاد الإنجليزي",
+    "كأس السوبر الفرنسي",
+    "كأس ألمانيا",
+    "كأس السوبر الألماني",
+    "الدوري الألماني الدرجة الثانية"
+   ],
+   "satellites": [
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 12673,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    }
+   ]
+  },
+  {
+   "network": "SPORT TV",
+   "competitions": [
+    "الدوري الإيطالي",
+    "الدوري الفرنسي",
+    "الدوري البرتغالي الممتاز",
+    "الدوري التركي الممتاز",
+    "الدوري الهولندي الممتاز",
+    "الدوري الإسكتلندي الممتاز",
+    "دوري الدرجة الأولى الأرجنتيني",
+    "الدوري السعودي للمحترفين",
+    "دوري أبطال أوروبا",
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي",
+    "كوبا ليبرتادوريس",
+    "كوبا سودا أمريكانا",
+    "دوري البطولة الإنجليزية",
+    "كأس الاتحاد الإنجليزي",
+    "كأس الرابطة الإنجليزية",
+    "درع الاتحاد الإنجليزي",
+    "كأس ملك إسبانيا",
+    "كأس فرنسا",
+    "كأس إيطاليا",
+    "كأس السوبر الإيطالي",
+    "كأس أمم أفريقيا",
+    "دوري الأمم الأوروبية"
+   ],
+   "satellites": [
+    {
+     "position": "30.0W",
+     "satellite": "Hispasat 30.0W",
+     "satellite_ar": "هيسباسات",
+     "frequency": 12360,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "DAZN Portugal",
+   "competitions": [
+    "الدوري الإنجليزي الممتاز",
+    "الدوري الإسباني",
+    "الدوري الألماني",
+    "الدوري البلجيكي",
+    "دوري أبطال أوروبا",
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي",
+    "كأس السوبر الأوروبي",
+    "دوري البطولة الإنجليزية",
+    "الدوري الإنجليزي الدرجة الثانية",
+    "كأس السوبر الفرنسي",
+    "الدوري الإسباني الدرجة الثانية",
+    "الدوري الألماني الدرجة الثانية"
+   ],
+   "satellites": [
+    {
+     "position": "30.0W",
+     "satellite": "Hispasat 30.0W",
+     "satellite_ar": "هيسباسات",
+     "frequency": 12399,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "5Sport / 5Plus / 5Live / 5Stars (Israel)",
+   "competitions": [
+    "الدوري الفرنسي",
+    "الدوري الإسكتلندي الممتاز",
+    "دوري أبطال أوروبا",
+    "كأس السوبر الأوروبي",
+    "دوري أبطال أفريقيا",
+    "كأس الكونفدرالية",
+    "كأس السوبر الأفريقي",
+    "كأس السوبر الفرنسي",
+    "كأس أمم أفريقيا",
+    "الدوري الفرنسي الدرجة الثانية",
+    "الدوري الإيطالي الدرجة الثانية"
+   ],
+   "satellites": [
+    {
+     "position": "4.0W",
+     "satellite": "Amos 4.0W",
+     "satellite_ar": "اموس",
+     "frequency": 11258,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "CANAL+ France",
+   "competitions": [
+    "الدوري الإنجليزي الممتاز",
+    "دوري أبطال أوروبا",
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي",
+    "كأس السوبر الأوروبي"
+   ],
+   "satellites": [
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 12012,
+     "polarization": "V",
+     "symbol_rate": 29700,
+     "free": false,
+     "encryption": "ليست مكسورة",
+     "package": "عامة"
+    },
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 12090,
+     "polarization": "V",
+     "symbol_rate": 29700,
+     "free": false,
+     "encryption": "ليست مكسورة",
+     "package": "عامة"
+    },
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 12402,
+     "polarization": "V",
+     "symbol_rate": 29700,
+     "free": false,
+     "encryption": "ليست مكسورة",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "beIN SPORTS FR",
+   "competitions": [
+    "الدوري الإسباني",
+    "الدوري الإيطالي",
+    "الدوري الألماني",
+    "الدوري التركي الممتاز",
+    "دوري البطولة الإنجليزية",
+    "الدوري الإنجليزي الدرجة الثانية",
+    "كأس الاتحاد الإنجليزي",
+    "كأس الرابطة الإنجليزية للمحترفين",
+    "درع الاتحاد الإنجليزي",
+    "كأس ملك إسبانيا",
+    "كأس السوبر الإسباني",
+    "كأس إيطاليا",
+    "كأس السوبر الإيطالي",
+    "كأس ألمانيا",
+    "كأس السوبر الألماني",
+    "كأس أمم أفريقيا",
+    "دوري أبطال أفريقيا",
+    "كأس الكونفدرالية الأفريقية",
+    "كأس السوبر الأفريقي",
+    "الدوري الإسباني الدرجة الثانية",
+    "الدوري الفرنسي الدرجة الثانية"
+   ],
+   "satellites": [
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 12168,
+     "polarization": "V",
+     "symbol_rate": 29700,
+     "free": false,
+     "encryption": "ليست مكسورة",
+     "package": "ضيقة"
+    },
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 11856,
+     "polarization": "V",
+     "symbol_rate": 29700,
+     "free": false,
+     "encryption": "ليست مكسورة",
+     "package": "ضيقة"
+    },
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 12324,
+     "polarization": "V",
+     "symbol_rate": 29700,
+     "free": false,
+     "encryption": "ليست مكسورة",
+     "package": "ضيقة"
+    }
+   ]
+  },
+  {
+   "network": "Movistar Plus+",
+   "competitions": [
+    "الدوري الإنجليزي الممتاز",
+    "الدوري الإسباني",
+    "الدوري الإيطالي",
+    "الدوري الألماني",
+    "دوري الدرجة الأولى الأرجنتيني",
+    "دوري أبطال أوروبا",
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي",
+    "كأس السوبر الأوروبي",
+    "كوبا ليبرتادوريس",
+    "كوبا سودا أمريكانا",
+    "كأس ملك إسبانيا",
+    "كأس السوبر الإسباني",
+    "كأس السوبر الإيطالي",
+    "كأس أمم أفريقيا",
+    "الدوري الإسباني الدرجة الثانية"
+   ],
+   "satellites": [
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 11259,
+     "polarization": "V",
+     "symbol_rate": 22000,
+     "free": false,
+     "encryption": "VIP",
+     "package": "ضيقة"
+    },
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 10758,
+     "polarization": "V",
+     "symbol_rate": 22000,
+     "free": false,
+     "encryption": "VIP",
+     "package": "ضيقة"
+    },
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 10979,
+     "polarization": "V",
+     "symbol_rate": 22000,
+     "free": false,
+     "encryption": "VIP",
+     "package": "ضيقة"
+    },
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 10936,
+     "polarization": "V",
+     "symbol_rate": 22000,
+     "free": false,
+     "encryption": "VIP",
+     "package": "ضيقة"
+    },
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 10818,
+     "polarization": "V",
+     "symbol_rate": 22000,
+     "free": false,
+     "encryption": "VIP",
+     "package": "ضيقة"
+    }
+   ]
+  },
+  {
+   "network": "DAZN Spain",
+   "competitions": [
+    "الدوري الإنجليزي الممتاز",
+    "الدوري الإسباني",
+    "الدوري الإيطالي",
+    "الدوري الألماني",
+    "الدوري البلجيكي",
+    "الدوري السعودي للمحترفين",
+    "كأس إيطاليا",
+    "كأس السوبر الإيطالي",
+    "كأس ألمانيا",
+    "كأس السوبر الألماني",
+    "الدوري الألماني الدرجة الثانية"
+   ],
+   "satellites": [
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 10788,
+     "polarization": "V",
+     "symbol_rate": 22000,
+     "free": false,
+     "encryption": "VIP",
+     "package": "ضيقة"
+    },
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 11156,
+     "polarization": "V",
+     "symbol_rate": 22000,
+     "free": false,
+     "encryption": "VIP",
+     "package": "ضيقة"
+    },
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 10979,
+     "polarization": "V",
+     "symbol_rate": 22000,
+     "free": false,
+     "encryption": "VIP",
+     "package": "ضيقة"
+    },
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 10758,
+     "polarization": "V",
+     "symbol_rate": 22000,
+     "free": false,
+     "encryption": "VIP",
+     "package": "ضيقة"
+    }
+   ]
+  },
+  {
+   "network": "Sportdigital",
+   "competitions": [
+    "الدوري البرتغالي الممتاز",
+    "دوري الدرجة الأولى الأرجنتيني",
+    "الدوري البلجيكي",
+    "الدوري الإسكتلندي الممتاز",
+    "الدوري البولندي الممتاز",
+    "دوري أبطال آسيا للنخبة",
+    "كوبا ليبرتادوريس",
+    "كوبا سودا أمريكانا",
+    "كأس السوبر الإسباني"
+   ],
+   "satellites": [
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 11186,
+     "polarization": "V",
+     "symbol_rate": 22000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    }
+   ]
+  },
+  {
+   "network": "Sky Sport Germany",
+   "competitions": [
+    "الدوري الإنجليزي الممتاز",
+    "الدوري الألماني",
+    "كأس ألمانيا",
+    "كأس السوبر الألماني"
+   ],
+   "satellites": [
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 11914,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    },
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 11758,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    },
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 12304,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    },
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 12032,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    },
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 11798,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    },
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 12382,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    }
+   ]
+  },
+  {
+   "network": "Sky Sport Austria",
+   "competitions": [
+    "الدوري الإنجليزي الممتاز",
+    "الدوري الألماني",
+    "الدوري النمساوي",
+    "دوري أبطال أوروبا",
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي",
+    "كأس السوبر الأوروبي"
+   ],
+   "satellites": [
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 12032,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    },
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 11992,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    },
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 11758,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    },
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 12382,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    },
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 12304,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    },
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 11914,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    }
+   ]
+  },
+  {
+   "network": "MAX Sport",
+   "competitions": [
+    "الدوري الإسباني",
+    "الدوري الهولندي الممتاز",
+    "الدوري التركي الممتاز",
+    "دوري أبطال أوروبا",
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي",
+    "كوبا ليبرتادوريس",
+    "كوبا سودا أمريكانا",
+    "كأس فرنسا",
+    "كأس إيطاليا",
+    "كأس السوبر الإيطالي",
+    "كأس أمم أفريقيا",
+    "الدوري الإسباني الدرجة الثانية"
+   ],
+   "satellites": [
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 12713,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    },
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 12673,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    },
+    {
+     "position": "1.9E",
+     "satellite": "Bulgariasat 1.9E",
+     "satellite_ar": "البلغاري",
+     "frequency": 12303,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "1.9E",
+     "satellite": "Bulgariasat 1.9E",
+     "satellite_ar": "البلغاري",
+     "frequency": 12322,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "RING - bTV Action",
+   "competitions": [
+    "الدوري الإيطالي",
+    "الدوري البرتغالي الممتاز",
+    "الدوري الهولندي الممتاز",
+    "دوري أبطال أوروبا",
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي",
+    "كأس السوبر الأوروبي",
+    "كأس ملك إسبانيا",
+    "كأس السوبر الإسباني"
+   ],
+   "satellites": [
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 12673,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    },
+    {
+     "position": "1.9E",
+     "satellite": "Bulgariasat 1.9E",
+     "satellite_ar": "البلغاري",
+     "frequency": 12322,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "1.9E",
+     "satellite": "Bulgariasat 1.9E",
+     "satellite_ar": "البلغاري",
+     "frequency": 12341,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "Arena Sport Croatia",
+   "competitions": [
+    "الدوري الإنجليزي الممتاز",
+    "الدوري الإيطالي",
+    "الدوري الفرنسي",
+    "الدوري البرتغالي الممتاز",
+    "الدوري الإسكتلندي الممتاز",
+    "الدوري البلجيكي",
+    "الدوري البولندي الممتاز",
+    "دوري الدرجة الأولى الأرجنتيني",
+    "الدوري البرازيلي",
+    "دوري أبطال أوروبا",
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي",
+    "كأس السوبر الأوروبي",
+    "كوبا ليبرتادوريس",
+    "كوبا سودا أمريكانا",
+    "كأس الاتحاد الإنجليزي",
+    "درع الاتحاد الإنجليزي",
+    "كأس الرابطة الإنجليزية",
+    "كأس ملك إسبانيا",
+    "كأس السوبر الإسباني",
+    "كأس إيطاليا",
+    "كأس السوبر الإيطالي",
+    "كأس ألمانيا",
+    "كأس السوبر الألماني"
+   ],
+   "satellites": [
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 11678,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 11554,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 11512,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 11595,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 11637,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "Ziggo Sport",
+   "competitions": [
+    "الدوري الإسباني",
+    "الدوري الإيطالي",
+    "الدوري البرتغالي الممتاز",
+    "الدوري البلجيكي",
+    "دوري أبطال أوروبا",
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي",
+    "كأس السوبر الأوروبي",
+    "كأس إيطاليا",
+    "كأس السوبر الإيطالي",
+    "كأس ألمانيا",
+    "كأس السوبر الألماني",
+    "كأس أمم أفريقيا",
+    "الدوري الإسباني الدرجة الثانية"
+   ],
+   "satellites": [
+    {
+     "position": "23.5E",
+     "satellite": "Astra 23.5E",
+     "satellite_ar": "استرا 23",
+     "frequency": 12129,
+     "polarization": "V",
+     "symbol_rate": 29900,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    }
+   ]
+  },
+  {
+   "network": "CANAL+SPORT CZ",
+   "competitions": [
+    "الدوري الإنجليزي الممتاز"
+   ],
+   "satellites": [
+    {
+     "position": "23.5E",
+     "satellite": "Astra 23.5E",
+     "satellite_ar": "استرا 23",
+     "frequency": 11973,
+     "polarization": "V",
+     "symbol_rate": 29900,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    },
+    {
+     "position": "23.5E",
+     "satellite": "Astra 23.5E",
+     "satellite_ar": "استرا 23",
+     "frequency": 12012,
+     "polarization": "V",
+     "symbol_rate": 29900,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    }
+   ]
+  },
+  {
+   "network": "ESPN Netherlands",
+   "competitions": [
+    "الدوري الهولندي الممتاز",
+    "كوبا ليبرتادوريس",
+    "كوبا سودا أمريكانا",
+    "دوري أبطال آسيا للنخبة"
+   ],
+   "satellites": [
+    {
+     "position": "23.5E",
+     "satellite": "Astra 23.5E",
+     "satellite_ar": "استرا 23",
+     "frequency": 11739,
+     "polarization": "V",
+     "symbol_rate": 29900,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    },
+    {
+     "position": "23.5E",
+     "satellite": "Astra 23.5E",
+     "satellite_ar": "استرا 23",
+     "frequency": 11856,
+     "polarization": "V",
+     "symbol_rate": 29900,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    }
+   ]
+  },
+  {
+   "network": "Digi Sport",
+   "competitions": [
+    "الدوري الإسباني",
+    "الدوري الإيطالي",
+    "الدوري الألماني",
+    "الدوري الروماني",
+    "دوري أبطال أوروبا",
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي",
+    "كأس السوبر الأوروبي",
+    "كأس ملك إسبانيا",
+    "الدوري الألماني الدرجة الثانية"
+   ],
+   "satellites": [
+    {
+     "position": "0.8W",
+     "satellite": "Thor 0.8W",
+     "satellite_ar": "ثور",
+     "frequency": 11823,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    },
+    {
+     "position": "0.8W",
+     "satellite": "Thor 0.8W",
+     "satellite_ar": "ثور",
+     "frequency": 12687,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    }
+   ]
+  },
+  {
+   "network": "Spíler TV",
+   "competitions": [
+    "الدوري الإنجليزي الممتاز",
+    "الدوري الإسباني",
+    "الدوري الألماني",
+    "الدوري السعودي للمحترفين",
+    "كأس فرنسا",
+    "كأس الاتحاد الإنجليزي"
+   ],
+   "satellites": [
+    {
+     "position": "0.8W",
+     "satellite": "Thor 0.8W",
+     "satellite_ar": "ثور",
+     "frequency": 12130,
+     "polarization": "H",
+     "symbol_rate": 28000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    },
+    {
+     "position": "0.8W",
+     "satellite": "Thor 0.8W",
+     "satellite_ar": "ثور",
+     "frequency": 11727,
+     "polarization": "V",
+     "symbol_rate": 28000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    }
+   ]
+  },
+  {
+   "network": "Match 4",
+   "competitions": [
+    "الدوري الإنجليزي الممتاز",
+    "الدوري الألماني",
+    "دوري البطولة الإنجليزية",
+    "كأس ألمانيا",
+    "كأس السوبر الألماني",
+    "كأس الاتحاد الإنجليزي",
+    "الدوري الألماني الدرجة الثانية"
+   ],
+   "satellites": [
+    {
+     "position": "0.8W",
+     "satellite": "Thor 0.8W",
+     "satellite_ar": "ثور",
+     "frequency": 12188,
+     "polarization": "V",
+     "symbol_rate": 28000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "0.8W",
+     "satellite": "Thor 0.8W",
+     "satellite_ar": "ثور",
+     "frequency": 12148,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "Arena 4",
+   "competitions": [
+    "الدوري الإيطالي",
+    "الدوري الألماني",
+    "دوري البطولة الإنجليزية",
+    "كأس ألمانيا",
+    "كأس السوبر الألماني",
+    "كأس الاتحاد الإنجليزي",
+    "الدوري الألماني الدرجة الثانية"
+   ],
+   "satellites": [
+    {
+     "position": "0.8W",
+     "satellite": "Thor 0.8W",
+     "satellite_ar": "ثور",
+     "frequency": 12188,
+     "polarization": "V",
+     "symbol_rate": 28000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "0.8W",
+     "satellite": "Thor 0.8W",
+     "satellite_ar": "ثور",
+     "frequency": 12148,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "Nova Sport CZ",
+   "competitions": [
+    "الدوري الإسباني",
+    "الدوري الإيطالي",
+    "الدوري الألماني",
+    "الدوري الفرنسي",
+    "الدوري الهولندي الممتاز",
+    "دوري أبطال أوروبا",
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي",
+    "كأس السوبر الأوروبي",
+    "دوري البطولة الإنجليزية",
+    "كأس الاتحاد الإنجليزي",
+    "كأس الرابطة الإنجليزية",
+    "درع الاتحاد الإنجليزي",
+    "كأس السوبر الإسباني",
+    "كأس ألمانيا",
+    "كأس السوبر الألماني",
+    "كأس فرنسا",
+    "الدوري الإسباني الدرجة الثانية"
+   ],
+   "satellites": [
+    {
+     "position": "0.8W",
+     "satellite": "Thor 0.8W",
+     "satellite_ar": "ثور",
+     "frequency": 12380,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    },
+    {
+     "position": "0.8W",
+     "satellite": "Thor 0.8W",
+     "satellite_ar": "ثور",
+     "frequency": 12456,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    },
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 11055,
+     "polarization": "V",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "23.5E",
+     "satellite": "Astra 23.5E",
+     "satellite_ar": "استرا 23",
+     "frequency": 11973,
+     "polarization": "V",
+     "symbol_rate": 29900,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    },
+    {
+     "position": "23.5E",
+     "satellite": "Astra 23.5E",
+     "satellite_ar": "استرا 23",
+     "frequency": 12090,
+     "polarization": "V",
+     "symbol_rate": 29900,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    }
+   ]
+  },
+  {
+   "network": "Arena Sport Serbia",
+   "competitions": [
+    "الدوري الإنجليزي الممتاز",
+    "الدوري الإسباني",
+    "الدوري الإيطالي",
+    "الدوري الألماني",
+    "الدوري الفرنسي",
+    "الدوري البرتغالي الممتاز",
+    "الدوري الهولندي الممتاز",
+    "الدوري التركي الممتاز",
+    "الدوري البلجيكي",
+    "دوري الدرجة الأولى الأرجنتيني",
+    "الدوري البرازيلي",
+    "الدوري النرويجي",
+    "الدوري الدنماركي",
+    "الدوري الصربي الممتاز",
+    "الدوري البولندي الممتاز",
+    "الدوري الروسي",
+    "الدوري السويدي الممتاز",
+    "الدوري الروماني",
+    "دوري أبطال أوروبا",
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي",
+    "كأس السوبر الأوروبي",
+    "كوبا ليبرتادوريس",
+    "كوبا سودا أمريكانا",
+    "دوري البطولة الإنجليزية",
+    "الدوري الإنجليزي الدرجة الثانية",
+    "كأس الاتحاد الإنجليزي",
+    "الدوري الإسباني الدرجة الثانية",
+    "الدوري الألماني الدرجة الثانية"
+   ],
+   "satellites": [
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 11366,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Apollo",
+     "package": "عامة"
+    },
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 11429,
+     "polarization": "V",
+     "symbol_rate": 28330,
+     "free": false,
+     "encryption": "Apollo",
+     "package": "عامة"
+    },
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 10721,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Apollo",
+     "package": "عامة"
+    },
+    {
+     "position": "23.5E",
+     "satellite": "Astra 23.5E",
+     "satellite_ar": "استرا 23",
+     "frequency": 12402,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "ليست مكسورة",
+     "package": "ضيقة"
+    },
+    {
+     "position": "23.5E",
+     "satellite": "Astra 23.5E",
+     "satellite_ar": "استرا 23",
+     "frequency": 12422,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "ليست مكسورة",
+     "package": "ضيقة"
+    },
+    {
+     "position": "23.5E",
+     "satellite": "Astra 23.5E",
+     "satellite_ar": "استرا 23",
+     "frequency": 12246,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "ليست مكسورة",
+     "package": "ضيقة"
+    },
+    {
+     "position": "23.5E",
+     "satellite": "Astra 23.5E",
+     "satellite_ar": "استرا 23",
+     "frequency": 12304,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "ليست مكسورة",
+     "package": "ضيقة"
+    },
+    {
+     "position": "23.5E",
+     "satellite": "Astra 23.5E",
+     "satellite_ar": "استرا 23",
+     "frequency": 12460,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "ليست مكسورة",
+     "package": "ضيقة"
+    },
+    {
+     "position": "23.5E",
+     "satellite": "Astra 23.5E",
+     "satellite_ar": "استرا 23",
+     "frequency": 12480,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "ليست مكسورة",
+     "package": "ضيقة"
+    },
+    {
+     "position": "23.5E",
+     "satellite": "Astra 23.5E",
+     "satellite_ar": "استرا 23",
+     "frequency": 12441,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "ليست مكسورة",
+     "package": "ضيقة"
+    }
+   ]
+  },
+  {
+   "network": "Arena Sport Bosnia",
+   "competitions": [
+    "الدوري الإنجليزي الممتاز",
+    "الدوري الإسباني",
+    "الدوري الإيطالي",
+    "الدوري الألماني",
+    "الدوري الفرنسي",
+    "الدوري البرتغالي الممتاز",
+    "الدوري الهولندي الممتاز",
+    "الدوري التركي الممتاز",
+    "الدوري الإسكتلندي الممتاز",
+    "الدوري الروسي",
+    "الدوري الصربي الممتاز",
+    "دوري الدرجة الأولى الأرجنتيني",
+    "الدوري البرازيلي",
+    "الدوري الكرواتي الممتاز",
+    "الدوري البولندي الممتاز",
+    "دوري أبطال أوروبا",
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي",
+    "كأس السوبر الأوروبي",
+    "دوري البطولة الإنجليزية",
+    "الدوري الإنجليزي الدرجة الثانية",
+    "كأس الاتحاد الإنجليزي",
+    "الدوري الإسباني الدرجة الثانية",
+    "الدوري الألماني الدرجة الثانية"
+   ],
+   "satellites": [
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 11595,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Apollo",
+     "package": "عامة"
+    },
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 11231,
+     "polarization": "V",
+     "symbol_rate": 42000,
+     "free": false,
+     "encryption": "Apollo",
+     "package": "عامة"
+    },
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 11471,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Apollo",
+     "package": "عامة"
+    },
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 11554,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Apollo",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "Super Sport",
+   "competitions": [
+    "الدوري الإنجليزي الممتاز",
+    "الدوري الإسباني",
+    "الدوري الفرنسي",
+    "الدوري الهولندي الممتاز",
+    "الدوري التركي الممتاز",
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي",
+    "كأس الاتحاد الإنجليزي",
+    "كأس الرابطة الإنجليزية",
+    "درع الاتحاد الإنجليزي",
+    "كأس ملك إسبانيا",
+    "كأس السوبر الإسباني",
+    "كأس ألمانيا",
+    "كأس السوبر الألماني",
+    "كأس فرنسا",
+    "كأس السوبر الفرنسي",
+    "الدوري الإسباني الدرجة الثانية",
+    "الدوري الفرنسي الدرجة الثانية"
+   ],
+   "satellites": [
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 10845,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 10804,
+     "polarization": "H",
+     "symbol_rate": 29950,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 10762,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "Tring Sport",
+   "competitions": [
+    "الدوري الإيطالي",
+    "الدوري الألماني",
+    "دوري أبطال أوروبا",
+    "كأس السوبر الأوروبي",
+    "كأس إيطاليا",
+    "كأس السوبر الإيطالي",
+    "الدوري الألماني الدرجة الثانية"
+   ],
+   "satellites": [
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 10804,
+     "polarization": "H",
+     "symbol_rate": 29950,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 10887,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 10845,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "Sportklub Croatia",
+   "competitions": [
+    "الدوري الإسباني",
+    "الدوري الألماني",
+    "الدوري التركي الممتاز",
+    "الدوري السعودي للمحترفين",
+    "دوري أبطال آسيا للنخبة",
+    "كأس أمم أفريقيا",
+    "دوري أبطال أفريقيا",
+    "كأس الكونفدرالية",
+    "الدوري الألماني الدرجة الثانية"
+   ],
+   "satellites": [
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 11471,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 11678,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 11387,
+     "polarization": "H",
+     "symbol_rate": 32000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 11595,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "L'Équipe France",
+   "competitions": [
+    "كأس ملك إسبانيا",
+    "كأس السوبر الإسباني",
+    "كأس ألمانيا"
+   ],
+   "satellites": [
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 11895,
+     "polarization": "V",
+     "symbol_rate": 29700,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "SportKlub Slovenia",
+   "competitions": [
+    "الدوري الإسباني",
+    "الدوري البرتغالي الممتاز",
+    "الدوري التركي الممتاز",
+    "الدوري النمساوي",
+    "الدوري السلوفيني",
+    "دوري أبطال أوروبا",
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي",
+    "كأس السوبر الأوروبي",
+    "دوري أبطال آسيا للنخبة",
+    "دوري أبطال آسيا 2"
+   ],
+   "satellites": [
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 11387,
+     "polarization": "H",
+     "symbol_rate": 32000,
+     "free": false,
+     "encryption": "Apollo",
+     "package": "عامة"
+    },
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 11231,
+     "polarization": "V",
+     "symbol_rate": 42000,
+     "free": false,
+     "encryption": "Apollo",
+     "package": "عامة"
+    },
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 11471,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Apollo",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "Sport CZ",
+   "competitions": [
+    "الدوري الإيطالي",
+    "الدوري التركي الممتاز",
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي",
+    "كأس ملك إسبانيا"
+   ],
+   "satellites": [
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 11055,
+     "polarization": "V",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 11094,
+     "polarization": "V",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "Canal 11",
+   "competitions": [
+    "دوري أبطال آسيا للنخبة",
+    "كأس البرتغال"
+   ],
+   "satellites": [
+    {
+     "position": "30.0W",
+     "satellite": "Hispasat 30.0W",
+     "satellite_ar": "هيسباسات",
+     "frequency": 12437,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "beIN SPORTS",
+   "competitions": [
+    "الدوري الإنجليزي الممتاز",
+    "الدوري الإسباني",
+    "الدوري الفرنسي",
+    "الدوري التركي الممتاز",
+    "دوري أبطال أوروبا",
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي",
+    "كأس السوبر الأوروبي",
+    "دوري أبطال أفريقيا",
+    "كأس الكونفدرالية",
+    "كأس السوبر الأفريقي",
+    "كوبا ليبرتادوريس",
+    "كوبا سودا أمريكانا",
+    "كأس الاتحاد الإنجليزي",
+    "كأس الرابطة الإنجليزية",
+    "دوري البطولة الإنجليزية",
+    "الدوري الإنجليزي الدرجة الثانية",
+    "دوري أبطال آسيا للنخبة",
+    "كأس فرنسا",
+    "كأس أمم أفريقيا"
+   ],
+   "satellites": [
+    {
+     "position": "7.0W",
+     "satellite": "Nilesat 7.0W",
+     "satellite_ar": "نايل سات",
+     "frequency": 11054,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "VIP",
+     "package": "عامة"
+    },
+    {
+     "position": "7.0W",
+     "satellite": "Nilesat 7.0W",
+     "satellite_ar": "نايل سات",
+     "frequency": 11013,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "VIP",
+     "package": "عامة"
+    },
+    {
+     "position": "7.0W",
+     "satellite": "Nilesat 7.0W",
+     "satellite_ar": "نايل سات",
+     "frequency": 12188,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "VIP",
+     "package": "عامة"
+    },
+    {
+     "position": "7.0W",
+     "satellite": "Nilesat 7.0W",
+     "satellite_ar": "نايل سات",
+     "frequency": 12245,
+     "polarization": "V",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "VIP",
+     "package": "عامة"
+    },
+    {
+     "position": "26.0E",
+     "satellite": "Badr 26.0E",
+     "satellite_ar": "بدر 26",
+     "frequency": 10850,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "VIP",
+     "package": "عامة"
+    },
+    {
+     "position": "26.0E",
+     "satellite": "Badr 26.0E",
+     "satellite_ar": "بدر 26",
+     "frequency": 10810,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "VIP",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "Thmanyah",
+   "competitions": [
+    "الدوري السعودي للمحترفين",
+    "كأس خادم الحرمين الشريفين"
+   ],
+   "satellites": [
+    {
+     "position": "26.0E",
+     "satellite": "Badr 26.0E",
+     "satellite_ar": "بدر 26",
+     "frequency": 11919,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": true,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "ON Sport",
+   "competitions": [
+    "الدوري المصري",
+    "كأس مصر",
+    "كأس الرابطة المصرية",
+    "الدوري الإسباني لكرة السلة",
+    "الدوري الإسباني لكرة اليد",
+    "دوري أبطال اوروبا لكرة اليد",
+    "دوري أبطال أوروبا للكرة الطائرة"
+   ],
+   "satellites": [
+    {
+     "position": "7.0W",
+     "satellite": "Nilesat 7.0W",
+     "satellite_ar": "نايل سات",
+     "frequency": 11977,
+     "polarization": "V",
+     "symbol_rate": 27500,
+     "free": true,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "Programme National",
+   "competitions": [
+    "الرابطة المحترفة الجزائرية الأولى",
+    "دوري أبطال أفريقيا",
+    "كأس الكونفدرالية",
+    "كأس السوبر الأفريقي",
+    "كأس أمم أفريقيا"
+   ],
+   "satellites": [
+    {
+     "position": "7.0W",
+     "satellite": "Nilesat 7.0W",
+     "satellite_ar": "نايل سات",
+     "frequency": 11680,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": true,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "22.0W",
+     "satellite": "SES-4 22.0W",
+     "satellite_ar": "إس إي إس",
+     "frequency": 12674,
+     "polarization": "H",
+     "symbol_rate": 20740,
+     "free": true,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "Dubai Sports",
+   "competitions": [
+    "الدوري الهولندي الممتاز",
+    "دوري الدرجة الأولى الأرجنتيني",
+    "الدوري الإماراتي للمحترفين"
+   ],
+   "satellites": [
+    {
+     "position": "7.0W",
+     "satellite": "Nilesat 7.0W",
+     "satellite_ar": "نايل سات",
+     "frequency": 12418,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": true,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "26.0E",
+     "satellite": "Badr 26.0E",
+     "satellite_ar": "بدر 26",
+     "frequency": 12130,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": true,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "Sharjah Sports",
+   "competitions": [
+    "الدوري الإسكتلندي الممتاز",
+    "الدوري الإماراتي للمحترفين"
+   ],
+   "satellites": [
+    {
+     "position": "7.0W",
+     "satellite": "Nilesat 7.0W",
+     "satellite_ar": "نايل سات",
+     "frequency": 11013,
+     "polarization": "V",
+     "symbol_rate": 27500,
+     "free": true,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "KTV Sport",
+   "competitions": [
+    "الدوري الكويتي"
+   ],
+   "satellites": [
+    {
+     "position": "7.0W",
+     "satellite": "Nilesat 7.0W",
+     "satellite_ar": "نايل سات",
+     "frequency": 11054,
+     "polarization": "V",
+     "symbol_rate": 27500,
+     "free": true,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "7.0W",
+     "satellite": "Nilesat 7.0W",
+     "satellite_ar": "نايل سات",
+     "frequency": 12169,
+     "polarization": "V",
+     "symbol_rate": 27500,
+     "free": true,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "26.0E",
+     "satellite": "Badr 26.0E",
+     "satellite_ar": "بدر 26",
+     "frequency": 12523,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": true,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "26.0E",
+     "satellite": "Badr 26.0E",
+     "satellite_ar": "بدر 26",
+     "frequency": 10890,
+     "polarization": "V",
+     "symbol_rate": 27500,
+     "free": true,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "Varzish TV",
+   "competitions": [
+    "الدوري الإنجليزي الممتاز",
+    "الدوري الإيطالي",
+    "الدوري الفرنسي",
+    "الدوري الأوروبي",
+    "دوري أبطال آسيا للنخبة",
+    "دوري أبطال آسيا 2"
+   ],
+   "satellites": [
+    {
+     "position": "52.5E",
+     "satellite": "Al Yah 52.5E",
+     "satellite_ar": "الياه سات 52",
+     "frequency": 11785,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "BISS",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "CT Sport",
+   "competitions": [
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي"
+   ],
+   "satellites": [
+    {
+     "position": "0.8W",
+     "satellite": "Thor 0.8W",
+     "satellite_ar": "ثور",
+     "frequency": 12456,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    },
+    {
+     "position": "23.5E",
+     "satellite": "Astra 23.5E",
+     "satellite_ar": "استرا 23",
+     "frequency": 12344,
+     "polarization": "H",
+     "symbol_rate": 29900,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    }
+   ]
+  },
+  {
+   "network": "Prima Sport",
+   "competitions": [
+    "الدوري الإيطالي",
+    "الدوري البلجيكي",
+    "الدوري السعودي للمحترفين",
+    "الدوري الروماني",
+    "دوري أبطال أوروبا",
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي",
+    "كأس السوبر الأوروبي"
+   ],
+   "satellites": [
+    {
+     "position": "0.8W",
+     "satellite": "Thor 0.8W",
+     "satellite_ar": "ثور",
+     "frequency": 11900,
+     "polarization": "H",
+     "symbol_rate": 28000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    },
+    {
+     "position": "0.8W",
+     "satellite": "Thor 0.8W",
+     "satellite_ar": "ثور",
+     "frequency": 12723,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    },
+    {
+     "position": "39.0E",
+     "satellite": "HellaSat 39.0E",
+     "satellite_ar": "هيلاسات 39",
+     "frequency": 12290,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "M4 Sport",
+   "competitions": [
+    "الدوري المجري الممتاز",
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي"
+   ],
+   "satellites": [
+    {
+     "position": "0.8W",
+     "satellite": "Thor 0.8W",
+     "satellite_ar": "ثور",
+     "frequency": 12149,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "0.8W",
+     "satellite": "Thor 0.8W",
+     "satellite_ar": "ثور",
+     "frequency": 12188,
+     "polarization": "V",
+     "symbol_rate": 28000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "9.0E",
+     "satellite": "Eutel 9.0E",
+     "satellite_ar": "يوتل 9",
+     "frequency": 11958,
+     "polarization": "V",
+     "symbol_rate": 27500,
+     "free": true,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "23.5E",
+     "satellite": "Astra 23.5E",
+     "satellite_ar": "استرا 23",
+     "frequency": 11739,
+     "polarization": "V",
+     "symbol_rate": 29900,
+     "free": false,
+     "encryption": "ليست مكسورة",
+     "package": "ضيقة"
+    }
+   ]
+  },
+  {
+   "network": "TV8 Italy",
+   "competitions": [
+    "دوري أبطال أوروبا",
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي"
+   ],
+   "satellites": [
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 12073,
+     "polarization": "V",
+     "symbol_rate": 29900,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "ZDF Germany",
+   "competitions": [
+    "كأس ألمانيا"
+   ],
+   "satellites": [
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 11362,
+     "polarization": "H",
+     "symbol_rate": 22000,
+     "free": true,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    }
+   ]
+  },
+  {
+   "network": "Servus TV",
+   "competitions": [
+    "كأس ألمانيا"
+   ],
+   "satellites": [
+    {
+     "position": "19.2E",
+     "satellite": "Astra 19.2E",
+     "satellite_ar": "استرا 19",
+     "frequency": 11303,
+     "polarization": "H",
+     "symbol_rate": 22000,
+     "free": true,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    }
+   ]
+  },
+  {
+   "network": "Idman TV",
+   "competitions": [
+    "الدوري الإنجليزي الممتاز",
+    "الدوري الإسباني",
+    "الدوري الألماني"
+   ],
+   "satellites": [
+    {
+     "position": "46.0E",
+     "satellite": "AzerSpace 46.0E",
+     "satellite_ar": "الأذري 46",
+     "frequency": 12687,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": true,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "Ictimai TV",
+   "competitions": [
+    "الدوري الإنجليزي الممتاز",
+    "الدوري الألماني",
+    "دوري أبطال أوروبا",
+    "الدوري الأوروبي"
+   ],
+   "satellites": [
+    {
+     "position": "46.0E",
+     "satellite": "AzerSpace 46.0E",
+     "satellite_ar": "الأذري 46",
+     "frequency": 12687,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": true,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "VRT Belgium",
+   "competitions": [
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي"
+   ],
+   "satellites": [
+    {
+     "position": "23.5E",
+     "satellite": "Astra 23.5E",
+     "satellite_ar": "استرا 23",
+     "frequency": 12188,
+     "polarization": "H",
+     "symbol_rate": 29900,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    }
+   ]
+  },
+  {
+   "network": "HRT Croatia",
+   "competitions": [
+    "دوري أبطال أوروبا",
+    "كأس السوبر الأوروبي",
+    "الدوري الكرواتي الممتاز"
+   ],
+   "satellites": [
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 11595,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "23.5E",
+     "satellite": "Astra 23.5E",
+     "satellite_ar": "استرا 23",
+     "frequency": 12460,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "ليست مكسورة",
+     "package": "ضيقة"
+    }
+   ]
+  },
+  {
+   "network": "Kanal 1 Sport",
+   "competitions": [
+    "الدوري البرتغالي الممتاز",
+    "الدوري الهولندي الممتاز",
+    "الدوري البلجيكي",
+    "الدوري النمساوي",
+    "الدوري الألماني الدرجة الثانية"
+   ],
+   "satellites": [
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 11055,
+     "polarization": "V",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 11094,
+     "polarization": "V",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "TRT Turkey",
+   "competitions": [
+    "دوري أبطال أوروبا",
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي",
+    "كأس السوبر الأوروبي",
+    "كأس إيطاليا",
+    "كأس السوبر الإيطالي",
+    "كأس الاتحاد الإنجليزي"
+   ],
+   "satellites": [
+    {
+     "position": "42.0E",
+     "satellite": "Türksat 42.0E",
+     "satellite_ar": "التركي 42",
+     "frequency": 11054,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": true,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "42.0E",
+     "satellite": "Türksat 42.0E",
+     "satellite_ar": "التركي 42",
+     "frequency": 11794,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": true,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "RTS Serbia",
+   "competitions": [
+    "دوري أبطال أوروبا",
+    "كأس السوبر الأوروبي"
+   ],
+   "satellites": [
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 11554,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Apollo",
+     "package": "عامة"
+    },
+    {
+     "position": "23.5E",
+     "satellite": "Astra 23.5E",
+     "satellite_ar": "استرا 23",
+     "frequency": 11914,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "ليست مكسورة",
+     "package": "ضيقة"
+    }
+   ]
+  },
+  {
+   "network": "Match TV",
+   "competitions": [
+    "الدوري الإسباني",
+    "الدوري الإيطالي",
+    "الدوري الروسي",
+    "كأس ملك إسبانيا",
+    "كأس السوبر الإسباني",
+    "كأس إيطاليا",
+    "كأس السوبر الإيطالي"
+   ],
+   "satellites": [
+    {
+     "position": "80.0E",
+     "satellite": "Express 80.0E",
+     "satellite_ar": "إكسبريس 80",
+     "frequency": 11044,
+     "polarization": "V",
+     "symbol_rate": 45000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    },
+    {
+     "position": "80.0E",
+     "satellite": "Express 80.0E",
+     "satellite_ar": "إكسبريس 80",
+     "frequency": 11606,
+     "polarization": "H",
+     "symbol_rate": 45000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    },
+    {
+     "position": "80.0E",
+     "satellite": "Express 80.0E",
+     "satellite_ar": "إكسبريس 80",
+     "frequency": 10981,
+     "polarization": "V",
+     "symbol_rate": 44950,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    }
+   ]
+  },
+  {
+   "network": "JOJ Sport Slovakia",
+   "competitions": [
+    "الدوري البولندي الممتاز",
+    "الدوري الأوروبي"
+   ],
+   "satellites": [
+    {
+     "position": "0.8W",
+     "satellite": "Thor 0.8W",
+     "satellite_ar": "ثور",
+     "frequency": 12149,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    },
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتل 16 (إفريقيا)",
+     "frequency": 11324,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "23.5E",
+     "satellite": "Astra 23.5E",
+     "satellite_ar": "استرا 23",
+     "frequency": 12266,
+     "polarization": "H",
+     "symbol_rate": 29900,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "ضيقة"
+    }
+   ]
+  },
+  {
+   "network": "Italia 1",
+   "competitions": [
+    "كأس إيطاليا"
+   ],
+   "satellites": [
+    {
+     "position": "13.0E",
+     "satellite": "Hotbird 13.0E",
+     "satellite_ar": "هوت بيرد",
+     "frequency": 11432,
+     "polarization": "V",
+     "symbol_rate": 29900,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "Globo Portugal",
+   "competitions": [
+    "الدوري البرازيلي"
+   ],
+   "satellites": [
+    {
+     "position": "30.0W",
+     "satellite": "Hispasat 30.0W",
+     "satellite_ar": "هيسباسات",
+     "frequency": 12130,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "Sport Smart",
+   "competitions": [
+    "الدوري البرتغالي الممتاز",
+    "دوري الدرجة الأولى الأرجنتيني",
+    "دوري أبطال آسيا للنخبة",
+    "دوري أبطال آسيا 2"
+   ],
+   "satellites": [
+    {
+     "position": "42.0E",
+     "satellite": "Türksat 42.0E",
+     "satellite_ar": "التركي 42",
+     "frequency": 12188,
+     "polarization": "V",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "42.0E",
+     "satellite": "Türksat 42.0E",
+     "satellite_ar": "التركي 42",
+     "frequency": 12245,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "TV8,5",
+   "competitions": [
+    "الدوري الهولندي الممتاز",
+    "الدوري البلجيكي",
+    "دوري البطولة الإنجليزية"
+   ],
+   "satellites": [
+    {
+     "position": "42.0E",
+     "satellite": "Türksat 42.0E",
+     "satellite_ar": "التركي 42",
+     "frequency": 12356,
+     "polarization": "H",
+     "symbol_rate": 7100,
+     "free": false,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "Football TV HD",
+   "competitions": [
+    "الدوري الإنجليزي الممتاز",
+    "الدوري الإيطالي",
+    "الدوري الفرنسي",
+    "الدوري الأوروبي",
+    "دوري أبطال آسيا للنخبة",
+    "دوري أبطال آسيا 2"
+   ],
+   "satellites": [
+    {
+     "position": "52.5E",
+     "satellite": "Al Yah 52.5E",
+     "satellite_ar": "الياه سات 52",
+     "frequency": 11785,
+     "polarization": "H",
+     "symbol_rate": 27500,
+     "free": false,
+     "encryption": "BISS",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "CBC Sport",
+   "competitions": [
+    "الدوري الإيطالي",
+    "دوري أذربيجان الممتاز",
+    "دوري أبطال أوروبا",
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي",
+    "كأس السوبر الأوروبي"
+   ],
+   "satellites": [
+    {
+     "position": "46.0E",
+     "satellite": "AzerSpace 46.0E",
+     "satellite_ar": "الأذري 46",
+     "frequency": 11175,
+     "polarization": "H",
+     "symbol_rate": 30000,
+     "free": true,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "Varzesh TV",
+   "competitions": [
+    "الدوري الإسباني",
+    "الدوري الإيطالي",
+    "الدوري الفرنسي",
+    "دوري أبطال أوروبا",
+    "كأس السوبر الأوروبي",
+    "دوري أبطال آسيا للنخبة",
+    "كأس الاتحاد الإنجليزي",
+    "كأس أمم أفريقيا"
+   ],
+   "satellites": [
+    {
+     "position": "62.0E",
+     "satellite": "Intelsat 62.0E",
+     "satellite_ar": "الإيراني 62",
+     "frequency": 11555,
+     "polarization": "V",
+     "symbol_rate": 30000,
+     "free": true,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  },
+  {
+   "network": "MBC Action",
+   "competitions": [
+    "الدوري الألماني",
+    "كأس ملك إسبانيا",
+    "كأس إيطاليا"
+   ],
+   "satellites": [
+    {
+     "position": "7.0W",
+     "satellite": "Nilesat 7.0W",
+     "satellite_ar": "نايل سات",
+     "frequency": 11471,
+     "polarization": "V",
+     "symbol_rate": 27500,
+     "free": true,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    },
+    {
+     "position": "26.0E",
+     "satellite": "Badr 26.0E",
+     "satellite_ar": "بدر 26",
+     "frequency": 11270,
+     "polarization": "V",
+     "symbol_rate": 27500,
+     "free": true,
+     "encryption": "Mega Share",
+     "package": "عامة"
+    }
+   ]
+  }
+ ]
+}
