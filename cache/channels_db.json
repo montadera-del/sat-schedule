@@ -6515,8 +6515,7 @@
     "country": "Greece",
     "package": "Cosmote",
     "encryption": "VideoGuard",
-    "free": false,
-    "satellite_ar": "يوتل 9"
+    "free": false
    },
    {
     "position": "13.0E",
@@ -6531,11 +6530,10 @@
     "country": "Greece",
     "package": "Nova",
     "encryption": "Irdeto 2",
-    "free": false,
-    "satellite_ar": "هوت بيرد"
+    "free": false
    }
   ],
-  "checked": "2026-11-24T19:07:37.987854+00:00"
+  "checked": "2026-12-06T16:02:43.614490+00:00"
  },
  "SÝN Sport": {
   "status": "unmatched",
@@ -6704,7 +6702,7 @@
  "ON Sports": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:08:09.326657+00:00"
+  "checked": "2026-12-06T15:58:13.462167+00:00"
  },
  "MagentaSport 2": {
   "status": "sat",
@@ -7763,7 +7761,7 @@
  "TVP1": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:39:11.770832+00:00"
+  "checked": "2026-12-06T16:00:58.413632+00:00"
  },
  "sport.tvp.pl": {
   "status": "unmatched",
@@ -8128,7 +8126,7 @@
  "Cytavision Sports 2": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:39:48.319986+00:00"
+  "checked": "2026-12-06T16:00:13.460352+00:00"
  },
  "iNews": {
   "status": "sat",
@@ -8336,11 +8334,10 @@
     "country": "Poland",
     "package": "Polsat Box",
     "encryption": "Irdeto 2 / Nagravision 3",
-    "free": false,
-    "satellite_ar": "هوت بيرد"
+    "free": false
    }
   ],
-  "checked": "2026-11-24T19:50:55.672756+00:00"
+  "checked": "2026-12-06T16:04:13.431747+00:00"
  },
  "V Sport 2 Norway": {
   "status": "sat",
@@ -8508,11 +8505,10 @@
     "country": "Poland",
     "package": "Polsat Box",
     "encryption": "Irdeto 2 / Nagravision 3",
-    "free": false,
-    "satellite_ar": "هوت بيرد"
+    "free": false
    }
   ],
-  "checked": "2026-11-24T19:51:15.876650+00:00"
+  "checked": "2026-12-06T16:05:13.473189+00:00"
  },
  "Viaplay 1 Urheilu": {
   "status": "online",
@@ -8683,7 +8679,7 @@
  "Polsat Sport Extra": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:51:35.683824+00:00"
+  "checked": "2026-12-06T16:03:28.407527+00:00"
  },
  "VRT Canvas": {
   "status": "sat",
@@ -8750,11 +8746,10 @@
     "country": "Poland",
     "package": "Polsat Box",
     "encryption": "Irdeto 2 / Nagravision 3",
-    "free": false,
-    "satellite_ar": "هوت بيرد"
+    "free": false
    }
   ],
-  "checked": "2026-11-24T19:51:45.843949+00:00"
+  "checked": "2026-12-06T16:05:58.480854+00:00"
  },
  "Canal+ Live 9": {
   "status": "sat",
@@ -8941,11 +8936,10 @@
     "country": "Poland",
     "package": "Polsat Box",
     "encryption": "Irdeto 2 / Nagravision 3",
-    "free": false,
-    "satellite_ar": "هوت بيرد"
+    "free": false
    }
   ],
-  "checked": "2026-11-24T19:51:55.861840+00:00"
+  "checked": "2026-12-06T16:02:58.447168+00:00"
  },
  "Canal+ Live 13": {
   "status": "unmatched",
@@ -15158,8 +15152,7 @@
     "country": "Dubai Emirates",
     "package": "DU",
     "encryption": "Clear",
-    "free": true,
-    "satellite_ar": "بدر / سهيل سات"
+    "free": true
    },
    {
     "position": "7.0W",
@@ -15174,11 +15167,10 @@
     "country": "Dubai Emirates",
     "package": "DU",
     "encryption": "Clear",
-    "free": true,
-    "satellite_ar": "نايل سات"
+    "free": true
    }
   ],
-  "checked": "2026-11-29T07:37:41.145116+00:00"
+  "checked": "2026-12-06T15:55:58.352020+00:00"
  },
  "Cablenet Sports 3": {
   "status": "unmatched",
@@ -15193,12 +15185,12 @@
  "ZSPORTS LaLiga": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-29T07:39:11.174167+00:00"
+  "checked": "2026-12-06T15:52:43.398144+00:00"
  },
  "Arena Sport 1x2": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-29T07:40:41.116192+00:00"
+  "checked": "2026-12-06T15:54:28.360366+00:00"
  },
  "Diema Sport": {
   "status": "sat",
@@ -15216,8 +15208,7 @@
     "country": "Bulgaria",
     "package": "Vivacom",
     "encryption": "Irdeto 2 / VideoGuard",
-    "free": false,
-    "satellite_ar": "هوت بيرد"
+    "free": false
    },
    {
     "position": "39.0E",
@@ -15232,8 +15223,7 @@
     "country": "Bulgaria",
     "package": "A1 Bulgaria",
     "encryption": "Conax",
-    "free": false,
-    "satellite_ar": "هيلاس سات"
+    "free": false
    },
    {
     "position": "39.0E",
@@ -15248,11 +15238,10 @@
     "country": "Bulgaria",
     "package": "A1 Bulgaria Bulsatcom",
     "encryption": "Conax / Nagravision 3",
-    "free": false,
-    "satellite_ar": "هيلاس سات"
+    "free": false
    }
   ],
-  "checked": "2026-11-29T07:41:11.176269+00:00"
+  "checked": "2026-12-06T16:12:28.337634+00:00"
  },
  "Arena Sport 7 Serbia": {
   "status": "sat",
@@ -15270,8 +15259,7 @@
     "country": "Croatia",
     "package": "Total TV",
     "encryption": "Irdeto 2 / VideoGuard",
-    "free": false,
-    "satellite_ar": "يوتل 16"
+    "free": false
    },
    {
     "position": "23.5E",
@@ -15286,8 +15274,7 @@
     "country": "Croatia",
     "package": "M:Sat TV",
     "encryption": "Conax / Nagravision 3",
-    "free": false,
-    "satellite_ar": "أسترا 23.5"
+    "free": false
    },
    {
     "position": "23.5E",
@@ -15302,11 +15289,10 @@
     "country": "Croatia",
     "package": "M:Sat TV",
     "encryption": "Conax / Nagravision 3",
-    "free": false,
-    "satellite_ar": "أسترا 23.5"
+    "free": false
    }
   ],
-  "checked": "2026-11-29T07:43:26.067013+00:00"
+  "checked": "2026-12-06T16:04:28.508485+00:00"
  },
  "BBC Two": {
   "status": "sat",
@@ -16343,5 +16329,303 @@
    }
   ],
   "checked": "2026-12-05T20:49:02.223854+00:00"
+ },
+ "beIN SPORTS 6": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "26.0E",
+    "satellite": "Es'hail 2",
+    "frequency": 11390,
+    "polarization": "V",
+    "symbol_rate": 27500,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "beIN Sports 6 HD",
+    "kos_id": "beIN SPORTS 6",
+    "country": "Qatar",
+    "package": "beIN",
+    "encryption": "Irdeto 2 / VideoGuard",
+    "free": false
+   },
+   {
+    "position": "8.0W",
+    "satellite": "Eutelsat 8 West B",
+    "frequency": 11054,
+    "polarization": "H",
+    "symbol_rate": 27500,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "beIN Sports 6 HD",
+    "kos_id": "beIN SPORTS 6",
+    "country": "Qatar",
+    "package": "beIN SPORTS",
+    "encryption": "Irdeto 2 / VideoGuard",
+    "free": false
+   }
+  ],
+  "checked": "2026-12-06T15:57:28.359082+00:00"
+ },
+ "beIN SPORTS XTRA 1": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "26.0E",
+    "satellite": "Es'hail 2",
+    "frequency": 10810,
+    "polarization": "H",
+    "symbol_rate": 27500,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "beIN Sports Xtra 1 HD",
+    "kos_id": "beIN SPORTS XTRA 1",
+    "country": "Qatar",
+    "package": "beIN",
+    "encryption": "Irdeto 2 / VideoGuard",
+    "free": false
+   },
+   {
+    "position": "8.0W",
+    "satellite": "Eutelsat 8 West B",
+    "frequency": 12604,
+    "polarization": "H",
+    "symbol_rate": 27500,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "beIN Sports Xtra 1 HD",
+    "kos_id": "beIN SPORTS XTRA 1",
+    "country": "Qatar",
+    "package": "beIN",
+    "encryption": "Irdeto 2 / VideoGuard",
+    "free": false
+   }
+  ],
+  "checked": "2026-12-06T15:57:29.155676+00:00"
+ },
+ "beIN SPORTS 4": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "26.0E",
+    "satellite": "Es'hail 2",
+    "frequency": 11390,
+    "polarization": "V",
+    "symbol_rate": 27500,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "beIN Sports 4 HD",
+    "kos_id": "beIN SPORTS 4",
+    "country": "Qatar",
+    "package": "beIN",
+    "encryption": "Irdeto 2 / VideoGuard",
+    "free": false
+   },
+   {
+    "position": "8.0W",
+    "satellite": "Eutelsat 8 West B",
+    "frequency": 11054,
+    "polarization": "H",
+    "symbol_rate": 27500,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "beIN Sports 4 HD",
+    "kos_id": "beIN SPORTS 4",
+    "country": "Qatar",
+    "package": "beIN SPORTS",
+    "encryption": "Irdeto 2 / VideoGuard",
+    "free": false
+   }
+  ],
+  "checked": "2026-12-06T15:57:29.583727+00:00"
+ },
+ "beIN SPORTS 5": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "26.0E",
+    "satellite": "Es'hail 2",
+    "frequency": 10810,
+    "polarization": "H",
+    "symbol_rate": 27500,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "beIN Sports 5 HD",
+    "kos_id": "beIN SPORTS 5",
+    "country": "Qatar",
+    "package": "beIN SPORTS",
+    "encryption": "Irdeto 2 / VideoGuard",
+    "free": false
+   },
+   {
+    "position": "7.0W",
+    "satellite": "Eutelsat 7 West A",
+    "frequency": 12245,
+    "polarization": "V",
+    "symbol_rate": 27500,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "beIN Sports 5 HD",
+    "kos_id": "beIN SPORTS 5",
+    "country": "Qatar",
+    "package": "beIN",
+    "encryption": "Irdeto 2 / VideoGuard",
+    "free": false
+   }
+  ],
+  "checked": "2026-12-06T15:57:29.962937+00:00"
+ },
+ "beIN SPORTS XTRA 3": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "26.0E",
+    "satellite": "Es'hail 2",
+    "frequency": 10810,
+    "polarization": "V",
+    "symbol_rate": 27500,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "beIN Sports Xtra 3",
+    "kos_id": "beIN SPORTS XTRA 3",
+    "country": "Qatar",
+    "package": "beIN SPORTS",
+    "encryption": "Irdeto 2 / VideoGuard",
+    "free": false
+   },
+   {
+    "position": "8.0W",
+    "satellite": "Eutelsat 8 West B",
+    "frequency": 11054,
+    "polarization": "H",
+    "symbol_rate": 27500,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "beIN Sports Xtra 3",
+    "kos_id": "beIN SPORTS XTRA 3",
+    "country": "Qatar",
+    "package": "beIN SPORTS",
+    "encryption": "Irdeto 2 / VideoGuard",
+    "free": false
+   }
+  ],
+  "checked": "2026-12-06T15:57:30.545615+00:00"
+ },
+ "beIN SPORTS 8": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "26.0E",
+    "satellite": "Es'hail 2",
+    "frequency": 10810,
+    "polarization": "V",
+    "symbol_rate": 27500,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "beIN Sports 8 HD",
+    "kos_id": "beIN SPORTS 8",
+    "country": "Qatar",
+    "package": "beIN SPORTS",
+    "encryption": "Irdeto 2 / VideoGuard",
+    "free": false
+   },
+   {
+    "position": "8.0W",
+    "satellite": "Eutelsat 8 West B",
+    "frequency": 11054,
+    "polarization": "H",
+    "symbol_rate": 27500,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "beIN Sports 8 HD",
+    "kos_id": "beIN SPORTS 8",
+    "country": "Qatar",
+    "package": "beIN SPORTS",
+    "encryption": "Irdeto 2 / VideoGuard",
+    "free": false
+   }
+  ],
+  "checked": "2026-12-06T15:57:30.813038+00:00"
+ },
+ "Arryadia 3": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-06T15:57:31.236902+00:00"
+ },
+ "Arryadia": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "13.0E",
+    "satellite": "Hot Bird 13F",
+    "frequency": 10872,
+    "polarization": "V",
+    "symbol_rate": 27500,
+    "fec": "3/4",
+    "standard": "DVB-S2",
+    "name": "Arryadia HD",
+    "kos_id": "Arryadia HD",
+    "country": "Morocco",
+    "package": "SNRT",
+    "encryption": "Clear",
+    "free": true
+   },
+   {
+    "position": "25.5E",
+    "satellite": "Es'hail 1",
+    "frequency": 11180,
+    "polarization": "V",
+    "symbol_rate": 27500,
+    "fec": "3/4",
+    "standard": "DVB-S2",
+    "name": "Arryadia HD",
+    "kos_id": "Arryadia HD",
+    "country": "Morocco",
+    "package": "SNRT",
+    "encryption": "Clear",
+    "free": true
+   }
+  ],
+  "checked": "2026-12-06T15:57:31.723231+00:00"
+ },
+ "beIN SPORTS 1": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "26.0E",
+    "satellite": "Es'hail 2",
+    "frequency": 10810,
+    "polarization": "H",
+    "symbol_rate": 27500,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "beIN Sports 1 HD",
+    "kos_id": "beIN SPORTS 1",
+    "country": "Qatar",
+    "package": "beIN SPORTS",
+    "encryption": "Irdeto 2 / VideoGuard",
+    "free": false
+   },
+   {
+    "position": "8.0W",
+    "satellite": "Eutelsat 8 West B",
+    "frequency": 11012,
+    "polarization": "H",
+    "symbol_rate": 27500,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "beIN Sports 1 HD",
+    "kos_id": "beIN SPORTS 1",
+    "country": "Qatar",
+    "package": "beIN SPORTS",
+    "encryption": "Irdeto 2 / VideoGuard",
+    "free": false
+   }
+  ],
+  "checked": "2026-12-06T15:57:58.446406+00:00"
+ },
+ "Cytavision Sports 1": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-06T15:58:43.423691+00:00"
  }
 }
