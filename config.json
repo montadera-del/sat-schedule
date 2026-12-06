@@ -157,7 +157,8 @@
   "52.5E": "الياه سات",
   "53.0E": "إكسبريس 53",
   "62.0E": "إنتل 62",
-  "68.5E": "إنتل 68.5"
+  "68.5E": "إنتل 68.5",
+  "30.5E": "عرب سات"
  },
  "satellite_priority": [
   "7.0W",
@@ -171,7 +172,9 @@
   "9.0E",
   "52.5E",
   "28.2E",
-  "23.5E"
+  "23.5E",
+  "4.0W",
+  "30.5E"
  ],
  "request_delay_seconds": 0.4,
  "channel_cache_days": 7,
@@ -378,5 +381,195 @@
   "kingofsat.net": 0.4,
   "365scores.com": 0.5
  },
- "match_cache_hours": 12
+ "match_cache_hours": 12,
+ "arab_rights": [
+  {
+   "note": "beIN SPORTS (الشرق الأوسط وشمال أفريقيا)",
+   "channels": "^beIN SPORTS( (MAX |XTRA )?\\d+)?$|^beIN 4K",
+   "show": [
+    "beIN SPORTS"
+   ],
+   "competitions": [
+    "دوري أبطال أوروبا",
+    "الدوري الأوروبي",
+    "دوري المؤتمر الأوروبي",
+    "كأس السوبر الأوروبي",
+    "الدوري الإنجليزي الممتاز",
+    "الدوري الإسباني",
+    "الدوري الفرنسي",
+    "الدوري التركي",
+    "كأس الاتحاد الإنجليزي",
+    "كأس الرابطة الإنجليزية",
+    "الدرع الخيرية",
+    "كأس السوبر الإسباني",
+    "كأس فرنسا",
+    "دوري أبطال أفريقيا",
+    "كأس أمم أفريقيا",
+    "كأس العالم",
+    "كأس العالم للأندية",
+    "تصفيات كأس العالم",
+    "كأس أمم أوروبا",
+    "دوري الأمم الأوروبية",
+    "كأس العرب"
+   ]
+  },
+  {
+   "note": "MBC (البوندسليغا 2025-2028 + كأس ملك إسبانيا وكأس إيطاليا)",
+   "channels": "^MBC (Action|Masr|Shahid)|^Shahid",
+   "show": [
+    "MBC Action",
+    "Shahid"
+   ],
+   "competitions": [
+    "الدوري الألماني",
+    "كأس ملك إسبانيا",
+    "كأس إيطاليا"
+   ]
+  },
+  {
+   "note": "الدوري الإيطالي: STARZPLAY وShasha (إنترنت) 2025-2028",
+   "channels": "STARZPLAY|Shasha|AD Sports|Abu Dhabi",
+   "show": [
+    "STARZPLAY",
+    "Shasha"
+   ],
+   "competitions": [
+    "الدوري الإيطالي",
+    "كأس السوبر الإيطالي"
+   ]
+  },
+  {
+   "note": "الدوري السعودي: ثمانية",
+   "channels": "Thmanyah|ثمانية",
+   "show": [
+    "Thmanyah"
+   ],
+   "competitions": [
+    "الدوري السعودي",
+    "كأس الملك السعودي"
+   ]
+  },
+  {
+   "note": "الدوري المصري",
+   "channels": "^ON (Time )?Sport",
+   "show": [
+    "ON Sport"
+   ],
+   "competitions": [
+    "الدوري المصري"
+   ]
+  },
+  {
+   "note": "الدوري العراقي",
+   "channels": "Iraqi?a? ?Sports?|العراقية الرياضية|Al Iraqiya Sport",
+   "show": [
+    "العراقية الرياضية"
+   ],
+   "competitions": [
+    "دوري نجوم العراق",
+    "كأس العراق"
+   ]
+  },
+  {
+   "note": "الدوري الإماراتي",
+   "channels": "Dubai Sports|AD Sports|Abu Dhabi Sports|Sharjah Sports",
+   "show": [
+    "أبوظبي الرياضية",
+    "دبي الرياضية"
+   ],
+   "competitions": [
+    "الدوري الإماراتي"
+   ]
+  },
+  {
+   "note": "الدوري القطري",
+   "channels": "Al Kass|الكأس",
+   "show": [
+    "الكأس"
+   ],
+   "competitions": [
+    "الدوري القطري"
+   ]
+  },
+  {
+   "note": "الدوري الكويتي",
+   "channels": "KTV Sport",
+   "show": [
+    "KTV Sport"
+   ],
+   "competitions": [
+    "الدوري الكويتي"
+   ]
+  },
+  {
+   "note": "الدوري المغربي",
+   "channels": "Arryadia|الرياضية المغربية",
+   "show": [
+    "الرياضية المغربية"
+   ],
+   "competitions": [
+    "الدوري المغربي"
+   ]
+  },
+  {
+   "note": "الدوري الجزائري",
+   "channels": "Programme National|EPTV|TV6",
+   "show": [
+    "الأرضية الجزائرية"
+   ],
+   "competitions": [
+    "الدوري الجزائري"
+   ]
+  },
+  {
+   "note": "الدوري التونسي",
+   "channels": "Watania|الوطنية",
+   "show": [
+    "الوطنية التونسية"
+   ],
+   "competitions": [
+    "الدوري التونسي"
+   ]
+  },
+  {
+   "note": "الدوري الأردني",
+   "channels": "Jordan Sport|الأردن الرياضية",
+   "show": [
+    "الأردن الرياضية"
+   ],
+   "competitions": [
+    "الدوري الأردني"
+   ]
+  },
+  {
+   "note": "الدوري الهولندي: دبي الرياضية",
+   "channels": "Dubai Sports",
+   "show": [
+    "دبي الرياضية"
+   ],
+   "competitions": [
+    "الدوري الهولندي"
+   ]
+  }
+ ],
+ "hidden_channels": [
+  "See"
+ ],
+ "arab_sat_countries": [
+  "qatar",
+  "saudi arabia",
+  "united arab emirates",
+  "egypt",
+  "iraq",
+  "kuwait",
+  "jordan",
+  "morocco",
+  "algeria",
+  "tunisia",
+  "oman",
+  "bahrain",
+  "lebanon",
+  "libya",
+  "syria"
+ ]
 }

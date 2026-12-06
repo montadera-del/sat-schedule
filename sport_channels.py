@@ -396,6 +396,52 @@ ARAB_COUNTRIES = {
     "Mauritania", "Morocco", "Oman", "Palestine", "Qatar", "Saudi Arabia", "Somalia", "Sudan", "Syria",
     "Tunisia", "United Arab Emirates", "Yemen"}
 NON_ARABIC = re.compile(r"english|french|\ben\b|\bfr\b", re.I)
+
+# دول تظهر مع باقات أفريقية (SuperSport/DStv/Canal+ Afrique…) وليست مقياساً لصاحب الحقوق العربي
+ARAB_CORE = ARAB_COUNTRIES - {"Somalia", "Sudan", "Djibouti", "Comoros", "Mauritania"}
+NOT_ARAB_NETWORK = re.compile(r"supersport|dstv|canal\+|startimes|azam|zbc|gotv|\bnow\b", re.I)
+
+# أسماء الدول بين LiveSoccerTV و KingOfSat + دول تتشارك نفس القنوات
+_COUNTRY_SAME = {"the netherlands": "netherlands", "united kingdom": "great britain", "uk": "great britain",
+                 "ireland republic": "ireland", "czech republic": "czech", "czech republic ": "czech",
+                 "bosnia and herzegovina": "bosnia", "north macedonia": "macedonia", "usa": "united states",
+                 "united states of america": "united states", "uae": "united arab emirates"}
+_COUNTRY_GROUPS = [
+    {"czech", "slovakia"},
+    {"serbia", "croatia", "bosnia", "slovenia", "macedonia", "montenegro", "kosovo"},
+    {"albania", "kosovo"}, {"greece", "cyprus"}, {"great britain", "ireland"},
+    {"sweden", "norway", "denmark", "finland"}, {"estonia", "latvia", "lithuania"},
+    {"austria", "germany", "switzerland"}, {"belgium", "netherlands", "luxembourg"},
+]
+
+
+def _cnorm(c: str) -> str:
+    c = (c or "").strip().lower()
+    return _COUNTRY_SAME.get(c, c)
+
+
+def country_ok(kos_country: str, lst_countries: list[str]) -> bool:
+    """هل تردد KingOfSat (لبلد معيّن) يصلح لقناة يذكرها LiveSoccerTV لهذه الدول؟"""
+    k = _cnorm(kos_country)
+    if k in ("", "undefined", "international", "europe", "multi"):
+        return True
+    if k in CFG.get("arab_sat_countries", ["qatar", "saudi arabia", "united arab emirates", "egypt"]):
+        k = "arab"
+    want = set()
+    for c in lst_countries or []:
+        c = _cnorm(c)
+        want.add("arab" if c in {x.lower() for x in ARAB_COUNTRIES} else c)
+    if not want or k in want:
+        return True
+    return any(k in g and (want & g) for g in _COUNTRY_GROUPS)
+
+
+def rights_for(comp_ar: str) -> dict | None:
+    """صاحب الحقوق في الوطن العربي من config (arab_rights) — مثل جدول الحقوق في Sat Air."""
+    for r in CFG.get("arab_rights", []):
+        if comp_ar in r["competitions"]:
+            return r
+    return None
 AR_DAYS = ["الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت", "الأحد"]
 AR_MONTHS = ["كانون الثاني", "شباط", "آذار", "نيسان", "أيار", "حزيران", "تموز", "آب", "أيلول",
              "تشرين الأول", "تشرين الثاني", "كانون الأول"]
@@ -507,12 +553,22 @@ def build_match(m: dict, db: dict, unmatched: dict, sat_count: dict, sat_names: 
             list(ex.map(lambda nc: resolve_channel(nc[0], db, nc[1]), todo))
         db_path.write_text(json.dumps(db, ensure_ascii=False, indent=1), encoding="utf-8")
 
+    hidden = [re.compile(h, re.I) for h in CFG.get("hidden_channels", [])]
     arab, others, arab_online = [], [], []
     for name, countries in ch_map.items():
-        in_arab = any(c in ARAB_COUNTRIES for c in countries)
-        if in_arab and NON_ARABIC.search(name):          # beIN English / French … تُلغى
+        in_arab = any(c in ARAB_CORE for c in countries) and not NOT_ARAB_NETWORK.search(name)
+        if any(c in ARAB_COUNTRIES for c in countries) and NON_ARABIC.search(name):  # beIN English / French … تُلغى
+            continue
+        if any(h.fullmatch(name) for h in hidden):
             continue
         info = resolve_channel(name, db, countries)
+        if info["status"] == "sat":
+            # تردد لقناة بنفس الاسم في بلد آخر (Canal+ فرنسا بدل بولندا، beIN العربية بدل أستراليا…) يُرفض
+            good = [x for x in info["sat"] if country_ok(x.get("country", ""), countries)]
+            if not good:
+                info = {"status": "unmatched", "sat": []}
+            else:
+                info = {**info, "sat": [dict(x) for x in good]}
         if info["status"] != "sat":
             if in_arab and name not in arab_online:
                 arab_online.append(name)             # صاحبة الحقوق على الإنترنت: بخانة "يعرض على" فقط
@@ -542,10 +598,24 @@ def build_match(m: dict, db: dict, unmatched: dict, sat_count: dict, sat_names: 
     for c in arab + others:
         c.pop("_id", None)
     key = lambda c: (not c["free"], sat_sort_key(c["sat"][0]))
+
+    # صاحب الحقوق العربي: من جدول الحقوق (arab_rights) أولاً، وإلا من دول LiveSoccerTV العربية
+    rights = rights_for(m.get("comp_ar", ""))
+    if rights:
+        rx = re.compile(rights["channels"], re.I)
+        holders = [c for c in arab + others if rx.search(c["name"])]
+        for c in arab + others:
+            c["arab_rights"] = c in holders
+        arab, others = holders, [c for c in arab + others if c not in holders]
+        online = [n for n in arab_online if rx.search(n)]
+        broadcast_on = [c["name"] for c in sorted(arab, key=key)] or online or rights.get("show", [])
+    else:
+        broadcast_on = None
     arab.sort(key=key)
     others.sort(key=key)
-    broadcast_on = [c["name"] for c in arab] or [
-        n for n in arab_online if not re.search(r"connect|\btod\b", n, re.I)] or arab_online
+    if broadcast_on is None:
+        broadcast_on = [c["name"] for c in arab] or [
+            n for n in arab_online if not re.search(r"connect|\btod\b", n, re.I)] or arab_online
     return {
         "id": m["lst_id"] or m["url"].rstrip("/").rsplit("/", 1)[-1],
         "kickoff": ko.isoformat(),
