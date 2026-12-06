@@ -495,6 +495,66 @@ S365 = ("https://webws.365scores.com/web/games/?langId={lang}&timezoneName=UTC&u
 COMP365: dict[int, dict] = {}
 
 
+def tv_365(day: date, country_id: str) -> dict[int, list[str]]:
+    """365Scores: القنوات الناقلة لكل مباراة في بلد معيّن (6 = إسرائيل، 122 = السعودية)، بالاسم الدقيق للمباراة."""
+    out: dict[int, list[str]] = {}
+    ids = set()
+    for d in (day - timedelta(days=1), day):
+        txt = fetch(S365.format(lang=1, d=d.strftime("%d/%m/%Y")).replace("userCountryId=-1", f"userCountryId={country_id}"))
+        try:
+            for g in json.loads(txt or "{}").get("games", []):
+                if g.get("hasTVNetworks"):
+                    ids.add(g["id"])
+        except ValueError:
+            pass
+    now = datetime.now(timezone.utc)
+    for gid in ids:
+        key = f"tv365:{country_id}:{gid}"
+        c = MATCH_CACHE.get(key)
+        if c and now - datetime.fromisoformat(c["checked"]) < timedelta(hours=CFG.get("match_cache_hours", 6)):
+            out[gid] = c["names"]
+            continue
+        txt = fetch(f"https://webws.365scores.com/web/game/?appTypeId=5&langId=1&timezoneName=UTC"
+                    f"&userCountryId={country_id}&gameId={gid}")
+        try:
+            names = [n.get("name", "") for n in (json.loads(txt or "{}").get("game") or {}).get("tvNetworks", []) if n.get("name")]
+        except ValueError:
+            continue
+        MATCH_CACHE[key] = {"checked": now.isoformat(), "names": names}
+        out[gid] = names
+    return out
+
+
+def add_country_tv(r: dict, names: list[str], country: str, db: dict, unmatched: dict, sat_count: dict, sat_names: dict):
+    """القنوات الدقيقة لهذه المباراة في بلد (مثل إسرائيل على عاموس): تُضاف، وتُحذف شبكة ذلك البلد العامة."""
+    added = False
+    for name in names:
+        if is_online_only(name):
+            continue
+        if any(tokens(c["name"]) == tokens(name) for c in r["channels"]):
+            added = True
+            continue
+        book = [x for x in channel_book.lookup(name, tokens, arab_sources.ar_norm) if country_ok(x.get("country", ""), [country])]
+        if any(x.get("country") for x in book):
+            book = [x for x in book if x.get("country")]
+        if not book:
+            info = resolve_channel(name, db, [country])
+            book = [x for x in info.get("sat", []) if country_ok(x.get("country", ""), [country])]
+        if not book:
+            unmatched[name] = [country]
+            continue
+        sats = sorted(fix_positions(book), key=sat_sort_key)
+        for s_ in sats:
+            s_["satellite_ar"] = CFG["satellites_ar"].get(s_["position"], s_.get("satellite_ar") or s_["satellite"])
+            sat_count[s_["position"]] = sat_count.get(s_["position"], 0) + 1
+            sat_names.setdefault(s_["position"], s_["satellite_ar"])
+        r["channels"].append({"name": name, "countries": [country], "arab_rights": False,
+                              "free": any(x["free"] for x in sats), "sat": sats})
+        added = True
+    if added:   # الرقم الدقيق معروف: لا داعي لشبكة «… (Israel)» العامة
+        r["channels"] = [c for c in r["channels"] if not (c.get("network") and f"({country})" in c["name"])]
+
+
 def fetch_365(day: date) -> list[dict]:
     """مباريات اليوم من 365Scores بالإنجليزي والعربي (نفس الـ id) لترجمة الفرق وإضافة رقم المباراة للنتيجة المباشرة."""
     games: dict[int, dict] = {}
@@ -849,6 +909,8 @@ def main():
         games365 = [g for g in fetch_365(day)
                     if (to_local(g["start"]) or datetime.min.replace(tzinfo=tz)).date() == day]
         log(f"  365Scores: {len(games365)} مباراة")
+        tv_maps = {cid: tv_365(day, cid) for cid in CFG.get("tv_countries", {})}
+        log("  القنوات حسب البلد: " + ", ".join(f"{CFG['tv_countries'][k]} {len(v)}" for k, v in tv_maps.items()))
 
         entries = []                                   # (مفتاح البطولة, الاسم, الترتيب, المباراة)
         used365 = set()
@@ -898,9 +960,19 @@ def main():
             r = e[4]
             if len(e) > 5 and e[5] in comp_rank:          # بطولة نعرفها من LST: نفس الاسم والترتيب
                 e[3], e[1] = comp_rank[e[5]]
-            apply_arab(r, arab_sources.merge_tv(arab_all, r["home"], r["away"], r["_ko"]), e[1], db,
-                       unmatched, sat_count, sat_names)
+            tv = arab_sources.merge_tv(arab_all, r["home"], r["away"], r["_ko"])
+            gid = r.get("s365_id")
+            if not tv and gid and gid in tv_maps.get("122", {}):     # القناة العربية من 365Scores (السعودية)
+                tv = [{"name": n, "satellite": "", "commentator": ""} for n in tv_maps["122"][gid]]
+            apply_arab(r, tv, e[1], db, unmatched, sat_count, sat_names)
             add_networks(r, e[1], sat_count, sat_names)
+            for cid, country in CFG.get("tv_countries", {}).items():
+                if cid == "122":
+                    continue
+                if gid and gid in tv_maps.get(cid, {}):
+                    add_country_tv(r, tv_maps[cid][gid], country, db, unmatched, sat_count, sat_names)
+                elif gid and tv_maps.get(cid):   # 365Scores لا يذكر قناة لهذا البلد: لا نخمّن شبكته العامة
+                    r["channels"] = [c for c in r["channels"] if not (c.get("network") and f"({country})" in c["name"])]
             if not r.get("venue"):
                 r["venue"] = arab_sources.stadium(arab_all, r["home"], r["away"], r["_ko"])
             r.pop("_ko", None)
@@ -938,6 +1010,7 @@ def main():
             "competitions": sorted(groups.values(), key=lambda g: (g["rank"], g["competition"])),
         })
 
+    mc_path.write_text(json.dumps(MATCH_CACHE, ensure_ascii=False), encoding="utf-8")
     od = ROOT / "out"
     od.mkdir(exist_ok=True)
     payload = {

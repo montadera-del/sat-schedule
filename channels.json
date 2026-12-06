@@ -45,7 +45,8 @@
   {
    "name": "5GOLD HD",
    "aliases": [
-    "5Gold"
+    "5Gold",
+    "Sport 5 Gold"
    ],
    "satellites": [
     {
@@ -65,7 +66,9 @@
   {
    "name": "5LIVE HD",
    "aliases": [
-    "5 Live"
+    "5 Live",
+    "Sport 5 Live",
+    "Sport 5 Live HD"
    ],
    "satellites": [
     {
@@ -85,7 +88,8 @@
   {
    "name": "5PLUS HD",
    "aliases": [
-    "5Plus"
+    "5Plus",
+    "Sport 5 Plus"
    ],
    "satellites": [
     {
@@ -105,7 +109,8 @@
   {
    "name": "5SPORT HD",
    "aliases": [
-    "5Sport"
+    "5Sport",
+    "Sport 5"
    ],
    "satellites": [
     {
@@ -125,7 +130,8 @@
   {
    "name": "5STARS HD",
    "aliases": [
-    "5Stars"
+    "5Stars",
+    "Sport 5 Stars"
    ],
    "satellites": [
     {
@@ -9846,7 +9852,9 @@
   {
    "name": "ONE HD",
    "aliases": [
-    "One Sport"
+    "One Sport",
+    "ONE Sports",
+    "ONE"
    ],
    "satellites": [
     {
