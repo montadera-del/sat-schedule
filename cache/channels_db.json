@@ -11966,8 +11966,7 @@
     "country": "United Kingdom",
     "package": "Sky Digital",
     "encryption": "Clear",
-    "free": true,
-    "satellite_ar": "أسترا 28"
+    "free": true
    },
    {
     "position": "15.0W",
@@ -11982,11 +11981,10 @@
     "country": "",
     "package": "BBC",
     "encryption": "DVB Scrambling",
-    "free": false,
-    "satellite_ar": "Telstar 12 Vantage"
+    "free": false
    }
   ],
-  "checked": "2026-11-24T21:30:18.307630+00:00"
+  "checked": "2026-12-06T21:51:41.129963+00:00"
  },
  "Fubo Sports Network 8 Canada": {
   "status": "online",
@@ -15361,7 +15359,7 @@
  "NBC": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-29T20:49:58.928035+00:00"
+  "checked": "2026-12-06T21:50:50.066053+00:00"
  },
  "beIN Sports MAX 9": {
   "status": "unmatched",
@@ -16627,5 +16625,15 @@
   "status": "unmatched",
   "sat": [],
   "checked": "2026-12-06T15:58:43.423691+00:00"
+ },
+ "5MAX": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-06T21:50:29.013215+00:00"
+ },
+ "Sport 5+ Gold": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-06T21:50:36.311196+00:00"
  }
 }
