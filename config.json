@@ -680,5 +680,6 @@
  "tv_countries": {
   "6": "Israel",
   "122": "Saudi Arabia"
- }
+ },
+ "add_networks": false
 }

@@ -795,6 +795,8 @@ NETWORKS: list[dict] = []
 
 def add_networks(r: dict, comp_ar: str, sat_count: dict, sat_names: dict):
     """الشبكات التي تنقل البطولة (networks.json) تُضاف للمباراة إذا لم تكن قنواتها فيها أصلاً."""
+    if not CFG.get("add_networks", False):   # الشبكة العامة بلا رقم قناة: مطفأة (القنوات الدقيقة فقط)
+        return
     n = arab_sources.ar_norm(comp_ar)
     if not n:
         return
