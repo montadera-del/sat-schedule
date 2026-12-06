@@ -5,6 +5,8 @@
 المصادر:
   1. LiveSoccerTV  : قائمة مباريات اليوم، ولكل مباراة القنوات الناقلة في كل دولة.
   2. KingOfSat     : لكل قناة: القمر، التردد، الاستقطاب، معدل الترميز، التشفير.
+  3. 365Scores     : كل مباريات العالم بالعربي (الفرق، الشعارات، البطولات وترتيبها حسب الشعبية).
+  4. FilGoal + Yallakora : القناة العربية الناقلة والمعلّق (انظر arab_sources.py).
 
 المخرجات:
   out/matches.json   ← يقرأه التطبيق
@@ -31,6 +33,8 @@ from urllib.parse import quote_plus, urljoin
 from zoneinfo import ZoneInfo
 
 from bs4 import BeautifulSoup
+
+import arab_sources
 
 ROOT = Path(__file__).resolve().parent
 LST = "https://www.livesoccertv.com"
@@ -461,6 +465,9 @@ S365 = ("https://webws.365scores.com/web/games/?langId={lang}&timezoneName=UTC&u
         "&appTypeId=5&sports=1&startDate={d}&endDate={d}")
 
 
+COMP365: dict[int, dict] = {}
+
+
 def fetch_365(day: date) -> list[dict]:
     """مباريات اليوم من 365Scores بالإنجليزي والعربي (نفس الـ id) لترجمة الفرق وإضافة رقم المباراة للنتيجة المباشرة."""
     games: dict[int, dict] = {}
@@ -475,8 +482,13 @@ def fetch_365(day: date) -> list[dict]:
             except ValueError:
                 continue
             comps = {c["id"]: c.get("name", "") for c in data.get("competitions", [])}
+            for c in data.get("competitions", []):
+                COMP365.setdefault(c["id"], {})[lang] = c.get("name", "")
+                COMP365[c["id"]]["pop"] = c.get("popularityRank", 0)
             for g in data.get("games", []):
-                e = games.setdefault(g["id"], {"id": g["id"], "start": g.get("startTime")})
+                e = games.setdefault(g["id"], {"id": g["id"], "start": g.get("startTime"),
+                                               "comp_id": g.get("competitionId"),
+                                               "round": g.get("roundName") or ""})
                 suffix = "en" if lang == 1 else "ar"
                 e[f"home_{suffix}"] = (g.get("homeCompetitor") or {}).get("name", "")
                 e[f"away_{suffix}"] = (g.get("awayCompetitor") or {}).get("name", "")
@@ -629,6 +641,55 @@ def build_match(m: dict, db: dict, unmatched: dict, sat_count: dict, sat_names: 
     }
 
 
+def apply_arab(r: dict, tv: list[dict], comp_ar: str, db: dict, unmatched: dict, sat_count: dict, sat_names: dict):
+    """يضع القناة العربية الناقلة (مع المعلّق) أول القنوات وفي «يعرض على»."""
+    if not tv:
+        if not r["broadcast_on"]:
+            rights = rights_for(comp_ar)
+            if rights:
+                r["broadcast_on"] = list(rights.get("show", []))
+        r["arab"] = []
+        return
+    arab_info, names = [], []
+    for t in tv:
+        en = arab_sources.channel_en(t["name"], CFG)
+        names.append(en)
+        arab_info.append({"name": en, "name_src": t["name"], "commentator": t.get("commentator", ""),
+                          "satellite": t.get("satellite", "")})
+        same = next((c for c in r["channels"] if tokens(c["name"]) == tokens(en)), None)
+        if same:
+            same["arab_rights"] = True
+            if t.get("commentator"):
+                same["commentator"] = t["commentator"]
+            r["channels"].remove(same)
+            r["channels"].insert(0, same)
+            continue
+        if is_online_only(en) or re.search(r"\bapp\b|starz|shahid|شاهد|tod\b", en, re.I):
+            continue
+        info = resolve_channel(en, db, ["Saudi Arabia"])
+        good = [x for x in info.get("sat", []) if country_ok(x.get("country", ""), ["Saudi Arabia"])]
+        if not good:
+            if info.get("status") == "unmatched":
+                unmatched[en] = ["عربي"]
+            continue
+        sats = sorted((dict(x) for x in good), key=sat_sort_key)
+        for s_ in sats:
+            s_["satellite_ar"] = CFG["satellites_ar"].get(s_["position"], s_["satellite"])
+            sat_count[s_["position"]] = sat_count.get(s_["position"], 0) + 1
+            sat_names.setdefault(s_["position"], s_["satellite_ar"])
+        ch = {"name": en, "countries": ["MENA"], "arab_rights": True, "free": any(x["free"] for x in sats),
+              "sat": sats}
+        if t.get("commentator"):
+            ch["commentator"] = t["commentator"]
+        r["channels"].insert(0, ch)
+    for c in r["channels"]:
+        if c["name"] not in names:
+            c["arab_rights"] = False
+    r["broadcast_on"] = list(dict.fromkeys(names))
+    r["arab"] = arab_info
+    r["commentator"] = next((a["commentator"] for a in arab_info if a["commentator"]), "")
+
+
 def day_label(d: date, today: date) -> str:
     return {-1: "أمس", 0: "اليوم", 1: "غداً"}.get((d - today).days, ar_date(datetime.combine(d, datetime.min.time())))
 
@@ -683,6 +744,16 @@ def main():
     sat_names: dict[str, str] = {}
     comp_seen: dict[str, dict] = {}
     out_days = []
+
+    # القنوات العربية + المعلّق (FilGoal / Yallakora)
+    ac_path = ROOT / "cache" / "arab_cache.json"
+    arab_cache = json.loads(ac_path.read_text(encoding="utf-8")) if ac_path.exists() else {}
+    arab_all = arab_sources.collect(fetch, days, arab_cache, log, CFG.get("arab_refresh_hours", 6))
+    ac_path.write_text(json.dumps(arab_cache, ensure_ascii=False), encoding="utf-8")
+    log(f"• مصادر القنوات العربية: {len(arab_all)} مباراة")
+    skip365 = re.compile(CFG.get("exclude_365", r"تحت ?\d+|سيدات|نساء|للسيدات|الرديف|احتياط|شباب|ناشئين|أولمبي"))
+    comp_rank: dict[int, tuple[int, str]] = {}      # بطولة 365 → (ترتيب config, الاسم العربي)
+
     for day in days:
         todays = []
         for m in lst:
@@ -695,10 +766,13 @@ def main():
             m = {**m, "ko": ko, "rank": ci[0] if ci else 999, "comp_ar": ci[1] if ci else m["competition"]}
             todays.append(m)
         todays.sort(key=lambda m: (m["rank"], m["ko"]))
-        log(f"• {day}: {len(todays)} مباراة")
-        games365 = fetch_365(day) if todays else []
+        log(f"• {day}: {len(todays)} مباراة من LiveSoccerTV")
+        games365 = [g for g in fetch_365(day)
+                    if (to_local(g["start"]) or datetime.min.replace(tzinfo=tz)).date() == day]
+        log(f"  365Scores: {len(games365)} مباراة")
 
-        groups: dict[str, dict] = {}
+        entries = []                                   # (مفتاح البطولة, الاسم, الترتيب, المباراة)
+        used365 = set()
         for i, m in enumerate(todays):
             if args.limit and i >= args.limit:
                 break
@@ -712,24 +786,69 @@ def main():
                 "away": (g or {}).get("away_ar") or m["away"],
                 "home_en": m["home"], "away_en": m["away"],
                 "home_logo": (g or {}).get("home_logo"), "away_logo": (g or {}).get("away_logo"),
-                "s365_id": (g or {}).get("id"),          # للتطبيق: النتيجة والدقيقة المباشرة من 365Scores
+                "s365_id": (g or {}).get("id"),
+                "round": (g or {}).get("round", ""),
             })
             if g and (g["home_en"] and _sim(m["home"], g["away_en"]) > _sim(m["home"], g["home_en"])):
                 r["home"], r["away"] = g["away_ar"], g["home_ar"]
                 r["home_logo"], r["away_logo"] = g.get("away_logo"), g.get("home_logo")
-            r.pop("_ko")
+            if g:
+                used365.add(g["id"])
+                if g.get("comp_id") is not None:
+                    comp_rank.setdefault(g["comp_id"], (m["rank"], m["comp_ar"]))
             mc_path.write_text(json.dumps(MATCH_CACHE, ensure_ascii=False), encoding="utf-8")
-            grp = groups.setdefault(m["competition"], {
-                "competition": m["comp_ar"], "competition_en": m["competition"],
-                "rank": m["rank"], "matches": []})
+            entries.append([m["competition"], m["comp_ar"], m["competition"], m["rank"], r])
+
+        # كل باقي مباريات العالم من 365Scores (بدون قنوات أجنبية، لكن بالقناة العربية والمعلّق)
+        for g in games365:
+            if g["id"] in used365 or skip365.search(g.get("comp_ar", "") + " " + g.get("home_ar", "") + " " + g.get("away_ar", "")):
+                continue
+            ko = to_local(g["start"])
+            r = {"id": f"s365-{g['id']}", "kickoff": ko.isoformat(), "time_ar": ar_12h(ko), "venue": "", "status": "",
+                 "broadcast_on": [], "channels": [], "source_url": "",
+                 "home": g.get("home_ar") or g["home_en"], "away": g.get("away_ar") or g["away_en"],
+                 "home_en": g["home_en"], "away_en": g["away_en"],
+                 "home_logo": g.get("home_logo"), "away_logo": g.get("away_logo"),
+                 "s365_id": g["id"], "round": g.get("round", ""), "_ko": ko}
+            cid = g.get("comp_id")
+            entries.append([f"s365:{cid}", g.get("comp_ar") or g.get("comp_en", ""), g.get("comp_en", ""), None, r, cid])
+
+        # القناة العربية + المعلّق لكل مباراة
+        for e in entries:
+            r = e[4]
+            if len(e) > 5 and e[5] in comp_rank:          # بطولة نعرفها من LST: نفس الاسم والترتيب
+                e[3], e[1] = comp_rank[e[5]]
+            apply_arab(r, arab_sources.merge_tv(arab_all, r["home"], r["away"], r["_ko"]), e[1], db,
+                       unmatched, sat_count, sat_names)
+            r.pop("_ko", None)
+
+        groups: dict[str, dict] = {}
+        pops = sorted({c.get("pop", 0) for c in COMP365.values()}, reverse=True)
+        for e in entries:
+            key, name_ar, name_en, rank, r = e[:5]
+            if rank is None:                              # بطولة من config بنفس الاسم العربي تقريباً
+                n = arab_sources.ar_norm(name_ar)
+                for i_, (_, ar_) in enumerate(CFG["competitions"]):
+                    a = arab_sources.ar_norm(ar_)
+                    if n and (n == a or (a.startswith(n) and len(n) >= 8)):
+                        rank, name_ar = i_, ar_
+                        break
+            if rank is None:                              # ترتيب حسب شعبية البطولة في 365Scores
+                cid = e[5] if len(e) > 5 else None
+                pop = COMP365.get(cid, {}).get("pop", 0)
+                rank = 100 + (pops.index(pop) if pop in pops else len(pops))
+            grp = groups.setdefault(name_ar, {"competition": name_ar, "competition_en": name_en,
+                                              "rank": rank, "matches": []})
+            grp["rank"] = min(grp["rank"], rank)
             grp["matches"].append(r)
-            comp_seen.setdefault(m["competition"], {"name_ar": m["comp_ar"], "name_en": m["competition"],
-                                                    "rank": m["rank"]})
+            comp_seen.setdefault(name_ar, {"name_ar": name_ar, "name_en": name_en, "rank": grp["rank"]})
+        for g_ in groups.values():
+            g_["matches"].sort(key=lambda x: x["kickoff"])
         out_days.append({
             "date": day.isoformat(),
             "label": day_label(day, today),
             "date_ar": ar_date(datetime.combine(day, datetime.min.time())),
-            "competitions": sorted(groups.values(), key=lambda g: g["rank"]),
+            "competitions": sorted(groups.values(), key=lambda g: (g["rank"], g["competition"])),
         })
 
     od = ROOT / "out"
@@ -742,8 +861,8 @@ def main():
                        for p, n in sorted(sat_count.items(), key=lambda kv: sat_sort_key(
                            {"free": True, "position": kv[0], "frequency": 0}))],
         # كل البطولات المعروفة (حتى بدون مباريات اليوم) حتى يختار المستخدم منها
-        "competitions": [{"name_ar": ar, "name_en": (next((c["name_en"] for c in comp_seen.values() if c["name_ar"] == ar), "")),
-                          "rank": i} for i, ar in enumerate(dict.fromkeys(a for _, a in CFG["competitions"]))],
+        "competitions": [{"name_ar": c["name_ar"], "name_en": c["name_en"], "rank": c["rank"]}
+                         for c in sorted(comp_seen.values(), key=lambda c: (c["rank"], c["name_ar"]))],
         "days": out_days,
     }
     (od / "matches.json").write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")

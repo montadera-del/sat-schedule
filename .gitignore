@@ -3,3 +3,4 @@ __pycache__/
 out/run.log
 out/*.png
 *.pyc
+ys_probe/

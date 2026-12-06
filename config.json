@@ -379,7 +379,9 @@
  "host_delays": {
   "livesoccertv.com": 15,
   "kingofsat.net": 0.4,
-  "365scores.com": 0.5
+  "365scores.com": 0.5,
+  "filgoal.com": 1.0,
+  "yallakora.com": 1.5
  },
  "match_cache_hours": 12,
  "arab_rights": [
@@ -571,5 +573,88 @@
   "lebanon",
   "libya",
   "syria"
+ ],
+ "arab_refresh_hours": 6,
+ "arab_channel_names": [
+  [
+   "(?:beIN SPORTS|بي ?إن ?سبورت|بى ?ان ?سبورت|بي ?ان ?سبورت)\\s*(?:HD\\s*)?(\\d+)(?:\\s*HD)?",
+   "beIN SPORTS \\1"
+  ],
+  [
+   "(?:beIN SPORTS|بي ?إن ?سبورت|بى ?ان ?سبورت|بي ?ان ?سبورت)\\s*(?:اكسترا|إكسترا|XTRA|Xtra)\\s*(\\d+)(?:\\s*HD)?",
+   "beIN SPORTS XTRA \\1"
+  ],
+  [
+   "(?:beIN SPORTS|بي ?إن ?سبورت|بى ?ان ?سبورت|بي ?ان ?سبورت)\\s*(?:ماكس|MAX)\\s*(\\d+)(?:\\s*HD)?",
+   "beIN SPORTS MAX \\1"
+  ],
+  [
+   "(?:beIN SPORTS|بي ?إن ?سبورت|بى ?ان ?سبورت)\\s*(?:HD)?",
+   "beIN SPORTS"
+  ],
+  [
+   "(?:الرياضية المغربية|الرياضية)\\s*(\\d*)",
+   "Arryadia \\1"
+  ],
+  [
+   "(?:أون|اون) ?(?:تايم)? ?سبورت ?(\\d*)(?:\\s*HD)?",
+   "ON Time Sports \\1"
+  ],
+  [
+   "(?:ثمانية|Thmanyah).*",
+   "Thmanyah"
+  ],
+  [
+   "(?:إم بي سي|ام بي سي|MBC) ?(?:أكشن|اكشن|Action)",
+   "MBC Action"
+  ],
+  [
+   "(?:الكأس|الكاس|Alkass)\\s*(?:الرياضية)?\\s*(\\d*).*",
+   "Al Kass \\1"
+  ],
+  [
+   "(?:أبوظبي|ابوظبي|أبو ظبي|AD) ?(?:الرياضية|Sports) ?(\\d*)",
+   "AD Sports \\1"
+  ],
+  [
+   "(?:دبي|Dubai) ?(?:الرياضية|Sports) ?(\\d*)",
+   "Dubai Sports \\1"
+  ],
+  [
+   "(?:الشارقة|Sharjah) ?(?:الرياضية|Sports)",
+   "Sharjah Sports"
+  ],
+  [
+   "(?:الكويت|KTV) ?(?:الرياضية|Sport)",
+   "KTV Sport"
+  ],
+  [
+   "(?:العراقية|Iraqia) ?(?:الرياضية|Sport)s?",
+   "Al Iraqiya Sport"
+  ],
+  [
+   "(?:السعودية|SSC) ?(?:الرياضية|Sports)? ?(\\d*)",
+   "SSC \\1"
+  ],
+  [
+   "(?:الأردن|الاردن) ?الرياضية",
+   "Jordan Sport"
+  ],
+  [
+   "(?:الوطنية التونسية|الوطنية) ?(\\d*)",
+   "Watania \\1"
+  ],
+  [
+   "(?:الجزائرية الأرضية|الأرضية الجزائرية|الجزائرية) ?.*",
+   "Programme National"
+  ],
+  [
+   "Starz ?Play.*",
+   "STARZPLAY"
+  ],
+  [
+   "(?:شاهد|Shahid).*",
+   "Shahid"
+  ]
  ]
 }
