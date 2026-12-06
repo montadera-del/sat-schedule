@@ -179,3 +179,13 @@ def merge_tv(arab: list[dict], home: str, away: str, ko: datetime) -> list[dict]
             seen.add(key)
             tv.append(dict(t))
     return tv
+
+
+def stadium(arab: list[dict], home: str, away: str, ko: datetime) -> str:
+    """ملعب المباراة من FilGoal (إن وُجد)."""
+    for a in arab:
+        if a["src"] == "filgoal" and a.get("stadium") and \
+                abs((datetime.fromisoformat(a["kickoff"]) - ko).total_seconds()) <= 25 * 60 and \
+                pair_score(home, away, a["home"], a["away"]) >= 0.62:
+            return re.sub(r"\s*\([^)]*\)\s*$", "", a["stadium"])
+    return ""

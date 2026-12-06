@@ -572,7 +572,8 @@
   "bahrain",
   "lebanon",
   "libya",
-  "syria"
+  "syria",
+  "mena"
  ],
  "arab_refresh_hours": 6,
  "arab_channel_names": [
@@ -591,10 +592,6 @@
   [
    "(?:beIN SPORTS|بي ?إن ?سبورت|بى ?ان ?سبورت)\\s*(?:HD)?",
    "beIN SPORTS"
-  ],
-  [
-   "(?:الرياضية المغربية|الرياضية)\\s*(\\d*)",
-   "Arryadia \\1"
   ],
   [
    "(?:أون|اون) ?(?:تايم)? ?سبورت ?(\\d*)(?:\\s*HD)?",
@@ -629,18 +626,6 @@
    "KTV Sport"
   ],
   [
-   "(?:العراقية|Iraqia) ?(?:الرياضية|Sport)s?",
-   "Al Iraqiya Sport"
-  ],
-  [
-   "(?:السعودية|SSC) ?(?:الرياضية|Sports)? ?(\\d*)",
-   "SSC \\1"
-  ],
-  [
-   "(?:الأردن|الاردن) ?الرياضية",
-   "Jordan Sport"
-  ],
-  [
    "(?:الوطنية التونسية|الوطنية) ?(\\d*)",
    "Watania \\1"
   ],
@@ -655,6 +640,41 @@
   [
    "(?:شاهد|Shahid).*",
    "Shahid"
+  ],
+  [
+   "(?:العراقية|Iraqia|Al Iraqiya) ?(?:الرياضية|Sports?)",
+   "Iraqia Sport"
+  ],
+  [
+   "(?:الرياضية المغربية|الرياضية|Arryadia) ?(\\d*)",
+   "Arryadia \\1"
+  ],
+  [
+   "(?:السعودية|SSC|KSA) ?(?:الرياضية|Sports?)? ?(\\d*)",
+   "KSA Sport \\1"
+  ],
+  [
+   "(?:الأردن|الاردن) ?(?:الرياضية|Sport)",
+   "Jordan TV Sport"
+  ],
+  [
+   "(?:عمان|عُمان) ?(?:الرياضية|Sport)",
+   "Oman TV Sport"
+  ],
+  [
+   "(?:البحرين) ?(?:الرياضية|Sport) ?(\\d*)",
+   "Bahrain Sport \\1"
+  ],
+  [
+   "(?:ليبيا) ?(?:الرياضية|Sport) ?(\\d*)",
+   "Libya Sport \\1"
+  ],
+  [
+   "(?:فلسطين) ?(?:الرياضية|Sport)",
+   "Palestine Sport"
   ]
- ]
+ ],
+ "position_alias": {
+  "8.0W": "7.0W"
+ }
 }

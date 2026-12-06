@@ -35,6 +35,7 @@ from zoneinfo import ZoneInfo
 from bs4 import BeautifulSoup
 
 import arab_sources
+import channel_book
 
 ROOT = Path(__file__).resolve().parent
 LST = "https://www.livesoccertv.com"
@@ -377,6 +378,22 @@ def resolve_channel(name: str, db: dict, countries: list[str] | None = None) -> 
     return entry
 
 
+def fix_positions(sats: list[dict]) -> list[dict]:
+    """نسخ الترددات مع توحيد المواقع المتجاورة (KingOfSat يضع ترددات نايل سات تحت 8.0W) وحذف المكرر."""
+    alias = CFG.get("position_alias", {})
+    out, seen = [], set()
+    for x in sats:
+        x = dict(x)
+        if x["position"] in alias:
+            x["position"] = alias[x["position"]]
+            x["satellite_ar"] = ""
+        k = (x["position"], int(x["frequency"]), x.get("polarization", ""))
+        if k not in seen:
+            seen.add(k)
+            out.append(x)
+    return out
+
+
 def sat_sort_key(s: dict):
     pr = CFG["satellite_priority"]
     return (0 if s["free"] else 1, pr.index(s["position"]) if s["position"] in pr else len(pr), s["frequency"])
@@ -485,10 +502,13 @@ def fetch_365(day: date) -> list[dict]:
             for c in data.get("competitions", []):
                 COMP365.setdefault(c["id"], {})[lang] = c.get("name", "")
                 COMP365[c["id"]]["pop"] = c.get("popularityRank", 0)
+                COMP365[c["id"]]["img"] = c.get("imageVersion", 1)
             for g in data.get("games", []):
                 e = games.setdefault(g["id"], {"id": g["id"], "start": g.get("startTime"),
                                                "comp_id": g.get("competitionId"),
-                                               "round": g.get("roundName") or ""})
+                                               "round": (f"الجولة {g['roundNum']}" if g.get("roundNum")
+                                                         else "" if (g.get("roundName") or "") in ("Round", "")
+                                                         else g.get("roundName"))})
                 suffix = "en" if lang == 1 else "ar"
                 e[f"home_{suffix}"] = (g.get("homeCompetitor") or {}).get("name", "")
                 e[f"away_{suffix}"] = (g.get("awayCompetitor") or {}).get("name", "")
@@ -573,7 +593,9 @@ def build_match(m: dict, db: dict, unmatched: dict, sat_count: dict, sat_names: 
             continue
         if any(h.fullmatch(name) for h in hidden):
             continue
-        info = resolve_channel(name, db, countries)
+        book = [x for x in channel_book.lookup(name, tokens, arab_sources.ar_norm)
+                if country_ok(x.get("country", ""), countries)]
+        info = {"status": "sat", "sat": book} if book else resolve_channel(name, db, countries)
         if info["status"] == "sat":
             # تردد لقناة بنفس الاسم في بلد آخر (Canal+ فرنسا بدل بولندا، beIN العربية بدل أستراليا…) يُرفض
             good = [x for x in info["sat"] if country_ok(x.get("country", ""), countries)]
@@ -587,9 +609,9 @@ def build_match(m: dict, db: dict, unmatched: dict, sat_count: dict, sat_names: 
             if info["status"] == "unmatched":
                 unmatched[name] = countries
             continue
-        sats = sorted(info["sat"], key=sat_sort_key)
+        sats = sorted(fix_positions(info["sat"]), key=sat_sort_key)
         for s_ in sats:
-            s_["satellite_ar"] = CFG["satellites_ar"].get(s_["position"], s_["satellite"])
+            s_["satellite_ar"] = CFG["satellites_ar"].get(s_["position"], s_.get("satellite_ar") or s_["satellite"])
             sat_count[s_["position"]] = sat_count.get(s_["position"], 0) + 1
             sat_names.setdefault(s_["position"], s_["satellite_ar"])
         ident = alias_for(name)[1][0].lower()           # نفس القناة باسمين → قناة واحدة
@@ -666,13 +688,17 @@ def apply_arab(r: dict, tv: list[dict], comp_ar: str, db: dict, unmatched: dict,
             continue
         if is_online_only(en) or re.search(r"\bapp\b|starz|shahid|شاهد|tod\b", en, re.I):
             continue
-        info = resolve_channel(en, db, ["Saudi Arabia"])
-        good = [x for x in info.get("sat", []) if country_ok(x.get("country", ""), ["Saudi Arabia"])]
+        good = [x for x in channel_book.lookup(en, tokens, arab_sources.ar_norm)
+                + channel_book.lookup(t["name"], tokens, arab_sources.ar_norm)
+                if country_ok(x.get("country", ""), ["Saudi Arabia"])]
+        info = {"status": "sat"} if good else resolve_channel(en, db, ["Saudi Arabia"])
+        if not good:
+            good = [x for x in info.get("sat", []) if country_ok(x.get("country", ""), ["Saudi Arabia"])]
         if not good:
             if info.get("status") == "unmatched":
                 unmatched[en] = ["عربي"]
             continue
-        sats = sorted((dict(x) for x in good), key=sat_sort_key)
+        sats = sorted(fix_positions(good), key=sat_sort_key)
         for s_ in sats:
             s_["satellite_ar"] = CFG["satellites_ar"].get(s_["position"], s_["satellite"])
             sat_count[s_["position"]] = sat_count.get(s_["position"], 0) + 1
@@ -706,6 +732,7 @@ def main():
 
     CFG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
     DEBUG = args.debug
+    channel_book.load(ROOT, tokens, arab_sources.ar_norm, log)
     tz = ZoneInfo(CFG["timezone"])
     today = datetime.now(tz).date()
     first = date.fromisoformat(args.date) if args.date else today
@@ -788,6 +815,7 @@ def main():
                 "home_logo": (g or {}).get("home_logo"), "away_logo": (g or {}).get("away_logo"),
                 "s365_id": (g or {}).get("id"),
                 "round": (g or {}).get("round", ""),
+                "_cid": (g or {}).get("comp_id"),
             })
             if g and (g["home_en"] and _sim(m["home"], g["away_en"]) > _sim(m["home"], g["home_en"])):
                 r["home"], r["away"] = g["away_ar"], g["home_ar"]
@@ -809,7 +837,7 @@ def main():
                  "home": g.get("home_ar") or g["home_en"], "away": g.get("away_ar") or g["away_en"],
                  "home_en": g["home_en"], "away_en": g["away_en"],
                  "home_logo": g.get("home_logo"), "away_logo": g.get("away_logo"),
-                 "s365_id": g["id"], "round": g.get("round", ""), "_ko": ko}
+                 "s365_id": g["id"], "round": g.get("round", ""), "_ko": ko, "_cid": g.get("comp_id")}
             cid = g.get("comp_id")
             entries.append([f"s365:{cid}", g.get("comp_ar") or g.get("comp_en", ""), g.get("comp_en", ""), None, r, cid])
 
@@ -820,6 +848,8 @@ def main():
                 e[3], e[1] = comp_rank[e[5]]
             apply_arab(r, arab_sources.merge_tv(arab_all, r["home"], r["away"], r["_ko"]), e[1], db,
                        unmatched, sat_count, sat_names)
+            if not r.get("venue"):
+                r["venue"] = arab_sources.stadium(arab_all, r["home"], r["away"], r["_ko"])
             r.pop("_ko", None)
 
         groups: dict[str, dict] = {}
@@ -838,7 +868,11 @@ def main():
                 pop = COMP365.get(cid, {}).get("pop", 0)
                 rank = 100 + (pops.index(pop) if pop in pops else len(pops))
             grp = groups.setdefault(name_ar, {"competition": name_ar, "competition_en": name_en,
-                                              "rank": rank, "matches": []})
+                                              "rank": rank, "logo": "", "matches": []})
+            cid = r.pop("_cid", None)
+            if not grp["logo"] and cid in COMP365:
+                grp["logo"] = ("https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,"
+                               f"d_Countries:round:15.png/v{COMP365[cid].get('img', 1)}/Competitions/{cid}")
             grp["rank"] = min(grp["rank"], rank)
             grp["matches"].append(r)
             comp_seen.setdefault(name_ar, {"name_ar": name_ar, "name_en": name_en, "rank": grp["rank"]})
