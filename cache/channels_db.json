@@ -1053,7 +1053,7 @@
  "Pickx+ Sports 3": {
   "status": "online",
   "sat": [],
-  "checked": "2026-11-24T18:43:27.499056+00:00"
+  "checked": "2026-12-07T08:26:04.230785+00:00"
  },
  "Nexgen": {
   "status": "online",
@@ -1213,11 +1213,10 @@
     "country": "Finland",
     "package": "Allente",
     "encryption": "Conax / Nagravision 3 / VideoGuard",
-    "free": false,
-    "satellite_ar": "ثور"
+    "free": false
    }
   ],
-  "checked": "2026-11-24T18:44:04.364270+00:00"
+  "checked": "2026-12-07T08:26:04.230941+00:00"
  },
  "MTV Katsomo": {
   "status": "online",
@@ -1908,7 +1907,7 @@
  "Pickx+ Sports 2": {
   "status": "online",
   "sat": [],
-  "checked": "2026-11-24T18:46:24.464027+00:00"
+  "checked": "2026-12-07T08:25:49.193304+00:00"
  },
  "MAX Sport 3": {
   "status": "sat",
@@ -2671,7 +2670,7 @@
  "Pickx+ Sports 8": {
   "status": "online",
   "sat": [],
-  "checked": "2026-11-24T18:48:49.389271+00:00"
+  "checked": "2026-12-07T08:26:19.227843+00:00"
  },
  "Arena Sport 5": {
   "status": "sat",
@@ -2941,7 +2940,7 @@
  "Pickx+ Sports 4": {
   "status": "online",
   "sat": [],
-  "checked": "2026-11-24T18:50:01.811974+00:00"
+  "checked": "2026-12-07T08:27:34.260620+00:00"
  },
  "Arena Sport 1": {
   "status": "sat",
@@ -3538,16 +3537,15 @@
     "country": "Belgium",
     "package": "TV Vlaanderen",
     "encryption": "Mediaguard 3 / Nagravision 3 / Viaccess 5.0",
-    "free": false,
-    "satellite_ar": "هوت بيرد"
+    "free": false
    }
   ],
-  "checked": "2026-11-24T18:51:51.810969+00:00"
+  "checked": "2026-12-07T08:26:34.247535+00:00"
  },
  "RTL Play": {
   "status": "online",
   "sat": [],
-  "checked": "2026-11-24T18:51:53.509255+00:00"
+  "checked": "2026-12-07T08:26:34.247915+00:00"
  },
  "VTM 2": {
   "status": "sat",
@@ -3565,16 +3563,15 @@
     "country": "Belarus",
     "package": "Canal Digitaal TV Vlaanderen",
     "encryption": "Mediaguard 3 / Nagravision 3 / Viaccess 5.0",
-    "free": false,
-    "satellite_ar": "أسترا 23.5"
+    "free": false
    }
   ],
-  "checked": "2026-11-24T18:51:53.524875+00:00"
+  "checked": "2026-12-07T08:26:34.248283+00:00"
  },
  "Viaplay Sport News": {
   "status": "online",
   "sat": [],
-  "checked": "2026-11-24T18:51:57.125338+00:00"
+  "checked": "2026-12-07T08:26:49.199088+00:00"
  },
  "Arena M3 Premium": {
   "status": "sat",
@@ -4229,7 +4226,7 @@
  "Pickx+ Sports 5": {
   "status": "online",
   "sat": [],
-  "checked": "2026-11-24T18:53:53.745350+00:00"
+  "checked": "2026-12-07T08:26:49.198887+00:00"
  },
  "Ziggo Sport 6": {
   "status": "sat",
@@ -4709,7 +4706,7 @@
  "Sportklub 2 Slovenia": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T18:58:46.011752+00:00"
+  "checked": "2026-12-07T08:25:19.263215+00:00"
  },
  "Spor Smart 2": {
   "status": "unmatched",
@@ -5261,7 +5258,7 @@
  "CBC Sport Azerbaijan": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:02:03.961214+00:00"
+  "checked": "2026-12-07T08:25:49.192537+00:00"
  },
  "Sport TV Belarus": {
   "status": "sat",
@@ -6054,7 +6051,7 @@
  "MTV Urheilu 3": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:05:37.724354+00:00"
+  "checked": "2026-12-07T08:27:49.212365+00:00"
  },
  "SÝN Sport 3": {
   "status": "unmatched",
@@ -6253,7 +6250,7 @@
  "Canal + Mae Madi": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:06:29.733140+00:00"
+  "checked": "2026-12-07T08:26:34.248583+00:00"
  },
  "Canal+ Extra 5": {
   "status": "unmatched",
@@ -7503,12 +7500,12 @@
  "RTE 2": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:38:47.247532+00:00"
+  "checked": "2026-12-07T08:28:34.613871+00:00"
  },
  "RTE Player": {
   "status": "online",
   "sat": [],
-  "checked": "2026-11-24T19:38:48.114625+00:00"
+  "checked": "2026-12-07T08:28:34.614317+00:00"
  },
  "Arena 4 Premium": {
   "status": "sat",
@@ -7875,11 +7872,10 @@
     "country": "Finland",
     "package": "Allente",
     "encryption": "Conax / Nagravision 3 / VideoGuard",
-    "free": false,
-    "satellite_ar": "ثور"
+    "free": false
    }
   ],
-  "checked": "2026-11-24T19:39:26.773111+00:00"
+  "checked": "2026-12-07T08:27:34.260874+00:00"
  },
  "TV8": {
   "status": "sat",
@@ -8697,11 +8693,10 @@
     "country": "Belgium",
     "package": "Canal Digitaal TV Vlaanderen",
     "encryption": "Mediaguard 3 / Nagravision 3 / Viaccess 5.0",
-    "free": false,
-    "satellite_ar": "أسترا 23.5"
+    "free": false
    }
   ],
-  "checked": "2026-11-24T19:51:45.843949+00:00"
+  "checked": "2026-12-07T08:31:49.547527+00:00"
  },
  "Sporza": {
   "status": "unmatched",
@@ -8836,7 +8831,7 @@
  "VRT MAX": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:51:45.843949+00:00"
+  "checked": "2026-12-07T08:31:49.547909+00:00"
  },
  "Tipik": {
   "status": "sat",
@@ -16635,5 +16630,132 @@
   "status": "unmatched",
   "sat": [],
   "checked": "2026-12-06T21:50:36.311196+00:00"
+ },
+ "beIN Sport 4 HD": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-07T08:27:49.789062+00:00"
+ },
+ "beIN Sport 7 HD": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-07T08:27:50.619121+00:00"
+ },
+ "beIN Sport 8 HD": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-07T08:27:51.368322+00:00"
+ },
+ "beIN Sport 1 HD": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "19.2E",
+    "satellite": "Astra 1N",
+    "frequency": 12168,
+    "polarization": "V",
+    "symbol_rate": 29700,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "BeIN Sport 1 HD",
+    "kos_id": "BEIN SPORTS 1",
+    "country": "France",
+    "package": "Bis Canal+ France",
+    "encryption": "Nagravision 3 / Viaccess 4.0",
+    "free": false
+   },
+   {
+    "position": "26.0E",
+    "satellite": "Es'hail 2",
+    "frequency": 11390,
+    "polarization": "V",
+    "symbol_rate": 27500,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "BeIN Sport 1 HD",
+    "kos_id": "beIN SPORTS FR 1",
+    "country": "France",
+    "package": "beIN SPORTS",
+    "encryption": "Irdeto 2 / VideoGuard",
+    "free": false
+   },
+   {
+    "position": "7.0W",
+    "satellite": "Eutelsat 7 West A",
+    "frequency": 12245,
+    "polarization": "V",
+    "symbol_rate": 27500,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "BeIN Sport 1 HD",
+    "kos_id": "beIN SPORTS FR 1",
+    "country": "France",
+    "package": "beIN",
+    "encryption": "Irdeto 2 / VideoGuard",
+    "free": false
+   }
+  ],
+  "checked": "2026-12-07T08:27:52.213297+00:00"
+ },
+ "beIN Sport 6 HD": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-07T08:27:52.797880+00:00"
+ },
+ "beIN Sport 2 HD": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "19.2E",
+    "satellite": "Astra 1P",
+    "frequency": 11856,
+    "polarization": "V",
+    "symbol_rate": 29700,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "beIN Sport 2 HD",
+    "kos_id": "BEIN SPORTS 2",
+    "country": "France",
+    "package": "Bis Canal+ France",
+    "encryption": "Nagravision 3 / Viaccess 4.0",
+    "free": false
+   },
+   {
+    "position": "26.0E",
+    "satellite": "Es'hail 2",
+    "frequency": 10850,
+    "polarization": "V",
+    "symbol_rate": 27500,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "beIN Sport 2 HD",
+    "kos_id": "beIN SPORTS FR 2",
+    "country": "France",
+    "package": "beIN SPORTS",
+    "encryption": "Irdeto 2 / VideoGuard",
+    "free": false
+   },
+   {
+    "position": "7.0W",
+    "satellite": "Eutelsat 7 West A",
+    "frequency": 12245,
+    "polarization": "V",
+    "symbol_rate": 27500,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "beIN Sport 2 HD",
+    "kos_id": "beIN SPORTS FR 2",
+    "country": "France",
+    "package": "beIN",
+    "encryption": "Irdeto 2 / VideoGuard",
+    "free": false
+   }
+  ],
+  "checked": "2026-12-07T08:30:04.698699+00:00"
+ },
+ "Morocco Sport (3)": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-07T08:30:05.450237+00:00"
  }
 }

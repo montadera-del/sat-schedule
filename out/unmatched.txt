@@ -1,4 +1,5 @@
 5MAX	Israel
+6th Algeria	عربي
 ART Sport 1	Kosovo
 ART Sport 2	Kosovo
 Almanasa	Iraq
@@ -14,16 +15,20 @@ Begin	Bangladesh, Pakistan, Sri Lanka
 Blue Sport	Liechtenstein, Switzerland
 CBS Sports Golazo	USA
 CBS Sports Network	Puerto Rico, USA
+Canal + Mae Madi	Myanmar
 Canal + Sports 1 Myanmar	Myanmar
+Canal + Sports 3 Myanmar	Myanmar
 Canal GOAT	Brazil
 Canal+	Poland
 Canal+ AYiTi Sport 1	Haiti
+Canal+ Action Myanmar	Myanmar
 Canal+ Extra 1	Poland
 Canal+ Extra 2	Poland
 Canal+ Extra 5	Poland
 Canal+ Extra 6	Poland
 Canal+ Extra 7	Poland
 Canal+ Myanmar	Myanmar
+Canal+ Netherlands	Netherlands
 Canal+ Sport 5	Czech Republic, Slovakia
 Canal+ Sports 2 Myanmar	Myanmar
 CazéTV	Brazil
@@ -87,9 +92,11 @@ LiveMode	Portugal
 Livey	Iceland
 M Plus Live	Hong Kong, Macau
 MONOMAX	Cambodia, Laos, Thailand
+MTV Urheilu 3	Finland
 Medianet	Maldives
 Migu	China
 Molotov	France
+Morocco Sport (3)	عربي
 MyTV Vietnam	Vietnam
 MáXimo 360	South Africa
 NBC	USA, Puerto Rico
@@ -104,6 +111,7 @@ OneSoccer	Canada
 Onefootball	International
 Prima Sport 5	Romania
 RTBF Auvio Direct	Belgium
+RTE 2	Ireland Republic
 RTS Sport	Switzerland
 S Sport 2	Turkey
 S Sport+	Turkey
@@ -121,7 +129,10 @@ Skylink	Czech Republic, Slovakia
 Sport 5+ Gold	Israel
 Sport 5max	Israel
 Sport TV Multiscreen	Portugal
+Sportbox.ru	Russia
 Sportdigital FUSSBALL 2	Germany, Austria, Switzerland
+Sportklub 2 Croatia	Croatia
+Sportklub 2 Slovenia	Slovenia
 SportyNet	Brazil
 Star Sports Select 1	India
 Star Sports Select HD1	Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, Sri Lanka
@@ -157,6 +168,8 @@ TSN4 Malta	Malta
 TUDN USA	USA
 TV 360	Vietnam
 TV2 Sport	Norway
+TV3 Sport	Denmark, Faroe Islands
+TV3+ HD	Denmark, Faroe Islands
 TV3+ Norway	Norway
 TV4 Fotball	Sweden
 Talksport 2 Radio UK	Great Britain, Ireland Republic
@@ -164,14 +177,17 @@ TeleXitos	USA
 Telemundo	USA, Puerto Rico
 Toffee Live	Bangladesh
 Triller TV+	USA, Great Britain, Australia, Spain, Denmark, Finland, International, Ireland Republic, New Zealand
+Tubi	USA
 U-NEXT	Japan
 UNIVERSO	USA, Puerto Rico
 USA Network	USA
 UniMás	USA, Puerto Rico
-V Sport Football	Sweden
-V Sport Premium	Sweden
+V Sport Football	Finland, Sweden
+V Sport Premium	Finland, Sweden
 VG+	Norway
 VIVA	Canada
+VRT MAX	Belgium
+VTM 2	Belgium
 Virgin Media Two	Ireland Republic
 Watch ESPN	Netherlands
 Watch ESPN Netherlands	Netherlands
@@ -198,6 +214,11 @@ beIN SPORTS XTRA	USA, Canada
 beIN SPORTS XTRA en Español	USA, Canada
 beIN SPORTS en Espanol	Canada
 beIN SPORTS en Español	USA
+beIN Sport 4 HD	عربي
+beIN Sport 6 HD	عربي
+beIN Sport 7 HD	عربي
+beIN Sport 8 HD	عربي
+beIN Sport 9 HD	عربي
 beIN Sports 1	Australia
 beIN Sports 1 Hong Kong	Hong Kong
 beIN Sports 1 Indonesia	Indonesia
