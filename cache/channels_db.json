@@ -15335,7 +15335,7 @@
  "beIN Sports MAX 9": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-29T20:54:58.871841+00:00"
+  "checked": "2026-12-08T13:28:26.938585+00:00"
  },
  "ZDF": {
   "status": "sat",
@@ -16904,5 +16904,41 @@
   "status": "unmatched",
   "sat": [],
   "checked": "2026-12-08T02:34:24.410643+00:00"
+ },
+ "Nova Sports 2 Cyprus": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "9.0E",
+    "satellite": "Eutelsat 9B",
+    "frequency": 12053,
+    "polarization": "H",
+    "symbol_rate": 27500,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "Nova Sports 2 HD",
+    "kos_id": "Novasports2HD",
+    "country": "Greece",
+    "package": "Cosmote",
+    "encryption": "VideoGuard",
+    "free": false
+   },
+   {
+    "position": "13.0E",
+    "satellite": "Hot Bird 13F",
+    "frequency": 12129,
+    "polarization": "H",
+    "symbol_rate": 30000,
+    "fec": "5/6",
+    "standard": "DVB-S2",
+    "name": "Nova Sports 2 HD",
+    "kos_id": "Novasports2HD",
+    "country": "Greece",
+    "package": "Nova",
+    "encryption": "Irdeto 2",
+    "free": false
+   }
+  ],
+  "checked": "2026-12-08T13:28:26.939111+00:00"
  }
 }
