@@ -3,6 +3,27 @@
  "updated": "2026-12-06",
  "channels": [
   {
+   "name": "Tring Sport",
+   "aliases": [
+    "Tring"
+   ],
+   "_note": "LiveSoccerTV names only the platform (Tring); its sport channels are on Eutelsat 16E 10804 H (not the Tring Tring entertainment channel on 39E / 23.5E)",
+   "satellites": [
+    {
+     "position": "16.0E",
+     "satellite": "Eutel 16.0E",
+     "satellite_ar": "يوتلسات 16",
+     "frequency": 10804,
+     "polarization": "H",
+     "symbol_rate": 29950,
+     "free": false,
+     "encryption": "",
+     "package": "Tring",
+     "country": "Albania"
+    }
+   ]
+  },
+  {
    "name": "+CANAL",
    "aliases": [
     "Canal+ France"
