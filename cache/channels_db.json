@@ -7489,28 +7489,6 @@
   ],
   "checked": "2026-12-03T07:49:06.184735+00:00"
  },
- "MEGA Channel": {
-  "status": "sat",
-  "sat": [
-   {
-    "position": "39.0E",
-    "satellite": "Hellas Sat 3",
-    "frequency": 12414,
-    "polarization": "H",
-    "symbol_rate": 11568,
-    "fec": "2/3",
-    "standard": "DVB-S2",
-    "name": "Mega Channel",
-    "kos_id": "MEGA",
-    "country": "Greece",
-    "package": "DIGEA",
-    "encryption": "BISS",
-    "free": false,
-    "satellite_ar": "هيلاس سات"
-   }
-  ],
-  "checked": "2026-12-03T07:50:36.217055+00:00"
- },
  "TVP Sport": {
   "status": "sat",
   "sat": [

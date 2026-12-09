@@ -128,6 +128,13 @@
    "match": [
     "beIN Sport 2"
    ]
+  },
+  "MEGA Channel": {
+   "query": "MEGA",
+   "match": [
+    "Mega Channel",
+    "Mega HD"
+   ]
   }
  },
  "satellites_ar": {
