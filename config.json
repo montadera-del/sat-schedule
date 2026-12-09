@@ -681,5 +681,34 @@
   "6": "Israel",
   "122": "Saudi Arabia"
  },
- "add_networks": false
+ "add_networks": false,
+ "package_country": {
+  "TV Vlaanderen": "Belgium",
+  "Telenet": "Belgium",
+  "Canal Digitaal": "Netherlands",
+  "Platforma Canal+": "Poland",
+  "Polsat": "Poland",
+  "Orange Polska": "Poland",
+  "Canal+ France": "France",
+  "Fransat": "France",
+  "Sky Italia": "Italy",
+  "Tivusat": "Italy",
+  "Movistar": "Spain",
+  "Sky Deutschland": "Germany",
+  "HD+": "Germany",
+  "Digit Alb": "Albania",
+  "Tring Digital": "Albania",
+  "Total TV": "Serbia",
+  "MaxTV": "Croatia",
+  "DIGEA": "Greece",
+  "Nova Greece": "Greece",
+  "Bulsatcom": "Bulgaria",
+  "Skylink": "Czech Republic",
+  "Focus Sat": "Romania",
+  "Digiturk": "Turkey",
+  "D-Smart": "Turkey",
+  "Tivibu": "Turkey",
+  "Yes ": "Israel",
+  "Viasat Ukraine": "Ukraine"
+ }
 }

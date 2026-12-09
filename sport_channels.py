@@ -441,6 +441,16 @@ def _cnorm(c: str) -> str:
     return _COUNTRY_SAME.get(c, c)
 
 
+def kos_country(x: dict) -> str:
+    """بلد تردد KingOfSat، مصحّح من اسم الباقة لما يكون علم البلد بالموقع غلط
+    (مثلاً VTM 2 بباقة «TV Vlaanderen» مكتوب بلدها Belarus، وCanal+ Extra 1 بباقة «Platforma Canal+» مكتوب Sweden)."""
+    pkg = (x.get("package") or "").lower()
+    for key, country in CFG.get("package_country", {}).items():
+        if key.lower() in pkg:
+            return country
+    return x.get("country", "") or ""
+
+
 def country_ok(kos_country: str, lst_countries: list[str]) -> bool:
     """هل تردد KingOfSat (لبلد معيّن) يصلح لقناة يذكرها LiveSoccerTV لهذه الدول؟"""
     k = _cnorm(kos_country)
@@ -534,12 +544,12 @@ def add_country_tv(r: dict, names: list[str], country: str, db: dict, unmatched:
         if any(tokens(c["name"]) == tokens(name) for c in r["channels"]):
             added = True
             continue
-        book = [x for x in channel_book.lookup(name, tokens, arab_sources.ar_norm) if country_ok(x.get("country", ""), [country])]
+        book = [x for x in channel_book.lookup(name, tokens, arab_sources.ar_norm) if country_ok(kos_country(x), [country])]
         if any(x.get("country") for x in book):
             book = [x for x in book if x.get("country")]
         if not book:
             info = resolve_channel(name, db, [country])
-            book = [x for x in info.get("sat", []) if country_ok(x.get("country", ""), [country])]
+            book = [x for x in info.get("sat", []) if country_ok(kos_country(x), [country])]
         if not book:
             unmatched[name] = [country]
             continue
@@ -665,13 +675,13 @@ def build_match(m: dict, db: dict, unmatched: dict, sat_count: dict, sat_names: 
             continue
         reach = not countries or any(c.lower() in SAT_REGION for c in countries)
         book = [x for x in channel_book.lookup(name, tokens, arab_sources.ar_norm)
-                if country_ok(x.get("country", ""), countries) and (x.get("country") or reach)]
+                if country_ok(kos_country(x), countries) and (x.get("country") or reach)]
         if any(x.get("country") for x in book):           # بلدها معروف ومطابق: لا نخلط معها قنوات بنفس الاسم بلا بلد
             book = [x for x in book if x.get("country")]
         info = {"status": "sat", "sat": book} if book else resolve_channel(name, db, countries)
         if info["status"] == "sat":
             # تردد لقناة بنفس الاسم في بلد آخر (Canal+ فرنسا بدل بولندا، beIN العربية بدل أستراليا…) يُرفض
-            good = [x for x in info["sat"] if country_ok(x.get("country", ""), countries)
+            good = [x for x in info["sat"] if country_ok(kos_country(x), countries)
                     and (x.get("country") not in ("", "undefined", None) or reach)]
             if not good:
                 info = {"status": "unmatched", "sat": []}
@@ -764,10 +774,10 @@ def apply_arab(r: dict, tv: list[dict], comp_ar: str, db: dict, unmatched: dict,
             continue
         good = [x for x in channel_book.lookup(en, tokens, arab_sources.ar_norm)
                 + channel_book.lookup(t["name"], tokens, arab_sources.ar_norm)
-                if country_ok(x.get("country", ""), ["Saudi Arabia"])]
+                if country_ok(kos_country(x), ["Saudi Arabia"])]
         info = {"status": "sat"} if good else resolve_channel(en, db, ["Saudi Arabia"])
         if not good:
-            good = [x for x in info.get("sat", []) if country_ok(x.get("country", ""), ["Saudi Arabia"])]
+            good = [x for x in info.get("sat", []) if country_ok(kos_country(x), ["Saudi Arabia"])]
         if not good:
             if info.get("status") == "unmatched":
                 unmatched[en] = ["عربي"]
