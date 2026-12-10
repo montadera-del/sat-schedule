@@ -1484,8 +1484,7 @@
     "country": "Romania",
     "package": "Orange Romania",
     "encryption": "Viaccess 5.0 / VideoGuard",
-    "free": false,
-    "satellite_ar": "هيلاس سات"
+    "free": false
    },
    {
     "position": "39.0E",
@@ -1500,8 +1499,7 @@
     "country": "Romania",
     "package": "Orange Romania",
     "encryption": "Viaccess 5.0 / VideoGuard",
-    "free": false,
-    "satellite_ar": "هيلاس سات"
+    "free": false
    },
    {
     "position": "0.8W",
@@ -1516,11 +1514,10 @@
     "country": "Romania",
     "package": "Digi TV",
     "encryption": "Nagravision 3",
-    "free": false,
-    "satellite_ar": "ثور"
+    "free": false
    }
   ],
-  "checked": "2026-12-03T07:33:21.192791+00:00"
+  "checked": "2026-12-10T16:51:52.430286+00:00"
  },
  "Orange TV Go": {
   "status": "online",
@@ -1708,12 +1705,12 @@
  "TUDN.com": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-03T07:46:36.230500+00:00"
+  "checked": "2026-12-10T16:51:52.429990+00:00"
  },
  "TUDN App": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-03T07:46:36.230839+00:00"
+  "checked": "2026-12-10T16:51:52.430103+00:00"
  },
  "Tring Sport 1": {
   "status": "sat",
@@ -1986,7 +1983,7 @@
  "SÝN Sport Viaplay": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-03T07:46:36.231254+00:00"
+  "checked": "2026-12-10T16:51:22.414300+00:00"
  },
  "IRIB Varzesh": {
   "status": "sat",
@@ -2751,7 +2748,7 @@
  "Univision NOW": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-03T07:47:51.241202+00:00"
+  "checked": "2026-12-10T16:54:52.432854+00:00"
  },
  "Tring Sport 3": {
   "status": "sat",
@@ -4110,8 +4107,7 @@
     "country": "Romania",
     "package": "Orange Romania",
     "encryption": "Viaccess 5.0 / VideoGuard",
-    "free": false,
-    "satellite_ar": "هيلاس سات"
+    "free": false
    },
    {
     "position": "39.0E",
@@ -4126,11 +4122,10 @@
     "country": "Romania",
     "package": "Orange Romania",
     "encryption": "Viaccess 5.0 / VideoGuard",
-    "free": false,
-    "satellite_ar": "هيلاس سات"
+    "free": false
    }
   ],
-  "checked": "2026-12-03T07:33:06.156466+00:00"
+  "checked": "2026-12-10T16:51:22.414386+00:00"
  },
  "V Sport Extra": {
   "status": "sat",
@@ -5009,7 +5004,7 @@
  "Movistar Liga de Campeones 3": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:46:51.228164+00:00"
+  "checked": "2026-12-10T16:50:37.625048+00:00"
  },
  "Dialog TV": {
   "status": "unmatched",
@@ -5044,7 +5039,7 @@
  "TUDN USA": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:46:36.230071+00:00"
+  "checked": "2026-12-10T16:51:52.429657+00:00"
  },
  "DAZN1 Germany": {
   "status": "unmatched",
@@ -5302,11 +5297,10 @@
     "country": "Greece",
     "package": "Cosmote",
     "encryption": "VideoGuard",
-    "free": false,
-    "satellite_ar": "يوتل 9"
+    "free": false
    }
   ],
-  "checked": "2026-12-03T07:46:36.230860+00:00"
+  "checked": "2026-12-10T16:52:37.398752+00:00"
  },
  "beIN Sports 1 Hong Kong": {
   "status": "unmatched",
@@ -5503,7 +5497,7 @@
  "Varzish Sport": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:31:21.252217+00:00"
+  "checked": "2026-12-10T16:52:52.413521+00:00"
  },
  "VTV6": {
   "status": "unmatched",
@@ -5597,11 +5591,10 @@
     "country": "Greece",
     "package": "Cosmote",
     "encryption": "VideoGuard",
-    "free": false,
-    "satellite_ar": "يوتل 9"
+    "free": false
    }
   ],
-  "checked": "2026-12-03T07:47:36.176234+00:00"
+  "checked": "2026-12-10T16:51:22.414046+00:00"
  },
  "beIN SPORTS MAX Hong Kong": {
   "status": "unmatched",
@@ -5702,7 +5695,7 @@
  "MEGOGO Football 8": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:39:06.117569+00:00"
+  "checked": "2026-12-10T16:54:07.460400+00:00"
  },
  "ON Sports News": {
   "status": "unmatched",
@@ -5722,7 +5715,7 @@
  "UniMás": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:47:51.240670+00:00"
+  "checked": "2026-12-10T16:54:52.432497+00:00"
  },
  "beIN Sports French 2": {
   "status": "sat",
@@ -6001,11 +5994,10 @@
     "country": "Greece",
     "package": "Cosmote",
     "encryption": "VideoGuard",
-    "free": false,
-    "satellite_ar": "يوتل 9"
+    "free": false
    }
   ],
-  "checked": "2026-12-03T07:46:51.227775+00:00"
+  "checked": "2026-12-10T16:51:52.430114+00:00"
  },
  "ART Sport 6": {
   "status": "unmatched",
@@ -6086,7 +6078,7 @@
  "On Sports+": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:38:36.143976+00:00"
+  "checked": "2026-12-10T16:50:37.625229+00:00"
  },
  "TNT Sports Ultimate": {
   "status": "unmatched",
@@ -6121,7 +6113,7 @@
  "Cytavision Sports 5": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-02T02:42:06.691839+00:00"
+  "checked": "2026-12-10T17:00:07.670808+00:00"
  },
  "MagentaSport 4": {
   "status": "sat",
@@ -6139,8 +6131,7 @@
     "country": "Greece",
     "package": "Cosmote",
     "encryption": "VideoGuard",
-    "free": false,
-    "satellite_ar": "يوتل 9"
+    "free": false
    },
    {
     "position": "13.0E",
@@ -6155,11 +6146,10 @@
     "country": "Greece",
     "package": "Nova",
     "encryption": "Irdeto 2",
-    "free": false,
-    "satellite_ar": "هوت بيرد"
+    "free": false
    }
   ],
-  "checked": "2026-12-03T07:48:06.178726+00:00"
+  "checked": "2026-12-10T16:54:07.460138+00:00"
  },
  "Sport 5max": {
   "status": "unmatched",
@@ -6480,7 +6470,7 @@
  "Prima Sport 5": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:40:06.119008+00:00"
+  "checked": "2026-12-10T16:58:52.400710+00:00"
  },
  "MáXimo 360": {
   "status": "unmatched",
@@ -6518,8 +6508,7 @@
     "country": "Greece",
     "package": "Cosmote",
     "encryption": "VideoGuard",
-    "free": false,
-    "satellite_ar": "يوتل 9"
+    "free": false
    },
    {
     "position": "13.0E",
@@ -6534,11 +6523,10 @@
     "country": "Greece",
     "package": "Nova",
     "encryption": "Irdeto 2",
-    "free": false,
-    "satellite_ar": "هوت بيرد"
+    "free": false
    }
   ],
-  "checked": "2026-12-03T07:48:36.169896+00:00"
+  "checked": "2026-12-10T17:09:22.641098+00:00"
  },
  "Sky Sport 253": {
   "status": "unmatched",
@@ -6761,7 +6749,7 @@
  "SiriusXM FC": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-02T02:42:00.487499+00:00"
+  "checked": "2026-12-10T17:00:22.688770+00:00"
  },
  "beIN Sports French": {
   "status": "sat",
@@ -6835,7 +6823,7 @@
  "New World Sport1": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-02T02:47:11.597909+00:00"
+  "checked": "2026-12-10T16:52:52.413151+00:00"
  },
  "ESPN3 Colombia": {
   "status": "unmatched",
@@ -6890,7 +6878,7 @@
  "5Stars": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:43:06.166286+00:00"
+  "checked": "2026-12-10T17:09:07.661504+00:00"
  },
  "Qazsport": {
   "status": "unmatched",
@@ -7089,16 +7077,15 @@
     "country": "Bulgaria",
     "package": "A1 Bulgaria",
     "encryption": "Conax",
-    "free": false,
-    "satellite_ar": "هيلاس سات"
+    "free": false
    }
   ],
-  "checked": "2026-12-03T07:49:06.184135+00:00"
+  "checked": "2026-12-10T16:54:52.433003+00:00"
  },
  "Voyo Sport": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-03T07:48:51.241575+00:00"
+  "checked": "2026-12-10T16:51:37.422345+00:00"
  },
  "bTV Action": {
   "status": "sat",
@@ -7116,8 +7103,7 @@
     "country": "Bulgaria",
     "package": "Neosat",
     "encryption": "BulCrypt / Conax",
-    "free": false,
-    "satellite_ar": "البلغاري"
+    "free": false
    },
    {
     "position": "13.0E",
@@ -7132,8 +7118,7 @@
     "country": "Bulgaria",
     "package": "Vivacom",
     "encryption": "Irdeto 2 / VideoGuard",
-    "free": false,
-    "satellite_ar": "هوت بيرد"
+    "free": false
    },
    {
     "position": "13.0E",
@@ -7148,8 +7133,7 @@
     "country": "Bulgaria",
     "package": "Vivacom",
     "encryption": "Irdeto 2 / VideoGuard",
-    "free": false,
-    "satellite_ar": "هوت بيرد"
+    "free": false
    },
    {
     "position": "39.0E",
@@ -7164,8 +7148,7 @@
     "country": "Bulgaria",
     "package": "A1 Bulgaria",
     "encryption": "Conax",
-    "free": false,
-    "satellite_ar": "هيلاس سات"
+    "free": false
    },
    {
     "position": "39.0E",
@@ -7180,11 +7163,10 @@
     "country": "Bulgaria",
     "package": "A1 Bulgaria Bulsatcom",
     "encryption": "Conax / Nagravision 3",
-    "free": false,
-    "satellite_ar": "هيلاس سات"
+    "free": false
    }
   ],
-  "checked": "2026-12-03T07:48:51.241050+00:00"
+  "checked": "2026-12-10T16:51:37.422068+00:00"
  },
  "Arena Sport 2 Croatia": {
   "status": "sat",
@@ -7375,11 +7357,10 @@
     "country": "Greece",
     "package": "Cosmote",
     "encryption": "VideoGuard",
-    "free": false,
-    "satellite_ar": "يوتل 9"
+    "free": false
    }
   ],
-  "checked": "2026-12-03T07:47:06.172142+00:00"
+  "checked": "2026-12-10T16:51:37.422438+00:00"
  },
  "Movistar Liga de Campeones 9": {
   "status": "unmatched",
@@ -7483,11 +7464,10 @@
     "country": "United Kingdom",
     "package": "Sky Digital",
     "encryption": "VideoGuard",
-    "free": false,
-    "satellite_ar": "أسترا 28"
+    "free": false
    }
   ],
-  "checked": "2026-12-03T07:49:06.184735+00:00"
+  "checked": "2026-12-10T16:55:37.402461+00:00"
  },
  "TVP Sport": {
   "status": "sat",
@@ -7605,11 +7585,10 @@
     "country": "Cameroun",
     "package": "CRTV",
     "encryption": "Clear",
-    "free": true,
-    "satellite_ar": "يوتل 8 غرب"
+    "free": true
    }
   ],
-  "checked": "2026-12-02T02:48:26.672001+00:00"
+  "checked": "2026-12-10T17:00:22.689541+00:00"
  },
  "MTV Max": {
   "status": "sat",
@@ -7816,7 +7795,7 @@
  "TVMSport+": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:39:39.518486+00:00"
+  "checked": "2026-12-10T16:54:52.433082+00:00"
  },
  "RTS Sport": {
   "status": "unmatched",
@@ -8021,11 +8000,10 @@
     "country": "France",
     "package": "CSAT",
     "encryption": "Nagravision 3",
-    "free": false,
-    "satellite_ar": "أسترا 19.2"
+    "free": false
    }
   ],
-  "checked": "2026-12-02T02:43:19.937972+00:00"
+  "checked": "2026-12-10T16:51:37.421785+00:00"
  },
  "CazéTV": {
   "status": "unmatched",
@@ -8263,8 +8241,7 @@
     "country": "Greece",
     "package": "Cosmote",
     "encryption": "VideoGuard",
-    "free": false,
-    "satellite_ar": "يوتل 9"
+    "free": false
    },
    {
     "position": "13.0E",
@@ -8279,8 +8256,7 @@
     "country": "Greece",
     "package": "Nova",
     "encryption": "Irdeto 2",
-    "free": false,
-    "satellite_ar": "هوت بيرد"
+    "free": false
    },
    {
     "position": "39.0E",
@@ -8295,8 +8271,7 @@
     "country": "Cyprus",
     "package": "HellasSat",
     "encryption": "Clear",
-    "free": true,
-    "satellite_ar": "هيلاس سات"
+    "free": true
    },
    {
     "position": "39.0E",
@@ -8311,8 +8286,7 @@
     "country": "Greece",
     "package": "DIGEA",
     "encryption": "DVB Scrambling",
-    "free": false,
-    "satellite_ar": "هيلاس سات"
+    "free": false
    },
    {
     "position": "39.0E",
@@ -8327,11 +8301,10 @@
     "country": "Greece",
     "package": "DIGEA",
     "encryption": "BISS",
-    "free": false,
-    "satellite_ar": "هيلاس سات"
+    "free": false
    }
   ],
-  "checked": "2026-11-24T19:51:25.712605+00:00"
+  "checked": "2026-12-10T16:56:37.408749+00:00"
  },
  "VOOsport World 2": {
   "status": "unmatched",
@@ -8354,11 +8327,10 @@
     "country": "Poland",
     "package": "Polsat Box",
     "encryption": "Irdeto 2 / Nagravision 3",
-    "free": false,
-    "satellite_ar": "هوت بيرد"
+    "free": false
    }
   ],
-  "checked": "2026-12-03T07:39:36.127253+00:00"
+  "checked": "2026-12-10T16:52:22.416183+00:00"
  },
  "Sport 2 CZ/SK": {
   "status": "unmatched",
@@ -8495,11 +8467,10 @@
     "country": "France",
     "package": "CSAT",
     "encryption": "Nagravision 3",
-    "free": false,
-    "satellite_ar": "أسترا 19.2"
+    "free": false
    }
   ],
-  "checked": "2026-12-02T02:48:41.597042+00:00"
+  "checked": "2026-12-10T16:55:37.402832+00:00"
  },
  "Polsat Sport Premium 1": {
   "status": "sat",
@@ -8668,7 +8639,7 @@
  "Canal+ Live 13": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:51:55.861840+00:00"
+  "checked": "2026-12-10T16:50:52.407878+00:00"
  },
  "beIN Sports Xtra 2": {
   "status": "sat",
@@ -8686,8 +8657,7 @@
     "country": "Qatar",
     "package": "beIN",
     "encryption": "Irdeto 2 / VideoGuard",
-    "free": false,
-    "satellite_ar": "بدر / سهيل سات"
+    "free": false
    },
    {
     "position": "7.0W",
@@ -8702,11 +8672,10 @@
     "country": "Qatar",
     "package": "beIN",
     "encryption": "Irdeto 2 / VideoGuard",
-    "free": false,
-    "satellite_ar": "نايل سات"
+    "free": false
    }
   ],
-  "checked": "2026-12-03T07:45:36.098843+00:00"
+  "checked": "2026-12-10T16:50:37.623645+00:00"
  },
  "ServusTV On": {
   "status": "unmatched",
@@ -8766,11 +8735,10 @@
     "country": "United Kingdom",
     "package": "Sky Digital",
     "encryption": "VideoGuard",
-    "free": false,
-    "satellite_ar": "أسترا 28"
+    "free": false
    }
   ],
-  "checked": "2026-12-03T07:48:51.240664+00:00"
+  "checked": "2026-12-10T16:58:52.400366+00:00"
  },
  "Blue Sport 11 Live": {
   "status": "unmatched",
@@ -8929,7 +8897,7 @@
  "Canal+ Live 14": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:53:25.830211+00:00"
+  "checked": "2026-12-10T16:53:52.402751+00:00"
  },
  "beIN Sports Xtra": {
   "status": "sat",
@@ -9039,7 +9007,7 @@
  "Canal+ Live 15": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:53:45.970464+00:00"
+  "checked": "2026-12-10T16:56:52.432035+00:00"
  },
  "beIN Sports Xtra 5": {
   "status": "sat",
@@ -9080,7 +9048,7 @@
  "Canal+ Live 16": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:53:55.820264+00:00"
+  "checked": "2026-12-10T16:56:22.395150+00:00"
  },
  "beIN Sports Xtra 6": {
   "status": "sat",
@@ -9121,7 +9089,7 @@
  "Canal+ Live 18": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:54:05.786136+00:00"
+  "checked": "2026-12-10T16:55:52.423250+00:00"
  },
  "True Sport 2": {
   "status": "unmatched",
@@ -9174,12 +9142,12 @@
  "Canal+ Live 17": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:54:25.797994+00:00"
+  "checked": "2026-12-10T16:56:07.400631+00:00"
  },
  "Canal+ Live 11": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:54:35.833283+00:00"
+  "checked": "2026-12-10T16:57:07.392329+00:00"
  },
  "V Sport 3 Norway": {
   "status": "sat",
@@ -9233,16 +9201,15 @@
     "country": "France",
     "package": "CSAT",
     "encryption": "Nagravision 3",
-    "free": false,
-    "satellite_ar": "أسترا 19.2"
+    "free": false
    }
   ],
-  "checked": "2026-12-02T02:48:56.611051+00:00"
+  "checked": "2026-12-10T16:55:22.403492+00:00"
  },
  "Canal+ Live 12": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-24T19:55:05.792966+00:00"
+  "checked": "2026-12-10T16:53:37.405440+00:00"
  },
  "Arena Sport 6 Serbia": {
   "status": "sat",
@@ -9589,7 +9556,7 @@
  "Play Sports 1": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-02T02:42:04.190982+00:00"
+  "checked": "2026-12-10T17:00:22.689055+00:00"
  },
  "Toffee Live": {
   "status": "unmatched",
@@ -9815,11 +9782,10 @@
     "country": "Turkey",
     "package": "Digitürk",
     "encryption": "Irdeto 2",
-    "free": false,
-    "satellite_ar": "ترك سات"
+    "free": false
    }
   ],
-  "checked": "2026-12-02T02:43:16.721312+00:00"
+  "checked": "2026-12-10T17:00:23.738765+00:00"
  },
  "Arena Sport 1 Slovenia": {
   "status": "sat",
@@ -10112,11 +10078,10 @@
     "country": "Belarus",
     "package": "Belintersat",
     "encryption": "DRE-Crypt",
-    "free": false,
-    "satellite_ar": "Belintersat 1"
+    "free": false
    }
   ],
-  "checked": "2026-12-02T02:43:41.666788+00:00"
+  "checked": "2026-12-10T16:59:22.681444+00:00"
  },
  "beIN SPORTS 2": {
   "status": "sat",
@@ -10172,7 +10137,7 @@
  "DAZN1 Belgium": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-02T02:43:42.061422+00:00"
+  "checked": "2026-12-10T17:07:37.656202+00:00"
  },
  "Setanta Sports Kazakhstan": {
   "status": "sat",
@@ -10190,8 +10155,7 @@
     "country": "Ireland",
     "package": "TV3 Group",
     "encryption": "VideoGuard",
-    "free": false,
-    "satellite_ar": "أسترا 4.8"
+    "free": false
    },
    {
     "position": "4.8E",
@@ -10206,11 +10170,10 @@
     "country": "Ukraine",
     "package": "Viasat",
     "encryption": "VeriMatrix",
-    "free": false,
-    "satellite_ar": "أسترا 4.8"
+    "free": false
    }
   ],
-  "checked": "2026-12-03T07:34:06.147616+00:00"
+  "checked": "2026-12-10T16:59:52.682711+00:00"
  },
  "Canal+ AYiTi Sport 1": {
   "status": "unmatched",
@@ -10235,7 +10198,7 @@
  "Match TV": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-02T02:44:00.437993+00:00"
+  "checked": "2026-12-10T17:01:07.680420+00:00"
  },
  "GasyStar": {
   "status": "unmatched",
@@ -10546,7 +10509,7 @@
  "Play Sports 2": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-02T02:42:48.805967+00:00"
+  "checked": "2026-12-10T17:05:52.667680+00:00"
  },
  "Fandango": {
   "status": "unmatched",
@@ -10818,11 +10781,10 @@
     "country": "Greece",
     "package": "Cosmote",
     "encryption": "VideoGuard",
-    "free": false,
-    "satellite_ar": "يوتل 9"
+    "free": false
    }
   ],
-  "checked": "2026-12-02T02:41:48.838554+00:00"
+  "checked": "2026-12-10T17:02:37.644983+00:00"
  },
  "Nova Sports 5 Cyprus": {
   "status": "sat",
@@ -10840,11 +10802,10 @@
     "country": "Greece",
     "package": "Cosmote",
     "encryption": "VideoGuard",
-    "free": false,
-    "satellite_ar": "يوتل 9"
+    "free": false
    }
   ],
-  "checked": "2026-12-02T02:51:41.604039+00:00"
+  "checked": "2026-12-10T17:02:37.644621+00:00"
  },
  "ŠTV 3": {
   "status": "unmatched",
@@ -11270,8 +11231,7 @@
     "country": "Croatia",
     "package": "Total TV",
     "encryption": "Irdeto 2 / VideoGuard",
-    "free": false,
-    "satellite_ar": "يوتل 16"
+    "free": false
    },
    {
     "position": "16.0E",
@@ -11286,8 +11246,7 @@
     "country": "Slovakia",
     "package": "Antik",
     "encryption": "Conax",
-    "free": false,
-    "satellite_ar": "يوتل 16"
+    "free": false
    },
    {
     "position": "16.0E",
@@ -11302,8 +11261,7 @@
     "country": "Croatia",
     "package": "Total TV",
     "encryption": "Conax / Irdeto 2 / Nagravision 3 / VideoGuard",
-    "free": false,
-    "satellite_ar": "يوتل 16"
+    "free": false
    },
    {
     "position": "23.5E",
@@ -11318,11 +11276,10 @@
     "country": "Croatia",
     "package": "M:Sat TV",
     "encryption": "Conax / Nagravision 3",
-    "free": false,
-    "satellite_ar": "أسترا 23.5"
+    "free": false
    }
   ],
-  "checked": "2026-12-02T02:43:15.524604+00:00"
+  "checked": "2026-12-10T17:11:37.650213+00:00"
  },
  "beIN SPORTS en Español": {
   "status": "unmatched",
@@ -11345,11 +11302,10 @@
     "country": "France",
     "package": "",
     "encryption": "PowerVu",
-    "free": false,
-    "satellite_ar": "Intelsat 21"
+    "free": false
    }
   ],
-  "checked": "2026-12-02T02:52:56.629446+00:00"
+  "checked": "2026-12-10T17:03:52.670254+00:00"
  },
  "ELTA Sports 3": {
   "status": "unmatched",
@@ -11377,11 +11333,10 @@
     "country": "",
     "package": "Meo Nos",
     "encryption": "Nagravision 3",
-    "free": false,
-    "satellite_ar": "Hispasat 30W-5"
+    "free": false
    }
   ],
-  "checked": "2026-12-02T02:52:56.629753+00:00"
+  "checked": "2026-12-10T17:03:52.670614+00:00"
  },
  "TV5 Monde USA": {
   "status": "sat",
@@ -11399,16 +11354,15 @@
     "country": "",
     "package": "Meo Nos",
     "encryption": "Nagravision 3",
-    "free": false,
-    "satellite_ar": "Hispasat 30W-5"
+    "free": false
    }
   ],
-  "checked": "2026-12-02T02:52:56.628881+00:00"
+  "checked": "2026-12-10T17:03:52.669976+00:00"
  },
  "DAZN2 Belgium": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-02T02:56:11.612723+00:00"
+  "checked": "2026-12-10T17:01:07.680083+00:00"
  },
  "Sport TV4": {
   "status": "unmatched",
@@ -11556,7 +11510,7 @@
  "beIN 4K Arabia": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:31:21.251163+00:00"
+  "checked": "2026-12-10T17:00:37.691850+00:00"
  },
  "Fubo Sports Network 6 Canada": {
   "status": "online",
@@ -11972,12 +11926,12 @@
  "MEGOGO Football 4": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:39:21.226043+00:00"
+  "checked": "2026-12-10T16:55:22.403866+00:00"
  },
  "NBCSN": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:33:51.245049+00:00"
+  "checked": "2026-12-10T17:00:07.670493+00:00"
  },
  "RTB": {
   "status": "sat",
@@ -12004,12 +11958,12 @@
  "Sporty TV App": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-03T07:33:51.245902+00:00"
+  "checked": "2026-12-10T17:00:22.689387+00:00"
  },
  "StarTimes App": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-03T07:31:36.356010+00:00"
+  "checked": "2026-12-10T16:59:22.681769+00:00"
  },
  "Sporty TV": {
   "status": "sat",
@@ -12027,8 +11981,7 @@
     "country": "Uganda",
     "package": "Harmonic",
     "encryption": "Conax",
-    "free": false,
-    "satellite_ar": "Eutelsat 3B"
+    "free": false
    },
    {
     "position": "10.0E",
@@ -12043,11 +11996,10 @@
     "country": "Uganda",
     "package": "Harmonic",
     "encryption": "Clear",
-    "free": true,
-    "satellite_ar": "Eutelsat 10B"
+    "free": true
    }
   ],
-  "checked": "2026-12-03T07:33:51.245418+00:00"
+  "checked": "2026-12-10T17:00:22.689277+00:00"
  },
  "RTNB TV": {
   "status": "unmatched",
@@ -12165,7 +12117,7 @@
  "CCTV-5 Sports": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:34:36.167659+00:00"
+  "checked": "2026-12-10T17:00:22.689704+00:00"
  },
  "NCI": {
   "status": "sat",
@@ -12414,12 +12366,12 @@
  "223 Hub Premier 3": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:34:06.148127+00:00"
+  "checked": "2026-12-10T17:06:07.664924+00:00"
  },
  "SABC 3": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:33:51.246244+00:00"
+  "checked": "2026-12-10T17:00:22.689846+00:00"
  },
  "One Africa TV": {
   "status": "unmatched",
@@ -12472,7 +12424,7 @@
  "SABC Plus": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:33:51.246563+00:00"
+  "checked": "2026-12-10T17:00:22.690045+00:00"
  },
  "DAZN1 Spain": {
   "status": "unmatched",
@@ -12621,11 +12573,10 @@
     "country": "Germany",
     "package": "SKY",
     "encryption": "VideoGuard",
-    "free": false,
-    "satellite_ar": "أسترا 19.2"
+    "free": false
    }
   ],
-  "checked": "2026-12-03T07:40:36.169123+00:00"
+  "checked": "2026-12-10T17:05:52.667801+00:00"
  },
  "Astro Premier League 4": {
   "status": "unmatched",
@@ -12733,8 +12684,7 @@
     "country": "Croatia",
     "package": "Total TV",
     "encryption": "Irdeto 2 / VideoGuard",
-    "free": false,
-    "satellite_ar": "يوتل 16"
+    "free": false
    },
    {
     "position": "16.0E",
@@ -12749,8 +12699,7 @@
     "country": "Croatia",
     "package": "A1 HR",
     "encryption": "Conax / Irdeto 2 / Nagravision 3",
-    "free": false,
-    "satellite_ar": "يوتل 16"
+    "free": false
    },
    {
     "position": "23.5E",
@@ -12765,11 +12714,10 @@
     "country": "Croatia",
     "package": "M:Sat TV",
     "encryption": "Conax / Nagravision 3",
-    "free": false,
-    "satellite_ar": "أسترا 23.5"
+    "free": false
    }
   ],
-  "checked": "2026-12-03T07:45:06.132996+00:00"
+  "checked": "2026-12-10T17:03:22.717518+00:00"
  },
  "SuperSport Events": {
   "status": "unmatched",
@@ -12779,7 +12727,7 @@
  "Canal+ Sport 7": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:33:51.246069+00:00"
+  "checked": "2026-12-10T17:05:52.668049+00:00"
  },
  "Astro Premier League 5": {
   "status": "unmatched",
@@ -12802,16 +12750,15 @@
     "country": "Turkey",
     "package": "Digitürk",
     "encryption": "Irdeto 2",
-    "free": false,
-    "satellite_ar": "ترك سات"
+    "free": false
    }
   ],
-  "checked": "2026-12-03T07:34:06.148455+00:00"
+  "checked": "2026-12-10T17:10:22.623818+00:00"
  },
  "SPL Watch": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:32:51.222596+00:00"
+  "checked": "2026-12-10T16:59:37.637407+00:00"
  },
  "Telemundo Deportes En Vivo": {
   "status": "unmatched",
@@ -12821,17 +12768,17 @@
  "S Sport": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:33:06.156738+00:00"
+  "checked": "2026-12-10T16:59:22.681866+00:00"
  },
  "Livey": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:36:06.236026+00:00"
+  "checked": "2026-12-10T17:01:37.672780+00:00"
  },
  "S Sport 2": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:36:06.236421+00:00"
+  "checked": "2026-12-10T17:01:37.673284+00:00"
  },
  "UNIVERSO NOW": {
   "status": "online",
@@ -12841,7 +12788,7 @@
  "Startimes World Football": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:31:36.355609+00:00"
+  "checked": "2026-12-10T17:11:52.661505+00:00"
  },
  "TeleXitos": {
   "status": "unmatched",
@@ -12851,7 +12798,7 @@
  "M Channel Sport": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:38:21.280031+00:00"
+  "checked": "2026-12-10T17:01:52.697399+00:00"
  },
  "Nova Sports News": {
   "status": "unmatched",
@@ -12866,12 +12813,12 @@
  "DIRECTV Sports Chile": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:39:21.224543+00:00"
+  "checked": "2026-12-10T17:00:52.667859+00:00"
  },
  "DIRECTV Sports Ecuador": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:39:21.225361+00:00"
+  "checked": "2026-12-10T17:00:52.668249+00:00"
  },
  "Startimes Sports Premium": {
   "status": "unmatched",
@@ -12881,27 +12828,27 @@
  "DIRECTV Sports Venezuela": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:39:23.473327+00:00"
+  "checked": "2026-12-10T17:00:54.460436+00:00"
  },
  "DIRECTV Sports Argentina": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:39:21.224176+00:00"
+  "checked": "2026-12-10T17:00:52.667471+00:00"
  },
  "DIRECTV Sports Uruguay": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:39:22.319582+00:00"
+  "checked": "2026-12-10T17:00:52.668587+00:00"
  },
  "DIRECTV Sports Peru": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:39:21.225674+00:00"
+  "checked": "2026-12-10T17:00:52.668413+00:00"
  },
  "DIRECTV Sports Colombia": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:39:21.225010+00:00"
+  "checked": "2026-12-10T17:00:52.668099+00:00"
  },
  "Startimes Sports Life": {
   "status": "unmatched",
@@ -13683,8 +13630,7 @@
     "country": "Albania",
     "package": "Digit Alb",
     "encryption": "Conax",
-    "free": false,
-    "satellite_ar": "يوتل 16"
+    "free": false
    },
    {
     "position": "39.0E",
@@ -13699,11 +13645,10 @@
     "country": "Albania",
     "package": "Tring Digital",
     "encryption": "Conax",
-    "free": false,
-    "satellite_ar": "هيلاس سات"
+    "free": false
    }
   ],
-  "checked": "2026-11-27T07:54:39.586174+00:00"
+  "checked": "2026-12-10T16:58:37.389168+00:00"
  },
  "BTV Online": {
   "status": "online",
@@ -14715,7 +14660,7 @@
  "ICE Plus": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-29T07:34:11.213218+00:00"
+  "checked": "2026-12-10T16:59:37.637794+00:00"
  },
  "MagentaSport 4 League": {
   "status": "sat",
@@ -15520,7 +15465,7 @@
  "Cablenet Sports 1": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-02T02:53:11.602232+00:00"
+  "checked": "2026-12-10T17:10:07.628861+00:00"
  },
  "BNT 1": {
   "status": "sat",
@@ -15636,7 +15581,7 @@
  "5 Live": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:42:51.209621+00:00"
+  "checked": "2026-12-10T17:08:52.655087+00:00"
  },
  "beIN Sports Arabia 7 HD": {
   "status": "sat",
@@ -16643,5 +16588,128 @@
   "status": "unmatched",
   "sat": [],
   "checked": "2026-12-08T18:45:04.295876+00:00"
+ },
+ "Sport 3 CZ": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-10T16:51:22.413771+00:00"
+ },
+ "RTSH Sport": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "16.0E",
+    "satellite": "Eutelsat 16D",
+    "frequency": 10804,
+    "polarization": "H",
+    "symbol_rate": 29950,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "RTSH Sport",
+    "kos_id": "RTSH Sport",
+    "country": "Albania",
+    "package": "Digit Alb",
+    "encryption": "Conax",
+    "free": false
+   },
+   {
+    "position": "39.0E",
+    "satellite": "Hellas Sat 4",
+    "frequency": 10930,
+    "polarization": "H",
+    "symbol_rate": 30000,
+    "fec": "5/6",
+    "standard": "DVB-S2",
+    "name": "RTSH Sport",
+    "kos_id": "Rtsh Sport",
+    "country": "Albania",
+    "package": "Tring Digital",
+    "encryption": "Clear",
+    "free": true
+   }
+  ],
+  "checked": "2026-12-10T16:58:37.389587+00:00"
+ },
+ "Sport 5 Mobile": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-10T16:59:07.448726+00:00"
+ },
+ "Iraqi Sport HD": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-10T16:59:08.018484+00:00"
+ },
+ "Bahrain football association on YouTube": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-10T16:59:53.532626+00:00"
+ },
+ "Polsat Sport 3": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "13.0E",
+    "satellite": "Hot Bird 13G",
+    "frequency": 12283,
+    "polarization": "H",
+    "symbol_rate": 27500,
+    "fec": "3/4",
+    "standard": "DVB-S2",
+    "name": "Polsat Sport 3",
+    "kos_id": "Polsat Sport 3",
+    "country": "Poland",
+    "package": "Polsat Box",
+    "encryption": "Irdeto 2 / Nagravision 3",
+    "free": false
+   }
+  ],
+  "checked": "2026-12-10T17:10:07.629172+00:00"
+ },
+ "The Sports Channel": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-10T17:11:07.634669+00:00"
+ },
+ "Polsat Sport 2": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "13.0E",
+    "satellite": "Hot Bird 13G",
+    "frequency": 12264,
+    "polarization": "V",
+    "symbol_rate": 27500,
+    "fec": "3/4",
+    "standard": "DVB-S2",
+    "name": "Polsat Sport 2",
+    "kos_id": "Polsat Sport 2",
+    "country": "Poland",
+    "package": "Polsat Box",
+    "encryption": "Irdeto 2 / Nagravision 3",
+    "free": false
+   }
+  ],
+  "checked": "2026-12-10T17:11:37.649740+00:00"
+ },
+ "STV Player": {
+  "status": "online",
+  "sat": [],
+  "checked": "2026-12-10T17:13:37.686065+00:00"
+ },
+ "STV Scotland": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-10T17:13:37.685886+00:00"
+ },
+ "ITVX": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-10T17:13:37.685534+00:00"
+ },
+ "ITV 1 UK": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-10T17:13:37.685275+00:00"
  }
 }
