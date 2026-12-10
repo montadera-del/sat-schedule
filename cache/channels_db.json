@@ -5338,11 +5338,10 @@
     "country": "Portugal",
     "package": "Meo Nos",
     "encryption": "Nagravision 3",
-    "free": false,
-    "satellite_ar": "Hispasat 30W-5"
+    "free": false
    }
   ],
-  "checked": "2026-12-03T07:47:51.241329+00:00"
+  "checked": "2026-12-10T17:57:29.782438+00:00"
  },
  "Sky Sport 254": {
   "status": "unmatched",
@@ -16711,5 +16710,233 @@
   "status": "unmatched",
   "sat": [],
   "checked": "2026-12-10T17:13:37.685275+00:00"
+ },
+ "VTM GO": {
+  "status": "online",
+  "sat": [],
+  "checked": "2026-12-10T17:57:28.378158+00:00"
+ },
+ "TNT Go": {
+  "status": "online",
+  "sat": [],
+  "checked": "2026-12-10T17:57:28.378466+00:00"
+ },
+ "Vivo Play": {
+  "status": "online",
+  "sat": [],
+  "checked": "2026-12-10T17:57:28.379437+00:00"
+ },
+ "discovery+ App": {
+  "status": "online",
+  "sat": [],
+  "checked": "2026-12-10T17:57:28.380744+00:00"
+ },
+ "QQ Sports Live": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-10T17:57:28.379696+00:00"
+ },
+ "Zapping": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-10T17:57:28.378494+00:00"
+ },
+ "MEGA Channel": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "4.8E",
+    "satellite": "Astra 4A",
+    "frequency": 12437,
+    "polarization": "V",
+    "symbol_rate": 30000,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "Mega HD",
+    "kos_id": "MEGA HD",
+    "country": "Greece",
+    "package": "",
+    "encryption": "Clear",
+    "free": true
+   },
+   {
+    "position": "9.0E",
+    "satellite": "Eutelsat 9B",
+    "frequency": 12398,
+    "polarization": "H",
+    "symbol_rate": 27500,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "Mega HD",
+    "kos_id": "MEGA HD",
+    "country": "Greece",
+    "package": "Cosmote",
+    "encryption": "VideoGuard",
+    "free": false
+   },
+   {
+    "position": "13.0E",
+    "satellite": "Hot Bird 13F",
+    "frequency": 11823,
+    "polarization": "H",
+    "symbol_rate": 27500,
+    "fec": "3/4",
+    "standard": "DVB-S2",
+    "name": "Mega HD",
+    "kos_id": "MEGA HD",
+    "country": "Greece",
+    "package": "Nova",
+    "encryption": "Irdeto 2",
+    "free": false
+   },
+   {
+    "position": "39.0E",
+    "satellite": "Hellas Sat 3",
+    "frequency": 12352,
+    "polarization": "H",
+    "symbol_rate": 11570,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "Mega HD",
+    "kos_id": "MEGA HD",
+    "country": "Greece",
+    "package": "DIGEA",
+    "encryption": "DVB Scrambling",
+    "free": false
+   },
+   {
+    "position": "39.0E",
+    "satellite": "Hellas Sat 3",
+    "frequency": 12414,
+    "polarization": "H",
+    "symbol_rate": 11568,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "Mega Channel",
+    "kos_id": "MEGA",
+    "country": "Greece",
+    "package": "DIGEA",
+    "encryption": "BISS",
+    "free": false
+   },
+   {
+    "position": "55.5W",
+    "satellite": "Intelsat 34",
+    "frequency": 3859,
+    "polarization": "V",
+    "symbol_rate": 6400,
+    "fec": "3/4",
+    "standard": "DVB-S2",
+    "name": "Mega TV",
+    "kos_id": "",
+    "country": "",
+    "package": "Televicentro",
+    "encryption": "VeriMatrix",
+    "free": false
+   }
+  ],
+  "checked": "2026-12-10T17:57:28.380893+00:00"
+ },
+ "RTI La 3": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-10T17:57:28.379907+00:00"
+ },
+ "AIO Sport": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-10T17:57:29.270285+00:00"
+ },
+ "discovery+": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-10T17:57:28.380400+00:00"
+ },
+ "RTL 2": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "9.0E",
+    "satellite": "Eutelsat 9B",
+    "frequency": 12015,
+    "polarization": "H",
+    "symbol_rate": 27500,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "RTL 2 HD",
+    "kos_id": "RTLZWEI HD",
+    "country": "Germany",
+    "package": "Kabelkiosk",
+    "encryption": "Conax / Nagravision 3 / VideoGuard",
+    "free": false
+   },
+   {
+    "position": "19.2E",
+    "satellite": "Astra 1P",
+    "frequency": 10832,
+    "polarization": "H",
+    "symbol_rate": 22000,
+    "fec": "2/3",
+    "standard": "DVB-S2",
+    "name": "RTL 2 HD",
+    "kos_id": "RTLZWEI HD",
+    "country": "Germany",
+    "package": "HD + Sky Deutschland",
+    "encryption": "Marlin / Nagravision 3 / VideoGuard",
+    "free": false
+   },
+   {
+    "position": "19.2E",
+    "satellite": "Astra 1P",
+    "frequency": 12188,
+    "polarization": "H",
+    "symbol_rate": 27500,
+    "fec": "3/4",
+    "standard": "DVB-S",
+    "name": "RTL 2",
+    "kos_id": "RTLZWEI",
+    "country": "Germany",
+    "package": "RTL Deutschland",
+    "encryption": "Clear",
+    "free": true
+   }
+  ],
+  "checked": "2026-12-10T17:57:30.107501+00:00"
+ },
+ "Sport 24": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "57.0E",
+    "satellite": "NSS 12",
+    "frequency": 4095,
+    "polarization": "R",
+    "symbol_rate": 30000,
+    "fec": "3/4",
+    "standard": "DVB-S2",
+    "name": "Sport 24/24",
+    "kos_id": "SPORT24",
+    "country": "undefined",
+    "package": "Anuvu",
+    "encryption": "PowerVu",
+    "free": false
+   }
+  ],
+  "checked": "2026-12-10T17:57:29.253014+00:00"
+ },
+ "Caliente TV": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-10T17:57:30.606604+00:00"
+ },
+ "SuperSport Variety 3": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-10T17:57:31.023938+00:00"
+ },
+ "Claro TV+": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-10T17:57:28.379202+00:00"
  }
 }

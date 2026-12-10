@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-10T20:21:29+03:00",
+ "generated": "2026-12-10T20:57:34+03:00",
  "timezone": "Asia/Baghdad",
  "satellites": [
   {
    "position": "7.0W",
    "name_ar": "نايل سات",
-   "channels": 74
+   "channels": 75
   },
   {
    "position": "26.0E",
    "name_ar": "بدر / سهيل سات",
-   "channels": 66
+   "channels": 67
   },
   {
    "position": "13.0E",
    "name_ar": "هوت بيرد",
-   "channels": 165
+   "channels": 173
   },
   {
    "position": "19.2E",
    "name_ar": "أسترا 19.2",
-   "channels": 274
+   "channels": 281
   },
   {
    "position": "16.0E",
    "name_ar": "يوتل 16",
-   "channels": 218
+   "channels": 224
   },
   {
    "position": "42.0E",
@@ -35,17 +35,17 @@
   {
    "position": "39.0E",
    "name_ar": "هيلاس سات",
-   "channels": 24
+   "channels": 26
   },
   {
    "position": "9.0E",
    "name_ar": "يوتل 9",
-   "channels": 7
+   "channels": 8
   },
   {
    "position": "52.5E",
    "name_ar": "الياه سات",
-   "channels": 5
+   "channels": 6
   },
   {
    "position": "28.2E",
@@ -55,57 +55,57 @@
   {
    "position": "23.5E",
    "name_ar": "أسترا 23.5",
-   "channels": 177
+   "channels": 182
   },
   {
    "position": "4.0W",
    "name_ar": "عاموس",
-   "channels": 72
+   "channels": 73
   },
   {
    "position": "28.5E",
    "name_ar": "استرا 28",
-   "channels": 41
+   "channels": 43
   },
   {
    "position": "46.0E",
    "name_ar": "أزر سبيس 46",
-   "channels": 10
+   "channels": 11
   },
   {
    "position": "30.0W",
    "name_ar": "هيسباسات",
-   "channels": 33
+   "channels": 34
   },
   {
    "position": "108.2E",
    "name_ar": "الهندي 108",
-   "channels": 4
+   "channels": 6
   },
   {
    "position": "1.9E",
    "name_ar": "البلغاري",
-   "channels": 21
+   "channels": 22
   },
   {
    "position": "52.0E",
    "name_ar": "التركماني 52",
-   "channels": 10
+   "channels": 13
   },
   {
    "position": "0.8W",
    "name_ar": "ثور",
-   "channels": 112
+   "channels": 116
   },
   {
    "position": "36.1E",
    "name_ar": "إكسبرس 36 (إفريقيا)",
-   "channels": 23
+   "channels": 25
   },
   {
    "position": "40.0E",
    "name_ar": "إكسبريس 40",
-   "channels": 1
+   "channels": 2
   },
   {
    "position": "51.5E",
@@ -136,9 +136,19 @@
    "position": "15.0W",
    "name_ar": "Telstar 12 Vantage",
    "channels": 1
+  },
+  {
+   "position": "22.0W",
+   "name_ar": "إس إي إس",
+   "channels": 1
   }
  ],
  "competitions": [
+  {
+   "name_ar": "دوري أبطال أوروبا",
+   "name_en": "Europe - UEFA Champions League",
+   "rank": 0
+  },
   {
    "name_ar": "الدوري الإنجليزي الممتاز",
    "name_en": "England - Premier League",
@@ -21793,25 +21803,6 @@
        "arab": []
       },
       {
-       "id": "s365-4902759",
-       "kickoff": "2026-12-11T16:00:00+03:00",
-       "time_ar": "4:00 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "الفلاح عطبرة",
-       "away": "الهلال السوداني",
-       "home_en": "Alfalah Atbra",
-       "away_en": "Al Hilal Omdurman",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/57242",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/12778",
-       "s365_id": 4902759,
-       "round": "الجولة 4",
-       "arab": []
-      },
-      {
        "id": "s365-4902813",
        "kickoff": "2026-12-11T16:00:00+03:00",
        "time_ar": "4:00 م",
@@ -38027,25 +38018,6 @@
        "arab": []
       },
       {
-       "id": "s365-4903864",
-       "kickoff": "2026-12-12T18:00:00+03:00",
-       "time_ar": "6:00 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "هارتس اوف اوك",
-       "away": "Swedru All Blacks",
-       "home_en": "Hearts of Oak",
-       "away_en": "Swedru All Blacks",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/8983",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/90196",
-       "s365_id": 4903864,
-       "round": "الجولة 14",
-       "arab": []
-      },
-      {
        "id": "s365-4903868",
        "kickoff": "2026-12-12T18:00:00+03:00",
        "time_ar": "6:00 م",
@@ -43225,6 +43197,25 @@
        "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/97231",
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/18363",
        "s365_id": 4918680,
+       "round": "الجولة 9",
+       "arab": []
+      },
+      {
+       "id": "s365-4918644",
+       "kickoff": "2026-12-12T19:30:00+03:00",
+       "time_ar": "7:30 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "ASC HLM",
+       "away": "بايكاين",
+       "home_en": "ASC HLM",
+       "away_en": "AS Pikine",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/10526",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/18371",
+       "s365_id": 4918644,
        "round": "الجولة 9",
        "arab": []
       },
@@ -61292,25 +61283,6 @@
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/7700",
      "matches": [
       {
-       "id": "s365-4918644",
-       "kickoff": "2026-12-13T19:30:00+03:00",
-       "time_ar": "7:30 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "ASC HLM",
-       "away": "بايكاين",
-       "home_en": "ASC HLM",
-       "away_en": "AS Pikine",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/10526",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/18371",
-       "s365_id": 4918644,
-       "round": "الجولة 9",
-       "arab": []
-      },
-      {
        "id": "s365-4918681",
        "kickoff": "2026-12-13T19:30:00+03:00",
        "time_ar": "7:30 م",
@@ -68089,6 +68061,1451 @@
    "label": "الأربعاء 16 كانون الأول",
    "date_ar": "الأربعاء 16 كانون الأول",
    "competitions": [
+    {
+     "competition": "دوري أبطال أوروبا",
+     "competition_en": "Europe - UEFA Champions League",
+     "rank": 0,
+     "logo": "",
+     "matches": [
+      {
+       "id": "5849461",
+       "kickoff": "2024-10-23T22:00:00+03:00",
+       "time_ar": "10:00 م",
+       "venue": "Estadi Olímpic Lluís Companys (Barcelona)",
+       "status": "EventCompleted",
+       "broadcast_on": [
+        "beIN SPORTS 1"
+       ],
+       "channels": [
+        {
+         "name": "beIN SPORTS 1",
+         "countries": [
+          "Algeria",
+          "Bahrain",
+          "Chad",
+          "Djibouti",
+          "Egypt",
+          "Iran",
+          "Iraq",
+          "Jordan",
+          "Kuwait",
+          "Lebanon",
+          "Libya",
+          "Mauritania",
+          "Morocco",
+          "Oman",
+          "Palestine",
+          "Qatar",
+          "Saudi Arabia",
+          "Somalia",
+          "South Sudan",
+          "Sudan",
+          "Syria",
+          "Tunisia",
+          "United Arab Emirates",
+          "Yemen"
+         ],
+         "arab_rights": true,
+         "free": false,
+         "sat": [
+          {
+           "position": "7.0W",
+           "satellite": "Nilesat 7.0W",
+           "frequency": 11013,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "beIN SPORTS 1",
+           "kos_id": "",
+           "country": "MENA",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "نايل سات",
+           "source": "book"
+          },
+          {
+           "position": "26.0E",
+           "satellite": "Badr 26.0E",
+           "frequency": 10810,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "beIN SPORTS 1",
+           "kos_id": "",
+           "country": "Qatar",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "بدر / سهيل سات",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "MEGA Channel",
+         "countries": [
+          "Greece"
+         ],
+         "arab_rights": false,
+         "free": true,
+         "sat": [
+          {
+           "position": "39.0E",
+           "satellite": "HellaSat 39.0E",
+           "frequency": 12352,
+           "polarization": "H",
+           "symbol_rate": 11568,
+           "fec": "",
+           "standard": "",
+           "name": "MEGA TV HD",
+           "kos_id": "",
+           "country": "Greece",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "هيلاس سات",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "TV8",
+         "countries": [
+          "Italy",
+          "San Marino"
+         ],
+         "arab_rights": false,
+         "free": true,
+         "sat": [
+          {
+           "position": "9.0E",
+           "satellite": "Eutel 9.0E",
+           "frequency": 12341,
+           "polarization": "V",
+           "symbol_rate": 31400,
+           "fec": "",
+           "standard": "",
+           "name": "TV8 HD",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "يوتل 9",
+           "source": "book"
+          },
+          {
+           "position": "13.0E",
+           "satellite": "Hotbird 13.0E",
+           "frequency": 12073,
+           "polarization": "V",
+           "symbol_rate": 29900,
+           "fec": "",
+           "standard": "",
+           "name": "TV8 HD",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "هوت بيرد",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Varzish Sport",
+         "countries": [
+          "Tajikistan"
+         ],
+         "arab_rights": false,
+         "free": true,
+         "sat": [
+          {
+           "position": "52.5E",
+           "satellite": "Al Yah 52.5E",
+           "frequency": 11785,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "Varzish TV HD",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "الياه سات",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Persiana Sports",
+         "countries": [
+          "Iran"
+         ],
+         "arab_rights": false,
+         "free": true,
+         "sat": [
+          {
+           "position": "52.0E",
+           "satellite": "Türkmensat 52.0E",
+           "frequency": 10804,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "Persiana Sports 1",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "التركماني 52",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Solh Sports 1",
+         "countries": [
+          "Afghanistan"
+         ],
+         "arab_rights": false,
+         "free": true,
+         "sat": [
+          {
+           "position": "52.0E",
+           "satellite": "Türkmensat 52.0E",
+           "frequency": 10845,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "Solh Sports 1",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "التركماني 52",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "CBC Sport Azerbaijan",
+         "countries": [
+          "Azerbaijan"
+         ],
+         "arab_rights": false,
+         "free": true,
+         "sat": [
+          {
+           "position": "46.0E",
+           "satellite": "AzerSpace 46.0E",
+           "frequency": 11175,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "CBC Sport HD",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "أزر سبيس 46",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Meraj Sport",
+         "countries": [
+          "Afghanistan"
+         ],
+         "arab_rights": false,
+         "free": true,
+         "sat": [
+          {
+           "position": "52.0E",
+           "satellite": "Türkmensat 52.0E",
+           "frequency": 11221,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "Meraj TV",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "التركماني 52",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Shabake 3",
+         "countries": [
+          "Iran"
+         ],
+         "arab_rights": false,
+         "free": true,
+         "sat": [
+          {
+           "position": "40.0E",
+           "satellite": "Express 40.0E",
+           "frequency": 11637,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "IRIB TV 3 HD",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "إكسبريس 40",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Canal+ Extra 1",
+         "countries": [
+          "Poland"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "13.0E",
+           "satellite": "Hot Bird 13G",
+           "frequency": 10719,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "5/6",
+           "standard": "DVB-S2",
+           "name": "Canal+ Extra 1",
+           "kos_id": "CANAL+ EXTRA 1",
+           "country": "Sweden",
+           "package": "Platforma Canal+",
+           "encryption": "Nagravision 3",
+           "free": false,
+           "satellite_ar": "هوت بيرد"
+          }
+         ]
+        },
+        {
+         "name": "Club RTL",
+         "countries": [
+          "Belgium"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "13.0E",
+           "satellite": "Hotbird 13.0E",
+           "frequency": 11411,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "RTL Club SD",
+           "kos_id": "",
+           "country": "Belgium",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "هوت بيرد",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "MagentaSport 2",
+         "countries": [
+          "Greece"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "13.0E",
+           "satellite": "Hotbird 13.0E",
+           "frequency": 11938,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "MagentaSport 2 HD",
+           "kos_id": "",
+           "country": "Greece",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "هوت بيرد",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "MagentaSport 4",
+         "countries": [
+          "Greece"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "13.0E",
+           "satellite": "Hotbird 13.0E",
+           "frequency": 11938,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "MagentaSport 4 HD",
+           "kos_id": "",
+           "country": "Greece",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "هوت بيرد",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Sky Sport Calcio",
+         "countries": [
+          "Italy",
+          "San Marino"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "13.0E",
+           "satellite": "Hotbird 13.0E",
+           "frequency": 11958,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "Sky Sport Calcio HD",
+           "kos_id": "",
+           "country": "Italy",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "هوت بيرد",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Sky Sport 252",
+         "countries": [
+          "Italy",
+          "San Marino"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "13.0E",
+           "satellite": "Hotbird 13.0E",
+           "frequency": 12341,
+           "polarization": "V",
+           "symbol_rate": 29900,
+           "fec": "",
+           "standard": "",
+           "name": "Sky Sport 252 HD",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "هوت بيرد",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "bTV Action",
+         "countries": [
+          "Bulgaria"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "13.0E",
+           "satellite": "Hotbird 13.0E",
+           "frequency": 12673,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "bTV Action HD",
+           "kos_id": "",
+           "country": "Bulgaria",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "هوت بيرد",
+           "source": "book"
+          },
+          {
+           "position": "1.9E",
+           "satellite": "Bulgariasat 1.9E",
+           "frequency": 12341,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "bTV Action SD",
+           "kos_id": "",
+           "country": "Bulgaria",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "البلغاري",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Movistar+",
+         "countries": [
+          "Spain"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "19.2E",
+           "satellite": "Astra 19.2E",
+           "frequency": 10758,
+           "polarization": "V",
+           "symbol_rate": 22000,
+           "fec": "",
+           "standard": "",
+           "name": "Movistar Plus+ HD",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "أسترا 19.2",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Movistar Liga de Campeones 2",
+         "countries": [
+          "Spain"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "19.2E",
+           "satellite": "Astra 19.2E",
+           "frequency": 10758,
+           "polarization": "V",
+           "symbol_rate": 22000,
+           "fec": "",
+           "standard": "",
+           "name": "M+ Liga de Campeones 2 HD",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "أسترا 19.2",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Movistar Plus+",
+         "countries": [
+          "Spain"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "19.2E",
+           "satellite": "Astra 19.2E",
+           "frequency": 10758,
+           "polarization": "V",
+           "symbol_rate": 22000,
+           "fec": "",
+           "standard": "",
+           "name": "Movistar Plus+ HD",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "أسترا 19.2",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Sky Sport Austria 2",
+         "countries": [
+          "Austria"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "19.2E",
+           "satellite": "Astra 19.2E",
+           "frequency": 11992,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "Sky Sport Austria 2",
+           "kos_id": "",
+           "country": "Austria",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "أسترا 19.2",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Canal+ Foot",
+         "countries": [
+          "Andorra",
+          "France",
+          "Switzerland"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "19.2E",
+           "satellite": "Astra 19.2E",
+           "frequency": 12012,
+           "polarization": "V",
+           "symbol_rate": 29700,
+           "fec": "",
+           "standard": "",
+           "name": "CANAL+FOOT",
+           "kos_id": "",
+           "country": "France",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "أسترا 19.2",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "DAZN1 Germany",
+         "countries": [
+          "Germany",
+          "Austria"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "19.2E",
+           "satellite": "Astra 19.2E",
+           "frequency": 12382,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "DAZN 1 Germany",
+           "kos_id": "",
+           "country": "Germany",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "أسترا 19.2",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Canal+ Live 2",
+         "countries": [
+          "Andorra",
+          "France"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "19.2E",
+           "satellite": "Astra 19.2E",
+           "frequency": 12402,
+           "polarization": "V",
+           "symbol_rate": 29700,
+           "fec": "",
+           "standard": "",
+           "name": "CANAL+ LIVE 2",
+           "kos_id": "",
+           "country": "France",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "أسترا 19.2",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Tring Sport 2",
+         "countries": [
+          "Albania",
+          "Kosovo"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutel 16.0E",
+           "frequency": 10804,
+           "polarization": "H",
+           "symbol_rate": 29950,
+           "fec": "",
+           "standard": "",
+           "name": "Tring Sport 2 HD",
+           "kos_id": "",
+           "country": "Albania",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "يوتل 16",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Arena 1 Premium",
+         "countries": [
+          "Kosovo",
+          "Macedonia",
+          "Montenegro",
+          "Serbia"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutel 16.0E",
+           "frequency": 11366,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Arena 1 Premium Serbia",
+           "kos_id": "",
+           "country": "Serbia",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "يوتل 16",
+           "source": "book"
+          },
+          {
+           "position": "23.5E",
+           "satellite": "Astra 23.5E",
+           "frequency": 12402,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Arena 1 Premium Serbia",
+           "kos_id": "",
+           "country": "Serbia",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "أسترا 23.5",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Arena Sport 2 Croatia",
+         "countries": [
+          "Croatia"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutel 16.0E",
+           "frequency": 11554,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Arena Sport 2 Croatia",
+           "kos_id": "",
+           "country": "Croatia",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "يوتل 16",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "RTS 1",
+         "countries": [
+          "Serbia"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutel 16.0E",
+           "frequency": 11554,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "RTS 1 HD",
+           "kos_id": "",
+           "country": "Serbia",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "يوتل 16",
+           "source": "book"
+          },
+          {
+           "position": "23.5E",
+           "satellite": "Astra 23.5E",
+           "frequency": 11914,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "RTS 1 HD",
+           "kos_id": "",
+           "country": "Serbia",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "أسترا 23.5",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Arena Sport 1P",
+         "countries": [
+          "Bosnia and Herzegovina"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutel 16.0E",
+           "frequency": 11595,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Arena 1 Premium Bosnia",
+           "kos_id": "",
+           "country": "Bosnia and Herzegovina",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "يوتل 16",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Canal+ Sport 2 Afrique",
+         "countries": [
+          "Benin",
+          "Burkina Faso",
+          "Burundi",
+          "Cameroon",
+          "Cape Verde Islands",
+          "Central African Republic",
+          "Chad",
+          "Congo DR",
+          "Côte d'Ivoire",
+          "Djibouti",
+          "Equatorial Guinea",
+          "Gabon",
+          "Gambia",
+          "Ghana",
+          "Guinea",
+          "Guinea-Bissau",
+          "Madagascar",
+          "Mali",
+          "Mauritania",
+          "Mauritius",
+          "Niger",
+          "Nigeria",
+          "Rwanda",
+          "Senegal",
+          "Sierra Leone",
+          "Swaziland",
+          "Togo"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutel 16.0E",
+           "frequency": 11637,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Canal+ Sport 2 Afrique",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "يوتل 16",
+           "source": "book"
+          },
+          {
+           "position": "22.0W",
+           "satellite": "SES-4 22.0W",
+           "frequency": 11171,
+           "polarization": "V",
+           "symbol_rate": 45000,
+           "fec": "",
+           "standard": "",
+           "name": "Canal+ Sport 2 Afrique",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "إس إي إس",
+           "source": "book"
+          },
+          {
+           "position": "36.1E",
+           "satellite": "Express 36.1E",
+           "frequency": 12303,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "Canal+ Sport 2 Afrique",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "إكسبرس 36 (إفريقيا)",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Prima Sport 1",
+         "countries": [
+          "Romania"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "39.0E",
+           "satellite": "HellaSat 39.0E",
+           "frequency": 12290,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Prima Sport 1 HD",
+           "kos_id": "",
+           "country": "Romania",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "هيلاس سات",
+           "source": "book"
+          },
+          {
+           "position": "0.8W",
+           "satellite": "Thor 0.8W",
+           "frequency": 11900,
+           "polarization": "H",
+           "symbol_rate": 28000,
+           "fec": "",
+           "standard": "",
+           "name": "Prima Sport 1 SD",
+           "kos_id": "",
+           "country": "Romania",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "ثور",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "VTM 2",
+         "countries": [
+          "Belgium"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "23.5E",
+           "satellite": "Astra 3C",
+           "frequency": 11856,
+           "polarization": "V",
+           "symbol_rate": 29900,
+           "fec": "3/4",
+           "standard": "DVB-S2",
+           "name": "VTM 2 HD",
+           "kos_id": "VTM 2 HD",
+           "country": "Belarus",
+           "package": "Canal Digitaal TV Vlaanderen",
+           "encryption": "Mediaguard 3 / Nagravision 3 / Viaccess 5.0",
+           "free": false,
+           "satellite_ar": "أسترا 23.5"
+          }
+         ]
+        },
+        {
+         "name": "Nova Sport 4 CZ",
+         "countries": [
+          "Czech Republic"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "23.5E",
+           "satellite": "Astra 23.5E",
+           "frequency": 11934,
+           "polarization": "V",
+           "symbol_rate": 29900,
+           "fec": "",
+           "standard": "",
+           "name": "Nova Sport 4 CZ HD",
+           "kos_id": "",
+           "country": "Czech Republic",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "أسترا 23.5",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Ziggo Sport 2",
+         "countries": [
+          "Netherlands"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "23.5E",
+           "satellite": "Astra 23.5E",
+           "frequency": 12129,
+           "polarization": "V",
+           "symbol_rate": 29900,
+           "fec": "",
+           "standard": "",
+           "name": "Ziggo Sport 2 SD",
+           "kos_id": "",
+           "country": "The Netherlands",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "أسترا 23.5",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "5Sport",
+         "countries": [
+          "Israel"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "4.0W",
+           "satellite": "Amos 4.0W",
+           "frequency": 11258,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "5SPORT HD",
+           "kos_id": "",
+           "country": "Israel",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "عاموس",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "TNT Sports 4",
+         "countries": [
+          "Great Britain",
+          "Ireland Republic"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "28.5E",
+           "satellite": "Astra 28.5E",
+           "frequency": 11582,
+           "polarization": "H",
+           "symbol_rate": 23000,
+           "fec": "",
+           "standard": "",
+           "name": "TNT SPORTS 4 HD",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "استرا 28",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "TNT Sports 5",
+         "countries": [
+          "Great Britain",
+          "Ireland Republic"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "28.5E",
+           "satellite": "Astra 28.5E",
+           "frequency": 11582,
+           "polarization": "H",
+           "symbol_rate": 23000,
+           "fec": "",
+           "standard": "",
+           "name": "TNT SPORTS 5 HD",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "استرا 28",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Digi Sport 1 Romania",
+         "countries": [
+          "Romania"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "0.8W",
+           "satellite": "Thor 0.8W",
+           "frequency": 11823,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Digi Sport 1 HD",
+           "kos_id": "",
+           "country": "Romania",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "ثور",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Sport 1 Hungary",
+         "countries": [
+          "Hungary"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "0.8W",
+           "satellite": "Thor 0.8W",
+           "frequency": 12034,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Sport 1 HU HD",
+           "kos_id": "",
+           "country": "Hungary",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "ثور",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "SuperSport MaXimo 2",
+         "countries": [
+          "Angola",
+          "Benin",
+          "Botswana",
+          "Burkina Faso",
+          "Burundi",
+          "Cameroon",
+          "Cape Verde Islands",
+          "Central African Republic",
+          "Chad",
+          "Comoros",
+          "Congo DR",
+          "Côte d'Ivoire",
+          "Djibouti",
+          "Equatorial Guinea",
+          "Eritrea",
+          "Ethiopia",
+          "Gabon",
+          "Gambia",
+          "Ghana",
+          "Guinea",
+          "Guinea-Bissau",
+          "Kenya",
+          "Lesotho",
+          "Liberia",
+          "Madagascar",
+          "Malawi",
+          "Mali",
+          "Mauritania",
+          "Mauritius",
+          "Mayotte",
+          "Mozambique",
+          "Namibia",
+          "Niger",
+          "Nigeria",
+          "Reunion",
+          "Rwanda",
+          "Saint Helena",
+          "Senegal",
+          "Seychelles",
+          "Sierra Leone",
+          "Somalia",
+          "South Africa",
+          "Sudan",
+          "Swaziland",
+          "São Tomé and Príncipe",
+          "Tanzania",
+          "Togo",
+          "Uganda",
+          "Zambia",
+          "Zimbabwe"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "36.1E",
+           "satellite": "Express 36.1E",
+           "frequency": 12169,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "SuperSport MaXimo 2",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "إكسبرس 36 (إفريقيا)",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "DAZN1 Portugal",
+         "countries": [
+          "Portugal"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "30.0W",
+           "satellite": "Hispasat 30.0W",
+           "frequency": 12399,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "DAZN 1 HD",
+           "kos_id": "",
+           "country": "Portugal",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "هيسباسات",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "MTV Urheilu 1",
+         "countries": [
+          "Finland"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "0.8W",
+           "satellite": "Thor 7",
+           "frequency": 12475,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "3/4",
+           "standard": "DVB-S2",
+           "name": "MTV Urheilu 1 HD",
+           "kos_id": "MTV Urheilu 1 HD",
+           "country": "Finland",
+           "package": "Allente",
+           "encryption": "Conax / Nagravision 3 / VideoGuard",
+           "free": false,
+           "satellite_ar": "ثور"
+          }
+         ]
+        },
+        {
+         "name": "SONY TEN 2",
+         "countries": [
+          "Bangladesh",
+          "India",
+          "Maldives",
+          "Nepal",
+          "Pakistan",
+          "Sri Lanka"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "108.2E",
+           "satellite": "SES 7 108.2E",
+           "frequency": 12711,
+           "polarization": "H",
+           "symbol_rate": 44900,
+           "fec": "",
+           "standard": "",
+           "name": "SONY TEN 2 HD",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "الهندي 108",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "SONY TEN 3",
+         "countries": [
+          "Bangladesh",
+          "India",
+          "Maldives",
+          "Nepal",
+          "Pakistan",
+          "Sri Lanka"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "108.2E",
+           "satellite": "SES 7 108.2E",
+           "frequency": 12711,
+           "polarization": "H",
+           "symbol_rate": 44900,
+           "fec": "",
+           "standard": "",
+           "name": "SONY TEN 3 HD",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "الهندي 108",
+           "source": "book"
+          }
+         ]
+        }
+       ],
+       "source_url": "https://www.livesoccertv.com/match/bayern-munchen-vs-barcelona/19txs",
+       "home": "Bayern München",
+       "away": "Barcelona",
+       "home_en": "Bayern München",
+       "away_en": "Barcelona",
+       "home_logo": null,
+       "away_logo": null,
+       "s365_id": null,
+       "round": "",
+       "arab": []
+      }
+     ]
+    },
     {
      "competition": "كأس الرابطة الإنجليزية",
      "competition_en": "England - League Cup",
