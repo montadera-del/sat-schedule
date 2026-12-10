@@ -1,8 +1,11 @@
 name: Update matches
 on:
   schedule:
-    - cron: "17 2 * * *"   # once a day, 05:17 Baghdad time
+    - cron: "17 2,10,14 * * *"   # three times a day: 05:17, 13:17, 17:17 Baghdad time
   workflow_dispatch:
+  push:                    # a change to the script or its settings runs it at once
+    branches: [main]
+    paths: [".github/workflows/update.yml", "config.json", "networks.json", "sport_channels.py", "channel_book.py", "arab_sources.py"]
 permissions:
   contents: write
 concurrency:
