@@ -890,6 +890,21 @@ def main():
                 lst.append(m)
         d += timedelta(days=1)
 
+    # (2026-12-10) LiveSoccerTV's daily page lists only its featured games: a smaller club's European match
+    # (Kairat - Craiova) was missing and showed without channels. Each competition page lists ALL its games.
+    for page, comp in CFG.get("lst_competition_pages", {}).items():
+        html = fetch(f"{LST}{page}", "comp_" + slug_safe(comp))
+        if not html:
+            continue
+        added = 0
+        for m in parse_schedule(html):
+            if m["url"] in seen or not m["ko_utc"]:
+                continue
+            seen.add(m["url"])
+            lst.append({**m, "competition": comp})
+            added += 1
+        log(f"  {comp}: +{added} matches from the competition page")
+
     unmatched: dict = {}
     sat_count: dict[str, int] = {}
     sat_names: dict[str, str] = {}
