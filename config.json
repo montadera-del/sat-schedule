@@ -1,6 +1,7 @@
 {
  "timezone": "Asia/Baghdad",
  "lst_timezone": "America/New_York",
+  "lst_competition_pages": {"/competitions/international/uefa-champions-league/": "Europe - UEFA Champions League", "/competitions/international/uefa-europa-league/": "Europe - UEFA Europa League", "/competitions/international/uefa-europa-conference-league/": "Europe - UEFA Conference League"},
  "online_only_patterns": [
   "\\bapp\\b",
   "\\bgo\\b",
