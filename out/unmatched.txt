@@ -3,13 +3,14 @@
 222 Hub Premier 2	Singapore
 223 Hub Premier 3	Singapore
 5MAX	Israel
-6th Algeria	عربي
 AIO Sport	Iran
 ANTV	Indonesia
 ART Sport 1	Kosovo
+ART Sport 2	Kosovo
 ART Sport 3	Kosovo
 ART Sport 4	Kosovo
 ART Sport 5	Kosovo
+Abu Dhabi Sports 2	United Arab Emirates
 Almanasa	Iraq
 Amazon Prime Video	Great Britain
 Arena Sport 1	Bosnia and Herzegovina
@@ -26,9 +27,7 @@ Azam Sports 3 HD	Kenya, Malawi, Rwanda, Tanzania, Uganda, Zambia, Zimbabwe
 Azam Sports 4 HD	Kenya, Malawi, Rwanda, Tanzania, Uganda, Zambia, Zimbabwe
 BBC Sport Web	Great Britain, Ireland Republic
 BBC iPlayer	Great Britain, Ireland Republic
-Bahrain football association on YouTube	عربي
 Band	Brazil
-BandSports	Brazil
 Begin	Bangladesh, Pakistan, Sri Lanka
 Benin TV	Benin
 Blue Sport	Liechtenstein, Switzerland
@@ -45,10 +44,11 @@ Caliente TV	Mexico
 Canal + Sports 1 Myanmar	Myanmar
 Canal + Sports 3 Myanmar	Myanmar
 Canal 4 El Salvador	El Salvador
-Canal 5 Televisa	Mexico
+Canal Deportes TVC	Honduras
 Canal GOAT	Brazil
 Canal+	Poland
 Canal+ AYiTi Sport 1	Haiti
+Canal+ AYiTi Sport 2	Haiti
 Canal+ Action Myanmar	Myanmar
 Canal+ Extra 5	Poland
 Canal+ Myanmar	Myanmar
@@ -81,7 +81,7 @@ DAZN Taiwan	Chinese Taipei
 DAZN UK	Great Britain, Ireland Republic
 DAZN1 Belgium	Belgium, Luxembourg
 DAZN2 Belgium	Belgium, Luxembourg
-DGO	Argentina, Chile, Colombia, Ecuador, Nepal, Peru, Uruguay, Venezuela
+DGO	Argentina, Chile, Colombia, Ecuador, Peru, Uruguay, Venezuela
 DIRECTV Sports Argentina	Argentina
 DIRECTV Sports Chile	Chile
 DIRECTV Sports Colombia	Colombia
@@ -150,9 +150,11 @@ GRTS Gambia	Gambia
 GTV Sports+	Ghana
 Gabon 1ère	Gabon
 GasyStar	Madagascar
+Globoplay	Brazil
 Go3 Extra Sports Estonia	Estonia
 Go3 Extra Sports Latvia	Latvia
 Go3 Extra Sports Lithuania	Lithuania
+HOY TV	Hong Kong
 ICE Plus	Maldives
 ICE Xtra	Maldives
 ITVX	Great Britain, Ireland Republic
@@ -160,7 +162,9 @@ Ice Sports	Maldives
 Iraqi Sport HD	عربي
 JioHotstar	India
 Jovem Pan Esportes	Brazil
+K-Vision	Indonesia
 K24 TV	Kenya
+KC2 Rwanda	Rwanda
 Kantipur Max	Nepal
 Kayo Sports	Australia
 Kompas TV	Indonesia
@@ -216,6 +220,7 @@ Premier Sports ROI 1	Ireland Republic
 Prima Sport 5	Romania
 Q Sport 1 League	Armenia, Azerbaijan, Belarus, Georgia, Kazakhstan, Kyrgyzstan, Moldova, Tajikistan, Turkmenistan, Uzbekistan
 Q Sport 3 Football	Armenia, Azerbaijan, Belarus, Georgia, Kazakhstan, Kyrgyzstan, Moldova, Tajikistan, Turkmenistan, Uzbekistan
+QN-Sports	Suriname
 QQ Sports Live	China
 Qazsport	Kazakhstan
 RCTI	Indonesia
@@ -266,10 +271,11 @@ Skylink	Czech Republic, Slovakia
 SporTV	Brazil
 SporTV 3	Brazil
 Sport 24	International
-Sport 5 Mobile	Israel
+Sport 5+ Gold	Israel
 Sport 5max	Israel
 Sport TV Belarus	Belarus
 Sport TV Multiscreen	Portugal
+Sport.TV África	Angola, Cape Verde Islands, Mozambique
 SportKlub 1 Slovenia	Slovenia
 SportKlub 5 Slovenia	Slovenia
 SportVot	India, Maldives, Sri Lanka
@@ -277,7 +283,6 @@ Sportbox.ru	Russia
 Sportdigital FUSSBALL 2	Germany, Austria, Switzerland
 Sportklub 1 Croatia	Croatia
 Sportklub 2 Croatia	Croatia
-Sportklub 2 Slovenia	Slovenia
 Sportklub 3 Croatia	Croatia
 Sportklub 3 Slovenia	Slovenia
 Sportklub 5 Croatia	Croatia
@@ -289,7 +294,9 @@ Star Sports Select 1	India
 Star Sports Select 2	India
 Star Sports Select HD1	Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, Sri Lanka
 Star Sports Select HD2	Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, Sri Lanka
+Start	Armenia, Azerbaijan, Belarus, Estonia, Georgia, Latvia, Moldova, Russia, Ukraine
 Startimes Am'mobi	Guinea
+Startimes Mania	Mozambique
 Startimes Sports Arena	Burundi, Congo DR, Ghana, Guinea, Kenya, Mozambique, Nigeria, Rwanda, Sierra Leone, South Africa, Tanzania, Uganda
 Startimes Sports Focus	Burundi, Congo DR, Ghana, Guinea, Kenya, Mozambique, Nigeria, Rwanda, Sierra Leone, South Africa, Tanzania, Uganda
 Startimes Sports Life	Burundi, Congo DR, Ghana, Guinea, Kenya, Mozambique, Nigeria, Rwanda, Sierra Leone, South Africa, Tanzania, Uganda
@@ -298,6 +305,7 @@ Startimes World Football	Burundi, Congo DR, Ghana, Guinea, Kenya, Mozambique, Ni
 SuperSport Action	South Africa
 SuperSport Action Africa	Angola, Benin, Botswana, Burkina Faso, Burundi, Cameroon, Cape Verde Islands, Central African Republic, Chad, Comoros, Congo DR, Côte d'Ivoire, Djibouti, Equatorial Guinea, Eritrea, Ethiopia, Gabon, Gambia, Ghana, Guinea, Guinea-Bissau, Kenya, Lesotho, Liberia, Madagascar, Malawi, Mali, Mauritania, Mauritius, Mayotte, Mozambique, Namibia, Niger, Nigeria, Reunion, Rwanda, Saint Helena, Senegal, Seychelles, Sierra Leone, Somalia, South Africa, Sudan, Swaziland, São Tomé and Príncipe, Tanzania, Togo, Uganda, Zambia, Zimbabwe
 SuperSport Football	South Africa
+SuperSport Football Plus	South Africa
 SuperSport Football Plus Nigeria	Nigeria
 SuperSport Football Plus ROA	Angola, Benin, Botswana, Burkina Faso, Burundi, Cameroon, Cape Verde Islands, Central African Republic, Chad, Comoros, Congo DR, Côte d'Ivoire, Djibouti, Equatorial Guinea, Eritrea, Ethiopia, Gabon, Gambia, Ghana, Guinea, Guinea-Bissau, Kenya, Lesotho, Liberia, Madagascar, Malawi, Mali, Mauritania, Mauritius, Mayotte, Mozambique, Namibia, Niger, Reunion, Rwanda, Saint Helena, Senegal, Seychelles, Sierra Leone, Somalia, Sudan, Swaziland, São Tomé and Príncipe, Tanzania, Togo, Uganda, Zambia, Zimbabwe
 SuperSport Laliga	South Africa
@@ -334,7 +342,7 @@ TSN7 Malta	Malta
 TSN8 Malta	Malta
 TUDN USA	USA
 TV 360	Vietnam
-TV2 Sport	Norway
+TV Start Triumph	Armenia, Azerbaijan, Belarus, Estonia, Georgia, Latvia, Moldova, Russia, Ukraine
 TV2 Sport Premium	Norway
 TV2 Sport X	Denmark, Faroe Islands
 TV3+ HD	Denmark, Faroe Islands
@@ -381,6 +389,8 @@ YouTube	International
 ZAP	Andorra, Angola, Cape Verde Islands, Guinea-Bissau, Mozambique, São Tomé and Príncipe
 ZEE5	Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Sri Lanka
 ZNBC TV1 Zambia	Zambia
+ZSPORT 1	Angola
+ZSPORTS 2	Angola
 ZSPORTS LaLiga	Angola
 Zapping	Brazil
 ZhiBo8	China
@@ -405,10 +415,6 @@ beIN SPORTS XTRA	USA, Canada
 beIN SPORTS XTRA en Español	USA, Canada
 beIN SPORTS en Espanol	Canada
 beIN SPORTS en Español	USA
-beIN Sport 4 HD	عربي
-beIN Sport 6 HD	عربي
-beIN Sport 7 HD	عربي
-beIN Sport 8 HD	عربي
 beIN Sports 1	Australia
 beIN Sports 1 Hong Kong	Hong Kong
 beIN Sports 1 Indonesia	Indonesia
@@ -439,3 +445,6 @@ sportdigital+	Germany, Austria, Switzerland
 tvWAN Sports	American Samoa, Fiji, Samoa, Tonga, Vanuatu
 ŠTV 2	Slovenia
 ŠTV 3	Slovenia
+ספורט 5 מובייל	Israel
+أبوظبي الرياضية - HD1	عربي
+تطبيق شاشا	عربي
