@@ -1840,7 +1840,7 @@
  "Pickx+ Sports 2": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-07T08:25:49.193304+00:00"
+  "checked": "2026-12-14T17:42:59.433571+00:00"
  },
  "MAX Sport 3": {
   "status": "sat",
@@ -3399,12 +3399,12 @@
     "free": false
    }
   ],
-  "checked": "2026-12-07T08:26:34.247535+00:00"
+  "checked": "2026-12-14T17:42:59.432752+00:00"
  },
  "RTL Play": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-07T08:26:34.247915+00:00"
+  "checked": "2026-12-14T17:42:59.433176+00:00"
  },
  "VTM 2": {
   "status": "sat",
@@ -3425,7 +3425,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-07T08:26:34.248283+00:00"
+  "checked": "2026-12-14T17:42:59.433460+00:00"
  },
  "Viaplay Sport News": {
   "status": "online",
@@ -4123,22 +4123,6 @@
    {
     "position": "0.8W",
     "satellite": "Thor 6",
-    "frequency": 10903,
-    "polarization": "V",
-    "symbol_rate": 25000,
-    "fec": "3/4",
-    "standard": "DVB-S2",
-    "name": "V Sport Extra HD",
-    "kos_id": "V sport extra HD",
-    "country": "Sweden",
-    "package": "Allente",
-    "encryption": "Conax / Nagravision 3 / VideoGuard",
-    "free": false,
-    "satellite_ar": "ثور"
-   },
-   {
-    "position": "0.8W",
-    "satellite": "Thor 6",
     "frequency": 11842,
     "polarization": "V",
     "symbol_rate": 30000,
@@ -4149,11 +4133,10 @@
     "country": "Sweden",
     "package": "Allente",
     "encryption": "Conax / Nagravision 3 / VideoGuard",
-    "free": false,
-    "satellite_ar": "ثور"
+    "free": false
    }
   ],
-  "checked": "2026-12-02T02:48:41.597579+00:00"
+  "checked": "2026-12-14T17:57:44.431352+00:00"
  },
  "Canal+ Live 4": {
   "status": "sat",
@@ -4420,7 +4403,7 @@
  "Astro Arena Bola 2": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-02T02:42:35.375373+00:00"
+  "checked": "2026-12-14T17:41:14.424833+00:00"
  },
  "SportKlub 1 Slovenia": {
   "status": "unmatched",
@@ -5072,7 +5055,7 @@
  "CBC Sport Azerbaijan": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-07T08:25:49.192537+00:00"
+  "checked": "2026-12-14T17:42:59.432350+00:00"
  },
  "Sport TV Belarus": {
   "status": "sat",
@@ -5845,7 +5828,7 @@
  "MTV Urheilu 3": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-07T08:27:49.212365+00:00"
+  "checked": "2026-12-14T17:59:29.357654+00:00"
  },
  "SÝN Sport 3": {
   "status": "unmatched",
@@ -6215,7 +6198,7 @@
  "CBS Sports Golazo": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:42:06.155715+00:00"
+  "checked": "2026-12-14T17:41:14.423625+00:00"
  },
  "New World Sport4": {
   "status": "unmatched",
@@ -6936,8 +6919,7 @@
     "country": "Qatar",
     "package": "beIN SPORTS",
     "encryption": "Irdeto 2 / VideoGuard",
-    "free": false,
-    "satellite_ar": "بدر / سهيل سات"
+    "free": false
    },
    {
     "position": "8.0W",
@@ -6952,11 +6934,10 @@
     "country": "Qatar",
     "package": "beIN SPORTS",
     "encryption": "Irdeto 2 / VideoGuard",
-    "free": false,
-    "satellite_ar": "يوتل 8 غرب"
+    "free": false
    }
   ],
-  "checked": "2026-12-03T07:50:36.216701+00:00"
+  "checked": "2026-12-14T17:51:59.324730+00:00"
  },
  "Diema Sport 2": {
   "status": "sat",
@@ -7881,8 +7862,7 @@
     "country": "Qatar",
     "package": "beIN SPORTS",
     "encryption": "Irdeto 2 / VideoGuard",
-    "free": false,
-    "satellite_ar": "بدر / سهيل سات"
+    "free": false
    },
    {
     "position": "7.0W",
@@ -7897,11 +7877,10 @@
     "country": "Qatar",
     "package": "beIN",
     "encryption": "Irdeto 2 / VideoGuard",
-    "free": false,
-    "satellite_ar": "نايل سات"
+    "free": false
    }
   ],
-  "checked": "2026-12-04T08:23:23.714371+00:00"
+  "checked": "2026-12-14T17:57:14.408758+00:00"
  },
  "beIN Sports Arabia 6 HD": {
   "status": "sat",
@@ -8382,7 +8361,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-07T08:31:49.547527+00:00"
+  "checked": "2026-12-14T17:46:29.357962+00:00"
  },
  "Sporza": {
   "status": "unmatched",
@@ -10435,7 +10414,7 @@
  "beIN SPORTS 3 Australia": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-06T20:41:21.943440+00:00"
+  "checked": "2026-12-14T17:41:29.361273+00:00"
  },
  "Fubo Sports Network Canada": {
   "status": "online",
@@ -11394,7 +11373,7 @@
  "SPOTV Asia": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-02T02:47:11.598152+00:00"
+  "checked": "2026-12-14T17:45:14.376735+00:00"
  },
  "ESPN Africa": {
   "status": "sat",
@@ -11709,7 +11688,7 @@
  "ZSPORTS 2": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-05T20:37:17.254222+00:00"
+  "checked": "2026-12-14T17:41:14.424050+00:00"
  },
  "beIN SPORTS": {
   "status": "sat",
@@ -12522,7 +12501,7 @@
  "Astro Premier League 4": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:34:21.200224+00:00"
+  "checked": "2026-12-14T17:57:29.349413+00:00"
  },
  "Canal+ Sport 6": {
   "status": "sat",
@@ -12704,7 +12683,7 @@
  "Telemundo Deportes En Vivo": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-03T07:31:21.248209+00:00"
+  "checked": "2026-12-14T17:40:59.521550+00:00"
  },
  "S Sport": {
   "status": "unmatched",
@@ -12724,7 +12703,7 @@
  "UNIVERSO NOW": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-03T07:31:21.250745+00:00"
+  "checked": "2026-12-14T17:40:59.523874+00:00"
  },
  "Startimes World Football": {
   "status": "unmatched",
@@ -13376,7 +13355,7 @@
  "Canal+ Sport 5": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-06T07:41:04.807224+00:00"
+  "checked": "2026-12-14T17:57:44.430874+00:00"
  },
  "SÝN Sport Ísland 2": {
   "status": "unmatched",
@@ -14856,7 +14835,7 @@
  "NBC": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-06T21:50:50.066053+00:00"
+  "checked": "2026-12-14T17:53:14.432892+00:00"
  },
  "beIN Sports MAX 9": {
   "status": "unmatched",
@@ -14956,7 +14935,7 @@
  "112 mio Sports 2": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-01T02:14:38.848334+00:00"
+  "checked": "2026-12-14T17:43:14.376989+00:00"
  },
  "Gaora Sports": {
   "status": "unmatched",
@@ -14976,7 +14955,7 @@
  "Macau Cable TV 34 Football": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-01T02:14:53.928414+00:00"
+  "checked": "2026-12-14T17:41:14.424522+00:00"
  },
  "Fubo Sports Network 3 Canada": {
   "status": "online",
@@ -16113,17 +16092,17 @@
  "5MAX": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-06T21:50:29.013215+00:00"
+  "checked": "2026-12-14T17:51:59.973494+00:00"
  },
  "Sport 5+ Gold": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-06T21:50:36.311196+00:00"
+  "checked": "2026-12-14T17:52:00.869299+00:00"
  },
  "beIN Sport 4 HD": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-07T08:27:49.789062+00:00"
+  "checked": "2026-12-14T17:50:31.056242+00:00"
  },
  "beIN Sport 7 HD": {
   "status": "unmatched",
@@ -16133,7 +16112,7 @@
  "beIN Sport 8 HD": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-07T08:27:51.368322+00:00"
+  "checked": "2026-12-14T17:50:30.207430+00:00"
  },
  "beIN Sport 1 HD": {
   "status": "sat",
@@ -16184,12 +16163,12 @@
     "free": false
    }
   ],
-  "checked": "2026-12-07T08:27:52.213297+00:00"
+  "checked": "2026-12-14T17:41:16.266548+00:00"
  },
  "beIN Sport 6 HD": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-07T08:27:52.797880+00:00"
+  "checked": "2026-12-14T17:50:29.372612+00:00"
  },
  "beIN Sport 2 HD": {
   "status": "sat",
@@ -16240,7 +16219,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-07T08:30:04.698699+00:00"
+  "checked": "2026-12-14T17:45:14.875848+00:00"
  },
  "Morocco Sport (3)": {
   "status": "unmatched",
@@ -17086,5 +17065,36 @@
    }
   ],
   "checked": "2026-12-13T16:19:20.920609+00:00"
+ },
+ "Canal+ Sport 7 Poland": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-14T17:58:29.332232+00:00"
+ },
+ "DAZN2": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-14T17:59:29.357013+00:00"
+ },
+ "TV4 Sport Live 1": {
+  "status": "sat",
+  "sat": [
+   {
+    "position": "0.8W",
+    "satellite": "Thor 6",
+    "frequency": 10778,
+    "polarization": "H",
+    "symbol_rate": 25000,
+    "fec": "3/4",
+    "standard": "DVB-S2",
+    "name": "TV4 Live 4 HD",
+    "kos_id": "TV4 Sport Live 1 HD",
+    "country": "Sweden",
+    "package": "Allente",
+    "encryption": "Conax / Nagravision 3 / VideoGuard",
+    "free": false
+   }
+  ],
+  "checked": "2026-12-14T17:59:29.358204+00:00"
  }
 }
