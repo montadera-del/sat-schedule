@@ -1,10 +1,7 @@
-111 mio Sports 1	Singapore
-112 mio Sports 2	Singapore
 221 Hub Premier 1	Singapore
 222 Hub Premier 2	Singapore
 223 Hub Premier 3	Singapore
 5MAX	Israel
-AIO Sport	Iran
 ANTV	Indonesia
 Almanasa	Iraq
 Amazon Prime Video	Great Britain
@@ -21,7 +18,6 @@ Astro Premier League 4	Brunei Darussalam, Malaysia
 Azam Sports 2 HD	Kenya, Malawi, Rwanda, Tanzania, Uganda, Zambia, Zimbabwe
 Azam Sports 3 HD	Kenya, Malawi, Rwanda, Tanzania, Uganda, Zambia, Zimbabwe
 Azam Sports 4 HD	Kenya, Malawi, Rwanda, Tanzania, Uganda, Zambia, Zimbabwe
-Azam Sports HD	Kenya, Malawi, Tanzania, Uganda
 Azteca Guatemala	Guatemala
 BBC Radio 5 Live	Great Britain, Ireland Republic
 Begin	Bangladesh, Pakistan, Sri Lanka
@@ -47,12 +43,10 @@ CBS Sports Golazo	USA
 CBS Sports Network	USA, Puerto Rico
 CRTV Sports	Cameroon
 Cablenet Sports 2	Cyprus
-Caliente TV	Mexico
 Canal + Sports 1 Myanmar	Myanmar
 Canal 2 El Salvador	El Salvador
 Canal 4 El Salvador	El Salvador
 Canal Deportes TVC	Honduras
-Canal GOAT	Brazil
 Canal+	Poland
 Canal+ AYiTi Sport 1	Haiti
 Canal+ Extra 5	Poland
@@ -71,7 +65,6 @@ Canal+ Sport 7	Czech Republic, Slovakia
 Canal+ Sport 7 Poland	Poland
 Canal+ Sport 8	Czech Republic, Slovakia
 Claro Sports	Mexico, Belize, Costa Rica, Cuba, Dominican Republic, El Salvador, Guatemala, Honduras, Nicaragua, Panama
-Claro TV+	Brazil
 Como TV	Italy, San Marino
 Cytavision Sports 3	Cyprus
 Cytavision Sports 4	Cyprus
@@ -96,32 +89,20 @@ DGO	Nepal
 Dialog TV	Sri Lanka
 Diwan Sport	Tunisia
 ELTA Sports 1	Chinese Taipei
-ESPN 5 Sur	Bolivia, Colombia, Ecuador, Paraguay, Peru, Uruguay, Venezuela
 ESPN Argentina	Argentina
-ESPN Brazil	Brazil
 ESPN Chile	Chile
 ESPN Colombia	Bolivia, Colombia, Ecuador, Paraguay, Peru, Uruguay, Venezuela
 ESPN Deportes	Guam, Northern Mariana Islands, Puerto Rico, U.S. Virgin Islands, USA
 ESPN Deportes USA	USA
 ESPN Extra	Netherlands
-ESPN Norte	Belize, Costa Rica, Dominican Republic, El Salvador, Guatemala, Honduras, Nicaragua, Panama
-ESPN Premium Chile	Chile
 ESPN+	USA
 ESPN2 Africa	Angola, Benin, Botswana, Burkina Faso, Burundi, Cameroon, Central African Republic, Congo DR, Côte d'Ivoire, Equatorial Guinea, Eritrea, Ethiopia, Gabon, Gambia, Ghana, Guinea, Guinea-Bissau, Kenya, Lesotho, Liberia, Madagascar, Malawi, Mauritius, Mayotte, Mozambique, Namibia, Niger, Nigeria, Reunion, Rwanda, Saint Helena, Senegal, Seychelles, Sierra Leone, South Africa, Swaziland, São Tomé and Príncipe, Tanzania, Togo, Uganda, Zambia, Zimbabwe
-ESPN2 Argentina	Argentina
-ESPN2 Chile	Chile
-ESPN2 Colombia	Bolivia, Colombia, Ecuador, Paraguay, Peru, Uruguay, Venezuela
-ESPN2 Mexico	Mexico
-ESPN2 Norte	Belize, Costa Rica, Dominican Republic, El Salvador, Guatemala, Honduras, Nicaragua, Panama
 ESPN3 Argentina	Argentina
 ESPN3 Chile	Chile
 ESPN3 Colombia	Bolivia, Colombia, Ecuador, Paraguay, Peru, Uruguay, Venezuela
-ESPN4 Brazil	Brazil
-ESPN5 Chile	Chile
 FOX	Belize, Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua, Panama
 FOX Deportes	USA, Puerto Rico
 FOX One	USA
-FOX+	Belize, Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua, Panama
 FUTV	Costa Rica
 FanCode	Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, Sri Lanka
 Fanatiz Canada	Canada
@@ -133,18 +114,13 @@ Football360	Australia
 Fox Soccer Plus	USA
 Fox Sports 2	Puerto Rico, USA
 Fox Sports 2 USA	USA
-Fox Sports Argentina	Argentina
 France 3 Comté	France
-France 3 Hauts-de-France	France
 GasyStar	Madagascar
-Globoplay	Brazil
 Go3 Extra Sports Estonia	Estonia
 Go3 Extra Sports Latvia	Latvia
 Go3 Extra Sports Lithuania	Lithuania
 Go3 Sport 1	Estonia, Latvia, Lithuania
-HOY TV	Hong Kong
 ICE Xtra	Maldives
-ITVX	Great Britain, Ireland Republic
 Ice Sports	Maldives
 JioHotstar	India
 Kantipur Max	Nepal
@@ -191,13 +167,9 @@ Premier Sports ROI 1	Ireland Republic
 Prima Sport 5	Romania
 Q Sport 1 League	Armenia, Azerbaijan, Belarus, Georgia, Kazakhstan, Kyrgyzstan, Moldova, Tajikistan, Turkmenistan, Uzbekistan
 Q Sport 3 Football	Armenia, Azerbaijan, Belarus, Georgia, Kazakhstan, Kyrgyzstan, Moldova, Tajikistan, Turkmenistan, Uzbekistan
-QQ Sports Live	China
 Qazsport	Kazakhstan
 RTBF Auvio Direct	Belgium
-RTI La 3	Côte d'Ivoire
-RTL 2	Luxembourg
 RTS Sport	Switzerland
-Rush Sports	Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Bermuda, British Virgin Islands, Cayman Islands, Dominica, Grenada, Jamaica, Montserrat, Saint Kitts and Nevis, Seychelles, Suriname, Trinidad and Tobago, Turks and Caicos Islands
 S Sport 2	Turkey
 S Sport+	Turkey
 SABC Plus	South Africa
@@ -218,7 +190,6 @@ Setanta Sports 3 Georgia	Georgia
 Setanta Sports Kazakhstan	Kazakhstan
 Setanta Sports Philippine	Philippines
 Setanta Sports Premium	Ukraine
-Silk Sport HD 1	Georgia
 Silk Universal	Georgia
 SiriusXM FC	USA
 Sky Sport 6 NZ	Cocos Islands, Fiji, Kiribati, Marshall Islands, Nauru, New Zealand, Niue, Palau, Samoa, Solomon Islands, Tonga, Tuvalu, Vanuatu
@@ -227,15 +198,10 @@ Sky Sports Mexico	Mexico
 Sky Sports Norte	Costa Rica, Dominican Republic, El Salvador, Guatemala, Honduras, Nicaragua, Panama
 Sky+	Mexico
 Skylink	Czech Republic, Slovakia
-Skynet Sports 3	Myanmar
-Skynet Sports X	Myanmar
-SporTV 2	Brazil
-Sport 24	International
 Sport 5+ Gold	Israel
 Sport 5max	Israel
 Sport TV Belarus	Belarus
 Sport TV Multiscreen	Portugal
-Sport.TV África	Angola, Cape Verde Islands, Mozambique
 SportKlub 1 Slovenia	Slovenia
 SportKlub 5 Slovenia	Slovenia
 SportVot	India, Maldives, Sri Lanka
@@ -245,21 +211,18 @@ Sportklub 1 Croatia	Croatia
 Sportklub 10 Croatia	Croatia
 Sportklub 11 Croatia	Croatia
 Sportklub 2 Croatia	Croatia
-Sportklub 2 Slovenia	Slovenia
 Sportklub 3 Slovenia	Slovenia
 Sportklub 4 Croatia	Croatia
 Sportklub 5 Croatia	Croatia
 Sportklub 6 Croatia	Croatia
 Sportklub 7 Croatia	Croatia
 Sportklub 8 Croatia	Croatia
-Sporttv	Belarus
 Star Sports Select 1	India
 Star Sports Select HD1	Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, Sri Lanka
 Start	Armenia, Azerbaijan, Belarus, Estonia, Georgia, Latvia, Moldova, Russia, Ukraine
 Startimes Am'mobi	Guinea
 Startimes Sports Arena	Burundi, Congo DR, Ghana, Guinea, Kenya, Mozambique, Nigeria, Rwanda, Sierra Leone, South Africa, Tanzania, Uganda
 Startimes Sports Life	Burundi, Congo DR, Ghana, Guinea, Kenya, Mozambique, Nigeria, Rwanda, Sierra Leone, South Africa, Tanzania, Uganda
-Startimes Sports Premium	Burundi, Congo DR, Ghana, Guinea, Kenya, Mozambique, Nigeria, Rwanda, Sierra Leone, South Africa, Tanzania, Uganda
 Startimes World Football	Burundi, Congo DR, Ghana, Guinea, Kenya, Mozambique, Nigeria, Rwanda, Sierra Leone, South Africa, Tanzania, Uganda
 SuperSport Football	South Africa
 SuperSport Football Plus Nigeria	Nigeria
@@ -273,7 +236,6 @@ SuperSport OTT 6	Angola, Benin, Botswana, Burkina Faso, Burundi, Cameroon, Cape 
 SuperSport Premier League	South Africa
 SuperSport Premier League Nigeria	Nigeria
 SuperSport Premier League ROA	Angola, Benin, Botswana, Burkina Faso, Burundi, Cameroon, Cape Verde Islands, Central African Republic, Chad, Comoros, Congo DR, Côte d'Ivoire, Djibouti, Equatorial Guinea, Eritrea, Ethiopia, Gabon, Gambia, Ghana, Guinea, Guinea-Bissau, Kenya, Lesotho, Liberia, Madagascar, Malawi, Mali, Mauritania, Mauritius, Mayotte, Mozambique, Namibia, Niger, Reunion, Rwanda, Saint Helena, Senegal, Seychelles, Sierra Leone, Somalia, Sudan, Swaziland, São Tomé and Príncipe, Tanzania, Togo, Uganda, Zambia, Zimbabwe
-SuperSport Variety 3	South Africa
 Supersport Grandstand	South Africa
 Supersport Grandstand ROA	Angola, Benin, Botswana, Burkina Faso, Burundi, Cameroon, Cape Verde Islands, Central African Republic, Chad, Comoros, Congo DR, Côte d'Ivoire, Djibouti, Equatorial Guinea, Eritrea, Ethiopia, Gabon, Gambia, Ghana, Guinea, Guinea-Bissau, Kenya, Lesotho, Liberia, Madagascar, Malawi, Mali, Mauritania, Mauritius, Mayotte, Mozambique, Namibia, Niger, Reunion, Rwanda, Saint Helena, Senegal, Seychelles, Sierra Leone, Somalia, Sudan, Swaziland, São Tomé and Príncipe, Tanzania, Togo, Uganda, Zambia, Zimbabwe
 SÝN Sport	Iceland
@@ -284,7 +246,6 @@ T Sports	Bangladesh
 TDM Desporto	Macau
 TDMAX	Costa Rica
 TLN	Canada
-TNT Brasil	Brazil
 TNT Sports	Mexico
 TNT Sports Ultimate	Great Britain
 TSN Premium	Canada
@@ -295,7 +256,6 @@ TSN5 Malta	Malta
 TSN6 Malta	Malta
 TSN7 Malta	Malta
 TSN8 Malta	Malta
-TUDN USA	USA
 TV 360	Vietnam
 TV2 Sport	Norway
 TV2 Sport Premium	Norway
@@ -304,8 +264,6 @@ TV3 Sport	Denmark, Faroe Islands
 TV3+ HD	Denmark, Faroe Islands
 TV3+ Norway	Norway
 TV4 Fotball	Sweden
-TVMSport+	Malta
-TVWan Sports 2	American Samoa, Fiji, Samoa, Tonga, Vanuatu
 TalkSport Radio UK	Great Britain, Ireland Republic
 TeleXitos	USA
 Telemundo	USA, Puerto Rico
@@ -313,15 +271,14 @@ Telemundo Deportes Ahora	USA
 Telemundo Deportes En Vivo	USA
 Time Sports	Egypt
 Toffee Live	Bangladesh
+Triller TV+	USA, Great Britain, Australia, Spain, Denmark, Finland, International, Ireland Republic, New Zealand
 True ID	Thailand
 True Premier Football HD 3	Thailand
-True Premier Football HD 4	Thailand
 True Sport 2	Cambodia, Laos, Thailand
 Tubi	USA
 U-NEXT	Japan
 UNIVERSO	USA, Puerto Rico
 USA Network	USA
-UniMás	USA, Puerto Rico
 Unite8 Sports 1	Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Sri Lanka
 Unite8 Sports 1 HD	Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Sri Lanka
 V Sport Football	Sweden
@@ -331,7 +288,6 @@ VIVA	Canada
 VOOsport World 1	Belgium
 VOOsport World 2	Belgium
 VRT MAX	Belgium
-Virgin Media Two	Ireland Republic
 Vision+	Indonesia, Papua New Guinea, Timor-leste
 WOWOW Live	Japan
 WOWOW Prime	Japan
@@ -344,7 +300,6 @@ ZBC 2 Tanzania	Kenya, Malawi, Tanzania, Uganda
 ZEE5	Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Sri Lanka
 ZSPORT 1	Angola
 ZSPORTS 2	Angola
-Zapping	Brazil
 Ziggo Sport 3	Netherlands
 Ziggo Sport 5	Netherlands
 Zoʻr TV	Uzbekistan
@@ -363,10 +318,7 @@ beIN SPORTS XTRA	USA, Canada
 beIN SPORTS XTRA en Español	USA, Canada
 beIN SPORTS en Espanol	Canada
 beIN SPORTS en Español	USA
-beIN Sport 4 HD	عربي
 beIN Sport 6 HD	عربي
-beIN Sport 8 HD	عربي
-beIN Sport 9 HD	عربي
 beIN Sports 1	Australia
 beIN Sports 1 Hong Kong	Hong Kong
 beIN Sports 1 Indonesia	Indonesia
@@ -387,13 +339,11 @@ beIN Sports 3 Thailand	Brunei Darussalam, Cambodia, Laos, Thailand
 beIN Sports Canada	Canada
 beIN Sports Malaysia	Malaysia
 beIN Sports Singapore	Singapore
-discovery+	Great Britain, Ireland Republic
 inter	Venezuela
 izzi	Mexico
 matchtv.ru	Russia
 myco	Bangladesh, Pakistan
 qazsporttv.kz	Kazakhstan
-sport.tvp.pl	Poland
 sportdigital+	Germany, Austria, Switzerland
 ŠTV 2	Slovenia
 ŠTV 3	Slovenia
