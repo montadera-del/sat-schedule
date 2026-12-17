@@ -64,7 +64,7 @@ Canal+ Sport 5	Czech Republic, Slovakia
 Canal+ Sport 7	Czech Republic, Slovakia
 Canal+ Sport 7 Poland	Poland
 Canal+ Sport 8	Czech Republic, Slovakia
-Claro Sports	Mexico, Belize, Costa Rica, Cuba, Dominican Republic, El Salvador, Guatemala, Honduras, Nicaragua, Panama
+Claro Sports	Belize, Costa Rica, Cuba, Dominican Republic, El Salvador, Guatemala, Honduras, Mexico, Nicaragua, Panama
 Como TV	Italy, San Marino
 Cytavision Sports 3	Cyprus
 Cytavision Sports 4	Cyprus
@@ -74,7 +74,7 @@ Cytavision Sports 7	Cyprus
 Cytavision Sports 8	Cyprus
 DAZN Austria	Austria
 DAZN Belgium	Belgium
-DAZN España	Spain, Andorra
+DAZN España	Spain
 DAZN France	Andorra, France, Monaco
 DAZN International	International
 DAZN Italia	Italy, San Marino
@@ -85,7 +85,14 @@ DAZN Taiwan	Chinese Taipei
 DAZN UK	Great Britain, Ireland Republic
 DAZN1 Belgium	Belgium, Luxembourg
 DAZN2 Belgium	Belgium, Luxembourg
-DGO	Nepal
+DGO	Argentina, Chile, Colombia, Ecuador, Peru, Uruguay, Venezuela
+DIRECTV Sports Argentina	Argentina
+DIRECTV Sports Chile	Chile
+DIRECTV Sports Colombia	Colombia
+DIRECTV Sports Ecuador	Ecuador
+DIRECTV Sports Peru	Peru
+DIRECTV Sports Uruguay	Uruguay
+DIRECTV Sports Venezuela	Venezuela
 Dialog TV	Sri Lanka
 Diwan Sport	Tunisia
 ELTA Sports 1	Chinese Taipei
@@ -95,14 +102,20 @@ ESPN Colombia	Bolivia, Colombia, Ecuador, Paraguay, Peru, Uruguay, Venezuela
 ESPN Deportes	Guam, Northern Mariana Islands, Puerto Rico, U.S. Virgin Islands, USA
 ESPN Deportes USA	USA
 ESPN Extra	Netherlands
+ESPN Mexico	Mexico
 ESPN+	USA
 ESPN2 Africa	Angola, Benin, Botswana, Burkina Faso, Burundi, Cameroon, Central African Republic, Congo DR, Côte d'Ivoire, Equatorial Guinea, Eritrea, Ethiopia, Gabon, Gambia, Ghana, Guinea, Guinea-Bissau, Kenya, Lesotho, Liberia, Madagascar, Malawi, Mauritius, Mayotte, Mozambique, Namibia, Niger, Nigeria, Reunion, Rwanda, Saint Helena, Senegal, Seychelles, Sierra Leone, South Africa, Swaziland, São Tomé and Príncipe, Tanzania, Togo, Uganda, Zambia, Zimbabwe
+ESPN2 Mexico	Mexico
 ESPN3 Argentina	Argentina
 ESPN3 Chile	Chile
 ESPN3 Colombia	Bolivia, Colombia, Ecuador, Paraguay, Peru, Uruguay, Venezuela
+ESPN3 Mexico	Mexico
+ESPN4 Mexico	Mexico
 FOX	Belize, Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua, Panama
 FOX Deportes	USA, Puerto Rico
-FOX One	USA
+FOX Mexico	Mexico
+FOX One	USA, Mexico
+FOX+	Mexico
 FUTV	Costa Rica
 FanCode	Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, Sri Lanka
 Fanatiz Canada	Canada
@@ -115,6 +128,7 @@ Fox Soccer Plus	USA
 Fox Sports 2	Puerto Rico, USA
 Fox Sports 2 USA	USA
 France 3 Comté	France
+France 3 Hauts-de-France	France
 GasyStar	Madagascar
 Go3 Extra Sports Estonia	Estonia
 Go3 Extra Sports Latvia	Latvia
@@ -172,6 +186,7 @@ RTBF Auvio Direct	Belgium
 RTS Sport	Switzerland
 S Sport 2	Turkey
 S Sport+	Turkey
+SABC 3	South Africa
 SABC Plus	South Africa
 SCCN	Suriname
 SCTV 15	Vietnam
@@ -190,6 +205,7 @@ Setanta Sports 3 Georgia	Georgia
 Setanta Sports Kazakhstan	Kazakhstan
 Setanta Sports Philippine	Philippines
 Setanta Sports Premium	Ukraine
+Silk Sport HD 2	Georgia
 Silk Universal	Georgia
 SiriusXM FC	USA
 Sky Sport 6 NZ	Cocos Islands, Fiji, Kiribati, Marshall Islands, Nauru, New Zealand, Niue, Palau, Samoa, Solomon Islands, Tonga, Tuvalu, Vanuatu
@@ -202,6 +218,7 @@ Sport 5+ Gold	Israel
 Sport 5max	Israel
 Sport TV Belarus	Belarus
 Sport TV Multiscreen	Portugal
+Sport.TV África	Angola, Cape Verde Islands, Mozambique
 SportKlub 1 Slovenia	Slovenia
 SportKlub 5 Slovenia	Slovenia
 SportVot	India, Maldives, Sri Lanka
@@ -251,6 +268,7 @@ TNT Sports Ultimate	Great Britain
 TSN Premium	Canada
 TSN2 Malta	Malta
 TSN3 Malta	Malta
+TSN4	Canada
 TSN4 Malta	Malta
 TSN5 Malta	Malta
 TSN6 Malta	Malta
@@ -266,6 +284,7 @@ TV3+ Norway	Norway
 TV4 Fotball	Sweden
 TalkSport Radio UK	Great Britain, Ireland Republic
 TeleXitos	USA
+Teleamazonas	Ecuador
 Telemundo	USA, Puerto Rico
 Telemundo Deportes Ahora	USA
 Telemundo Deportes En Vivo	USA
@@ -276,6 +295,7 @@ True ID	Thailand
 True Premier Football HD 3	Thailand
 True Sport 2	Cambodia, Laos, Thailand
 Tubi	USA
+Tubi Mexico	Mexico
 U-NEXT	Japan
 UNIVERSO	USA, Puerto Rico
 USA Network	USA

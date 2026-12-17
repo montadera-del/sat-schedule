@@ -1804,7 +1804,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-08T02:13:08.307337+00:00"
+  "checked": "2026-12-17T08:41:11.484923+00:00"
  },
  "TV NET": {
   "status": "online",
@@ -2571,7 +2571,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-08T02:13:38.289464+00:00"
+  "checked": "2026-12-17T08:37:56.475607+00:00"
  },
  "Play Sport 6": {
   "status": "online",
@@ -2833,7 +2833,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-08T02:14:08.281555+00:00"
+  "checked": "2026-12-17T08:38:26.407044+00:00"
  },
  "Pickx+ Sports 4": {
   "status": "online",
@@ -3198,7 +3198,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-08T02:15:08.273643+00:00"
+  "checked": "2026-12-17T08:40:26.420395+00:00"
  },
  "Play Sports Golf": {
   "status": "online",
@@ -3393,7 +3393,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-08T02:13:23.288877+00:00"
+  "checked": "2026-12-17T08:40:56.362232+00:00"
  },
  "Club RTL": {
   "status": "sat",
@@ -4063,7 +4063,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-08T02:13:53.271818+00:00"
+  "checked": "2026-12-17T08:38:56.444904+00:00"
  },
  "Play Sport 7": {
   "status": "online",
@@ -6422,7 +6422,7 @@
  "FOX Mexico": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-09T11:38:53.580341+00:00"
+  "checked": "2026-12-17T08:43:11.426348+00:00"
  },
  "Canal+ Action Myanmar": {
   "status": "sat",
@@ -16430,7 +16430,7 @@
  "Silk Sport HD 2": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-08T18:37:18.533198+00:00"
+  "checked": "2026-12-17T08:54:46.138755+00:00"
  },
  "tvWAN Sports": {
   "status": "unmatched",
@@ -17338,5 +17338,10 @@
   "status": "unmatched",
   "sat": [],
   "checked": "2026-12-16T14:00:23.503970+00:00"
+ },
+ "Teleamazonas": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-17T08:48:46.147644+00:00"
  }
 }
