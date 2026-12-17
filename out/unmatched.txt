@@ -20,6 +20,7 @@ Azam Sports 3 HD	Kenya, Malawi, Rwanda, Tanzania, Uganda, Zambia, Zimbabwe
 Azam Sports 4 HD	Kenya, Malawi, Rwanda, Tanzania, Uganda, Zambia, Zimbabwe
 Azteca Guatemala	Guatemala
 BBC Radio 5 Live	Great Britain, Ireland Republic
+Bahrain Sport HD	عربي
 Begin	Bangladesh, Pakistan, Sri Lanka
 Blue Sport	Liechtenstein, Switzerland
 Blue Sport 1 Live	Liechtenstein, Switzerland
@@ -128,7 +129,6 @@ Fox Soccer Plus	USA
 Fox Sports 2	Puerto Rico, USA
 Fox Sports 2 USA	USA
 France 3 Comté	France
-France 3 Hauts-de-France	France
 GasyStar	Madagascar
 Go3 Extra Sports Estonia	Estonia
 Go3 Extra Sports Latvia	Latvia
@@ -339,6 +339,7 @@ beIN SPORTS XTRA en Español	USA, Canada
 beIN SPORTS en Espanol	Canada
 beIN SPORTS en Español	USA
 beIN Sport 6 HD	عربي
+beIN Sport 9 HD	عربي
 beIN Sports 1	Australia
 beIN Sports 1 Hong Kong	Hong Kong
 beIN Sports 1 Indonesia	Indonesia

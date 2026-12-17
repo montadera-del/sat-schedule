@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-17T11:57:19+03:00",
+ "generated": "2026-12-17T19:47:29+03:00",
  "timezone": "Asia/Baghdad",
  "satellites": [
   {
    "position": "7.0W",
    "name_ar": "نايل سات",
-   "channels": 74
+   "channels": 67
   },
   {
    "position": "26.0E",
    "name_ar": "بدر / سهيل سات",
-   "channels": 76
+   "channels": 65
   },
   {
    "position": "13.0E",
@@ -20,7 +20,7 @@
   {
    "position": "19.2E",
    "name_ar": "أسترا 19.2",
-   "channels": 226
+   "channels": 227
   },
   {
    "position": "16.0E",
@@ -30,7 +30,7 @@
   {
    "position": "42.0E",
    "name_ar": "ترك سات",
-   "channels": 18
+   "channels": 19
   },
   {
    "position": "39.0E",
@@ -45,7 +45,7 @@
   {
    "position": "52.5E",
    "name_ar": "الياه سات",
-   "channels": 4
+   "channels": 3
   },
   {
    "position": "23.5E",
@@ -55,7 +55,7 @@
   {
    "position": "4.0W",
    "name_ar": "عاموس",
-   "channels": 66
+   "channels": 82
   },
   {
    "position": "30.0W",
@@ -100,7 +100,7 @@
   {
    "position": "46.0E",
    "name_ar": "أزر سبيس 46",
-   "channels": 7
+   "channels": 6
   },
   {
    "position": "4.8W",
@@ -285,19 +285,14 @@
    "rank": 117
   },
   {
-   "name_ar": "كأس السوبر السعودي",
-   "name_en": "Super Cup",
+   "name_ar": "الدوري النرويجي الممتاز",
+   "name_en": "Eliteserien",
    "rank": 118
   },
   {
-   "name_ar": "كأس هولندا",
-   "name_en": "KNVB Cup",
-   "rank": 119
-  },
-  {
-   "name_ar": "الدرجة الاولى",
-   "name_en": "liga FPD",
-   "rank": 120
+   "name_ar": "كأس السوبر السعودي",
+   "name_en": "Super Cup",
+   "rank": 118
   },
   {
    "name_ar": "الدرجة العليا",
@@ -305,9 +300,19 @@
    "rank": 120
   },
   {
+   "name_ar": "كأس هولندا",
+   "name_en": "KNVB Cup",
+   "rank": 120
+  },
+  {
+   "name_ar": "الدرجة الاولى",
+   "name_en": "liga FPD",
+   "rank": 121
+  },
+  {
    "name_ar": "الدوري السوري الممتاز",
    "name_en": "Syrian Premier League",
-   "rank": 121
+   "rank": 122
   },
   {
    "name_ar": "دوري الدرجة الأولى السعودي",
@@ -325,13 +330,13 @@
    "rank": 125
   },
   {
-   "name_ar": "ليغ تو",
-   "name_en": "League Two",
-   "rank": 125
-  },
-  {
    "name_ar": "الدوري البلجيكي الدرجة الأولى",
    "name_en": "Jupiler Pro League",
+   "rank": 126
+  },
+  {
+   "name_ar": "ليغ تو",
+   "name_en": "League Two",
    "rank": 126
   },
   {
@@ -340,18 +345,13 @@
    "rank": 127
   },
   {
-   "name_ar": "الدوري الاندونيسي",
-   "name_en": "Super League",
-   "rank": 127
-  },
-  {
    "name_ar": "الدوري الإيطالي الدرجة الثانية",
    "name_en": "Serie B",
    "rank": 128
   },
   {
-   "name_ar": "الدوري البولندي الممتاز",
-   "name_en": "Ekstraklasa",
+   "name_ar": "الدوري الاندونيسي",
+   "name_en": "Super League",
    "rank": 128
   },
   {
@@ -360,23 +360,23 @@
    "rank": 129
   },
   {
+   "name_ar": "الدوري البولندي الممتاز",
+   "name_en": "Ekstraklasa",
+   "rank": 129
+  },
+  {
    "name_ar": "الدوري الجزائري القسم الثاني",
    "name_en": "Ligue 2",
    "rank": 129
   },
   {
-   "name_ar": "كأس جلالة السلطان المعظم",
-   "name_en": "Sultan Cup",
-   "rank": 129
-  },
-  {
-   "name_ar": "الدوري الهندي الممتاز",
-   "name_en": "Indian Super League",
+   "name_ar": "كأس الأردن",
+   "name_en": "Jordan Cup",
    "rank": 130
   },
   {
-   "name_ar": "كأس الأردن",
-   "name_en": "Jordan Cup",
+   "name_ar": "كأس جلالة السلطان المعظم",
+   "name_en": "Sultan Cup",
    "rank": 130
   },
   {
@@ -385,13 +385,13 @@
    "rank": 131
   },
   {
-   "name_ar": "دوري الهوندوراس",
-   "name_en": "Liga Nacional",
+   "name_ar": "الدوري الهندي الممتاز",
+   "name_en": "Indian Super League",
    "rank": 132
   },
   {
-   "name_ar": "الدوري التركي الدرجة الأولى",
-   "name_en": "1. Lig",
+   "name_ar": "دوري الهوندوراس",
+   "name_en": "Liga Nacional",
    "rank": 133
   },
   {
@@ -400,18 +400,18 @@
    "rank": 134
   },
   {
+   "name_ar": "الدوري التركي الدرجة الأولى",
+   "name_en": "1. Lig",
+   "rank": 134
+  },
+  {
    "name_ar": "الدوري الممتاز",
    "name_en": "Premier Division",
-   "rank": 138
+   "rank": 139
   },
   {
    "name_ar": "PL International Cup",
    "name_en": "PL International Cup",
-   "rank": 139
-  },
-  {
-   "name_ar": "الدرجة الممتازة",
-   "name_en": "National League",
    "rank": 140
   },
   {
@@ -420,74 +420,74 @@
    "rank": 140
   },
   {
+   "name_ar": "الدرجة الممتازة",
+   "name_en": "National League",
+   "rank": 141
+  },
+  {
    "name_ar": "الدوري الهولندي - الدرجة الأولى",
    "name_en": "Eerste Divisie",
-   "rank": 141
+   "rank": 142
   },
   {
    "name_ar": "الدوري اليوناني الممتاز",
    "name_en": "Super League",
-   "rank": 142
+   "rank": 143
   },
   {
    "name_ar": "كأس السوبر البحريني",
    "name_en": "Super Cup",
-   "rank": 142
+   "rank": 143
   },
   {
    "name_ar": "الدوري البرتغالي الدرجة الثانية",
    "name_en": "Liga Portugal 2",
-   "rank": 144
+   "rank": 145
   },
   {
    "name_ar": "الدوري الأسترالي للدرجة الأولى",
    "name_en": "A-League",
-   "rank": 145
+   "rank": 146
   },
   {
    "name_ar": "الدوري الروماني الدرجة الأولى",
    "name_en": "Liga 1",
-   "rank": 146
+   "rank": 147
   },
   {
    "name_ar": "الدوري المغربي القسم الثاني",
    "name_en": "Botola 2",
-   "rank": 147
+   "rank": 148
   },
   {
    "name_ar": "V-الدوري",
    "name_en": "V- League 1",
-   "rank": 148
+   "rank": 149
   },
   {
    "name_ar": "الدوري السويسري - الدرجة الممتازة",
    "name_en": "Super League",
-   "rank": 148
+   "rank": 149
   },
   {
    "name_ar": "الدوري الكرواتي - الدرجة الأولى",
    "name_en": "HNL",
-   "rank": 148
+   "rank": 149
   },
   {
    "name_ar": "Paulista Women",
    "name_en": "Paulista Women",
-   "rank": 149
+   "rank": 150
   },
   {
    "name_ar": "الرابطة التونسية المحترفة الأولى",
    "name_en": "Division 1",
-   "rank": 151
+   "rank": 152
   },
   {
    "name_ar": "الدوري الاولى ",
    "name_en": "Championship",
-   "rank": 152
-  },
-  {
-   "name_ar": "الدوري الأسكتلندي الدرجة الأولى",
-   "name_en": "Scottish Championship",
-   "rank": 154
+   "rank": 153
   },
   {
    "name_ar": "الدوري الياباني الممتاز",
@@ -495,44 +495,34 @@
    "rank": 154
   },
   {
+   "name_ar": "الدوري الأسكتلندي الدرجة الأولى",
+   "name_en": "Scottish Championship",
+   "rank": 155
+  },
+  {
    "name_ar": "ميتروبوليتانا ب",
    "name_en": "Primera B Metropolitana",
-   "rank": 154
+   "rank": 155
   },
   {
    "name_ar": "ASEAN Club Championship",
    "name_en": "ASEAN Club Championship",
-   "rank": 157
+   "rank": 158
   },
   {
    "name_ar": "الدوري الألماني الدرجة الثالثة",
    "name_en": "3. Liga",
-   "rank": 157
+   "rank": 158
   },
   {
    "name_ar": "Division 4",
    "name_en": "Division 4",
-   "rank": 158
+   "rank": 159
   },
   {
    "name_ar": "الدوري الوطني الأنجليزي",
    "name_en": "National League",
-   "rank": 158
-  },
-  {
-   "name_ar": "دوري الدرجة الثانية",
-   "name_en": "Challenger Pro League",
    "rank": 159
-  },
-  {
-   "name_ar": "الدوري الإماراتي الدرجة الأولى",
-   "name_en": "Division 1",
-   "rank": 160
-  },
-  {
-   "name_ar": "الدوري العماني",
-   "name_en": "Professional League",
-   "rank": 160
   },
   {
    "name_ar": "الدوري الممتاز الجنوب أفريقي",
@@ -540,14 +530,24 @@
    "rank": 160
   },
   {
-   "name_ar": "دوري جواتيمالا",
-   "name_en": "Liga Nacional",
+   "name_ar": "دوري الدرجة الثانية",
+   "name_en": "Challenger Pro League",
+   "rank": 160
+  },
+  {
+   "name_ar": "الدوري الإماراتي الدرجة الأولى",
+   "name_en": "Division 1",
    "rank": 161
   },
   {
-   "name_ar": "دوري التحدي السويسري",
-   "name_en": "Challenge League",
-   "rank": 163
+   "name_ar": "الدوري العماني",
+   "name_en": "Professional League",
+   "rank": 161
+  },
+  {
+   "name_ar": "دوري جواتيمالا",
+   "name_en": "Liga Nacional",
+   "rank": 162
   },
   {
    "name_ar": "الدوري اللبناني",
@@ -555,13 +555,13 @@
    "rank": 164
   },
   {
-   "name_ar": "دوري الدرجة الثالثة الإيطالي",
-   "name_en": "Serie C",
-   "rank": 166
+   "name_ar": "دوري التحدي السويسري",
+   "name_en": "Challenge League",
+   "rank": 164
   },
   {
-   "name_ar": "الدوري الماليزي",
-   "name_en": "Liga Super",
+   "name_ar": "دوري الدرجة الثالثة الإيطالي",
+   "name_en": "Serie C",
    "rank": 167
   },
   {
@@ -570,9 +570,14 @@
    "rank": 168
   },
   {
+   "name_ar": "الدوري الماليزي",
+   "name_en": "Liga Super",
+   "rank": 168
+  },
+  {
    "name_ar": "الدوري الجنوبي لكرة القدم",
    "name_en": "Non League Premier",
-   "rank": 170
+   "rank": 171
   },
   {
    "name_ar": "دوري الدرجة الممتازة النيجيري",
@@ -582,7 +587,7 @@
   {
    "name_ar": "الكاس اليوناني",
    "name_en": "Greece Cup",
-   "rank": 175
+   "rank": 176
   },
   {
    "name_ar": "الدوري القبرصي - الدرجة الأولى",
@@ -590,19 +595,19 @@
    "rank": 178
   },
   {
+   "name_ar": "الدوري السوبر",
+   "name_en": "Superliga",
+   "rank": 182
+  },
+  {
    "name_ar": "الدوري القطري الدرجة الثانية",
    "name_en": "Q League",
-   "rank": 185
+   "rank": 186
   },
   {
    "name_ar": "الرابطة التونسية المحترفة الثانية",
    "name_en": "Division 2",
-   "rank": 185
-  },
-  {
-   "name_ar": "بطولة إيرلندا الشمالية",
-   "name_en": "NIFL Championship",
-   "rank": 187
+   "rank": 186
   },
   {
    "name_ar": "الدوري اليوناني الدرجة الأولى",
@@ -610,23 +615,18 @@
    "rank": 189
   },
   {
+   "name_ar": "بطولة إيرلندا الشمالية",
+   "name_en": "NIFL Championship",
+   "rank": 189
+  },
+  {
    "name_ar": "دوري أنغولا الممتاز",
    "name_en": "Liga Unitel Girabola",
-   "rank": 190
+   "rank": 192
   },
   {
    "name_ar": "الدوري الإسباني الدرجة الثالثة",
    "name_en": "Primera Division RFEF",
-   "rank": 193
-  },
-  {
-   "name_ar": "دوري ساحل العاج الدرجة الأولى",
-   "name_en": "Ligue 1",
-   "rank": 194
-  },
-  {
-   "name_ar": "كأس",
-   "name_en": "Emperors Cup",
    "rank": 195
   },
   {
@@ -635,23 +635,18 @@
    "rank": 196
   },
   {
-   "name_ar": "كأس ملك البحرين",
-   "name_en": "King's Cup",
+   "name_ar": "دوري ساحل العاج الدرجة الأولى",
+   "name_en": "Ligue 1",
    "rank": 196
   },
   {
-   "name_ar": "درع السوبر الإماراتي القطري",
-   "name_en": "UAE-Qatar Super Shield",
-   "rank": 197
+   "name_ar": "كأس",
+   "name_en": "Emperors Cup",
+   "rank": 196
   },
   {
-   "name_ar": "Primera Division Women",
-   "name_en": "Primera Division Women",
-   "rank": 198
-  },
-  {
-   "name_ar": "كأس رابطة الأندية الإنجليزية المحترفة",
-   "name_en": "EFL Trophy",
+   "name_ar": "كأس ملك البحرين",
+   "name_en": "King's Cup",
    "rank": 198
   },
   {
@@ -660,129 +655,149 @@
    "rank": 199
   },
   {
+   "name_ar": "درع السوبر الإماراتي القطري",
+   "name_en": "UAE-Qatar Super Shield",
+   "rank": 199
+  },
+  {
+   "name_ar": "كأس رابطة الأندية الإنجليزية المحترفة",
+   "name_en": "EFL Trophy",
+   "rank": 199
+  },
+  {
+   "name_ar": "Primera Division Women",
+   "name_en": "Primera Division Women",
+   "rank": 200
+  },
+  {
    "name_ar": "ريكيافيك المفتوحة لكرة القدم",
    "name_en": "Reykjavik Cup",
-   "rank": 199
+   "rank": 201
   },
   {
    "name_ar": "Liga BPI",
    "name_en": "Liga BPI",
-   "rank": 204
+   "rank": 206
   },
   {
    "name_ar": "Premiere Division",
    "name_en": "Premiere Division",
-   "rank": 206
+   "rank": 208
   },
   {
    "name_ar": "Division 3",
    "name_en": "Division 3",
-   "rank": 208
+   "rank": 210
   },
   {
    "name_ar": "Ligue Haitienne",
    "name_en": "Ligue Haitienne",
-   "rank": 209
+   "rank": 211
   },
   {
    "name_ar": "الدوري الثالث",
    "name_en": "Tweede Divisie",
-   "rank": 212
+   "rank": 213
   },
   {
    "name_ar": "دوري أزادكان",
    "name_en": "Azadegan League",
-   "rank": 212
+   "rank": 213
   },
   {
    "name_ar": "الدوري الأسكتلندي الدرجة الثانية",
    "name_en": "League One",
-   "rank": 213
+   "rank": 214
   },
   {
    "name_ar": "كأس الأبطال",
    "name_en": "Trofeo de Campeones",
-   "rank": 215
+   "rank": 217
   },
   {
    "name_ar": "الدوري الأسكتلندي الدرجة الثالثة",
    "name_en": "League Two",
-   "rank": 217
+   "rank": 218
   },
   {
    "name_ar": "دوري ميانمار - الدرجة الأولى",
    "name_en": "National League",
-   "rank": 224
+   "rank": 225
   },
   {
    "name_ar": "كأس QSL",
    "name_en": "QSL Cup",
-   "rank": 225
+   "rank": 226
   },
   {
    "name_ar": "الدرجة الرابعة - تصفيات",
    "name_en": "3. Lig",
-   "rank": 226
+   "rank": 227
   },
   {
    "name_ar": "Segunda RFEF ",
    "name_en": "Segunda RFEF ",
-   "rank": 228
+   "rank": 229
   },
   {
    "name_ar": "Liga Revelacao U23",
    "name_en": "Liga Revelacao U23",
-   "rank": 229
+   "rank": 231
+  },
+  {
+   "name_ar": "Ligue 1",
+   "name_en": "Ligue 1",
+   "rank": 231
   },
   {
    "name_ar": "كأس التحدي القطري الإماراتي",
    "name_en": "Qatar-UAE Challenge Cup",
-   "rank": 233
+   "rank": 235
   },
   {
    "name_ar": "U18 Friendly International",
    "name_en": "U18 Friendly International",
-   "rank": 234
+   "rank": 236
   },
   {
    "name_ar": "الدوري الألباني -الدرجة الأولى",
    "name_en": "Kategoria e Parë",
-   "rank": 235
+   "rank": 237
   },
   {
    "name_ar": "كأس السوبر القطري الإماراتي",
    "name_en": "Qatar-UAE Super Cup",
-   "rank": 237
+   "rank": 240
   },
   {
    "name_ar": "الدوري البرتغالي الدرجة الثالثة",
    "name_en": "Liga 3",
-   "rank": 240
+   "rank": 242
   },
   {
    "name_ar": "National League N/S",
    "name_en": "National League N/S",
-   "rank": 242
+   "rank": 244
   },
   {
    "name_ar": "Torneo Reservas",
    "name_en": "Torneo Reservas",
-   "rank": 246
+   "rank": 248
   },
   {
    "name_ar": "Campionato",
    "name_en": "Campionato",
-   "rank": 247
+   "rank": 249
   },
   {
    "name_ar": "2. Lig",
    "name_en": "2. Lig",
-   "rank": 248
+   "rank": 250
   },
   {
    "name_ar": "Trofeo de Campeonas (W)",
    "name_en": "Trofeo de Campeonas (W)",
-   "rank": 249
+   "rank": 251
   }
  ],
  "days": [
@@ -2086,12 +2101,6 @@
          "name_src": "beIN SPORTS XTRA 5",
          "commentator": "أحمد فؤاد",
          "satellite": "NileSat"
-        },
-        {
-         "name": "beIN SPORTS XTRA 5",
-         "name_src": "بى ان سبورت اكسترا 5",
-         "commentator": "",
-         "satellite": ""
         }
        ],
        "commentator": "أحمد فؤاد"
@@ -2599,12 +2608,6 @@
          "name_src": "beIN SPORTS XTRA 7",
          "commentator": "",
          "satellite": "NileSat"
-        },
-        {
-         "name": "beIN SPORTS XTRA 7",
-         "name_src": "بى ان سبورت اكسترا 7",
-         "commentator": "",
-         "satellite": ""
         }
        ],
        "commentator": ""
@@ -3918,12 +3921,6 @@
          "name_src": "beIN SPORTS XTRA 3",
          "commentator": "",
          "satellite": "NileSat"
-        },
-        {
-         "name": "beIN SPORTS XTRA 3",
-         "name_src": "بى ان سبورت اكسترا 3",
-         "commentator": "",
-         "satellite": ""
         }
        ],
        "commentator": ""
@@ -4742,12 +4739,6 @@
          "name_src": "beIN SPORTS XTRA 4",
          "commentator": "",
          "satellite": "NileSat"
-        },
-        {
-         "name": "beIN SPORTS XTRA 4",
-         "name_src": "بى ان سبورت اكسترا 4",
-         "commentator": "",
-         "satellite": ""
         }
        ],
        "commentator": ""
@@ -6652,15 +6643,7 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/759",
        "s365_id": 4828836,
        "round": "الجولة 6",
-       "arab": [
-        {
-         "name": "beIN SPORTS XTRA 2",
-         "name_src": "بى ان سبورت اكسترا 2",
-         "commentator": "",
-         "satellite": ""
-        }
-       ],
-       "commentator": ""
+       "arab": []
       },
       {
        "id": "5774966",
@@ -7459,87 +7442,9 @@
        "venue": "De Grolsch Veste",
        "status": "EventScheduled",
        "broadcast_on": [
-        "beIN SPORTS XTRA 8"
+        "beIN SPORTS"
        ],
        "channels": [
-        {
-         "name": "beIN SPORTS XTRA 8",
-         "countries": [
-          "MENA"
-         ],
-         "arab_rights": true,
-         "free": true,
-         "sat": [
-          {
-           "position": "26.0E",
-           "satellite": "Badr 26.0E",
-           "frequency": 11180,
-           "polarization": "V",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "Tamazight TV TNT",
-           "kos_id": "",
-           "country": "MENA",
-           "package": "",
-           "encryption": "Clear",
-           "free": true,
-           "satellite_ar": "بدر / سهيل سات",
-           "source": "book"
-          },
-          {
-           "position": "7.0W",
-           "satellite": "Nilesat 7.0W",
-           "frequency": 11054,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "beIN SPORTS XTRA 8",
-           "kos_id": "",
-           "country": "MENA",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "نايل سات",
-           "source": "book"
-          },
-          {
-           "position": "26.0E",
-           "satellite": "Badr 26.0E",
-           "frequency": 10770,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "Al Kass Eight HD",
-           "kos_id": "",
-           "country": "MENA",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "بدر / سهيل سات",
-           "source": "book"
-          },
-          {
-           "position": "26.0E",
-           "satellite": "Badr 26.0E",
-           "frequency": 10810,
-           "polarization": "V",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "beIN SPORTS 8",
-           "kos_id": "",
-           "country": "Qatar",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "بدر / سهيل سات",
-           "source": "book"
-          }
-         ]
-        },
         {
          "name": "Polsat Sport Extra 4",
          "countries": [
@@ -7713,15 +7618,7 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v6/Competitors/10564",
        "s365_id": 4828844,
        "round": "الجولة 6",
-       "arab": [
-        {
-         "name": "beIN SPORTS XTRA 8",
-         "name_src": "بى ان سبورت اكسترا 8",
-         "commentator": "",
-         "satellite": ""
-        }
-       ],
-       "commentator": ""
+       "arab": []
       },
       {
        "id": "5774968",
@@ -7739,229 +7636,8 @@
           "MENA"
          ],
          "arab_rights": true,
-         "free": true,
+         "free": false,
          "sat": [
-          {
-           "position": "7.0W",
-           "satellite": "Nilesat 7.0W",
-           "frequency": 10873,
-           "polarization": "V",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "Watania 1 HD",
-           "kos_id": "",
-           "country": "MENA",
-           "package": "",
-           "encryption": "Clear",
-           "free": true,
-           "satellite_ar": "نايل سات",
-           "source": "book"
-          },
-          {
-           "position": "7.0W",
-           "satellite": "Nilesat 7.0W",
-           "frequency": 11411,
-           "polarization": "H",
-           "symbol_rate": 30000,
-           "fec": "",
-           "standard": "",
-           "name": "Abu Dhabi Sports 1",
-           "kos_id": "",
-           "country": "MENA",
-           "package": "",
-           "encryption": "Clear",
-           "free": true,
-           "satellite_ar": "نايل سات",
-           "source": "book"
-          },
-          {
-           "position": "7.0W",
-           "satellite": "Nilesat 7.0W",
-           "frequency": 11919,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "Al Kass One HD",
-           "kos_id": "",
-           "country": "MENA",
-           "package": "",
-           "encryption": "Clear",
-           "free": true,
-           "satellite_ar": "نايل سات",
-           "source": "book"
-          },
-          {
-           "position": "7.0W",
-           "satellite": "Nilesat 7.0W",
-           "frequency": 12284,
-           "polarization": "V",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "KSA Sport HD",
-           "kos_id": "",
-           "country": "MENA",
-           "package": "",
-           "encryption": "Clear",
-           "free": true,
-           "satellite_ar": "نايل سات",
-           "source": "book"
-          },
-          {
-           "position": "26.0E",
-           "satellite": "Badr 26.0E",
-           "frequency": 11623,
-           "polarization": "V",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "Arryadia HD 1",
-           "kos_id": "",
-           "country": "MENA",
-           "package": "",
-           "encryption": "Clear",
-           "free": true,
-           "satellite_ar": "بدر / سهيل سات",
-           "source": "book"
-          },
-          {
-           "position": "26.0E",
-           "satellite": "Badr 26.0E",
-           "frequency": 11804,
-           "polarization": "H",
-           "symbol_rate": 30000,
-           "fec": "",
-           "standard": "",
-           "name": "Abu Dhabi Sports 1",
-           "kos_id": "",
-           "country": "MENA",
-           "package": "",
-           "encryption": "Clear",
-           "free": true,
-           "satellite_ar": "بدر / سهيل سات",
-           "source": "book"
-          },
-          {
-           "position": "26.0E",
-           "satellite": "Badr 26.0E",
-           "frequency": 11919,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "Thmanyah 1 HD",
-           "kos_id": "",
-           "country": "MENA",
-           "package": "",
-           "encryption": "Clear",
-           "free": true,
-           "satellite_ar": "بدر / سهيل سات",
-           "source": "book"
-          },
-          {
-           "position": "26.0E",
-           "satellite": "Badr 26.0E",
-           "frequency": 12149,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "KSA Sport HD",
-           "kos_id": "",
-           "country": "MENA",
-           "package": "",
-           "encryption": "Clear",
-           "free": true,
-           "satellite_ar": "بدر / سهيل سات",
-           "source": "book"
-          },
-          {
-           "position": "26.0E",
-           "satellite": "Badr 26.0E",
-           "frequency": 12245,
-           "polarization": "V",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "Al Kass One HD",
-           "kos_id": "",
-           "country": "MENA",
-           "package": "",
-           "encryption": "Clear",
-           "free": true,
-           "satellite_ar": "بدر / سهيل سات",
-           "source": "book"
-          },
-          {
-           "position": "26.0E",
-           "satellite": "Badr 26.0E",
-           "frequency": 12643,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "Watania 1 HD",
-           "kos_id": "",
-           "country": "MENA",
-           "package": "",
-           "encryption": "Clear",
-           "free": true,
-           "satellite_ar": "بدر / سهيل سات",
-           "source": "book"
-          },
-          {
-           "position": "52.5E",
-           "satellite": "Al Yah 52.5E",
-           "frequency": 11747,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "KSA Sport HD",
-           "kos_id": "",
-           "country": "",
-           "package": "",
-           "encryption": "Clear",
-           "free": true,
-           "satellite_ar": "الياه سات",
-           "source": "book"
-          },
-          {
-           "position": "46.0E",
-           "satellite": "AzerSpace 46.0E",
-           "frequency": 11095,
-           "polarization": "H",
-           "symbol_rate": 30000,
-           "fec": "",
-           "standard": "",
-           "name": "1 TV Georgia",
-           "kos_id": "",
-           "country": "",
-           "package": "",
-           "encryption": "Clear",
-           "free": true,
-           "satellite_ar": "أزر سبيس 46",
-           "source": "book"
-          },
-          {
-           "position": "7.0W",
-           "satellite": "Nilesat 7.0W",
-           "frequency": 11013,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "beIN SPORTS 1",
-           "kos_id": "",
-           "country": "MENA",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "نايل سات",
-           "source": "book"
-          },
           {
            "position": "7.0W",
            "satellite": "Nilesat 7.0W",
@@ -7977,23 +7653,6 @@
            "encryption": "",
            "free": false,
            "satellite_ar": "نايل سات",
-           "source": "book"
-          },
-          {
-           "position": "26.0E",
-           "satellite": "Badr 26.0E",
-           "frequency": 10810,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "beIN SPORTS 1",
-           "kos_id": "",
-           "country": "Qatar",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "بدر / سهيل سات",
            "source": "book"
           },
           {
@@ -8272,7 +7931,7 @@
        "arab": [
         {
          "name": "beIN SPORTS XTRA 1",
-         "name_src": "بى ان سبورت اكسترا 1",
+         "name_src": "beIN Sports Xtra 1",
          "commentator": "",
          "satellite": ""
         }
@@ -8349,12 +8008,6 @@
          "name_src": "beIN SPORTS XTRA 6",
          "commentator": "",
          "satellite": "NileSat"
-        },
-        {
-         "name": "beIN SPORTS XTRA 6",
-         "name_src": "بى ان سبورت اكسترا 6",
-         "commentator": "",
-         "satellite": ""
         }
        ],
        "commentator": ""
@@ -8488,8 +8141,7 @@
        "venue": "Estadio Municipal Adolfo Suárez (Ávila)",
        "status": "EventScheduled",
        "broadcast_on": [
-        "MBC شاهد",
-        "Shahid"
+        "MBC شاهد"
        ],
        "channels": [
         {
@@ -9201,12 +8853,6 @@
          "name_src": "MBC شاهد",
          "commentator": "عصام عبده",
          "satellite": "Eutelsat 7"
-        },
-        {
-         "name": "Shahid",
-         "name_src": "Shahid",
-         "commentator": "",
-         "satellite": ""
         }
        ],
        "commentator": "عصام عبده"
@@ -9356,12 +9002,6 @@
          "name_src": "ثمانية",
          "commentator": "",
          "satellite": "NileSat"
-        },
-        {
-         "name": "Thmanyah",
-         "name_src": "ثمانية 2",
-         "commentator": "",
-         "satellite": ""
         }
        ],
        "commentator": ""
@@ -9720,9 +9360,9 @@
        "arab": [
         {
          "name": "Thmanyah",
-         "name_src": "ثمانية 1",
+         "name_src": "ثمانية",
          "commentator": "",
-         "satellite": ""
+         "satellite": "NileSat"
         }
        ],
        "commentator": ""
@@ -9863,53 +9503,9 @@
        "venue": "ملعب هايبري بـ لانكشر",
        "status": "",
        "broadcast_on": [
-        "beIN SPORTS 9"
+        "beIN Sport 9 HD"
        ],
        "channels": [
-        {
-         "name": "beIN SPORTS 9",
-         "countries": [
-          "MENA"
-         ],
-         "arab_rights": true,
-         "free": false,
-         "sat": [
-          {
-           "position": "7.0W",
-           "satellite": "Nilesat 7.0W",
-           "frequency": 12188,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "beIN SPORTS 9",
-           "kos_id": "",
-           "country": "Qatar",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "نايل سات",
-           "source": "book"
-          },
-          {
-           "position": "26.0E",
-           "satellite": "Badr 26.0E",
-           "frequency": 10850,
-           "polarization": "V",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "beIN SPORTS 9",
-           "kos_id": "",
-           "country": "Qatar",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "بدر / سهيل سات",
-           "source": "book"
-          }
-         ]
-        },
         {
          "name": "Sport 3",
          "countries": [
@@ -9949,8 +9545,8 @@
        "round": "",
        "arab": [
         {
-         "name": "beIN SPORTS 9",
-         "name_src": "beIN SPORTS 9",
+         "name": "beIN Sport 9 HD",
+         "name_src": "beIN Sport 9 HD",
          "commentator": "",
          "satellite": ""
         }
@@ -10305,8 +9901,8 @@
       },
       {
        "id": "s365-4902818",
-       "kickoff": "2026-12-17T16:00:00+03:00",
-       "time_ar": "4:00 م",
+       "kickoff": "2026-12-17T19:00:00+03:00",
+       "time_ar": "7:00 م",
        "venue": "",
        "status": "",
        "broadcast_on": [],
@@ -10352,9 +9948,36 @@
      ]
     },
     {
+     "competition": "الدوري النرويجي الممتاز",
+     "competition_en": "Eliteserien",
+     "rank": 118,
+     "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/131",
+     "matches": [
+      {
+       "id": "s365-4924906",
+       "kickoff": "2026-12-17T20:00:00+03:00",
+       "time_ar": "8:00 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "كونغس فينغر",
+       "away": "هاماركاماراتينه",
+       "home_en": "Kongsvinger",
+       "away_en": "Ham-kam",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/2004",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/1987",
+       "s365_id": 4924906,
+       "round": "",
+       "arab": []
+      }
+     ]
+    },
+    {
      "competition": "كأس هولندا",
      "competition_en": "KNVB Cup",
-     "rank": 119,
+     "rank": 120,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/59",
      "matches": [
       {
@@ -10381,7 +10004,7 @@
     {
      "competition": "الدرجة الاولى",
      "competition_en": "liga FPD",
-     "rank": 120,
+     "rank": 121,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v7/Competitions/5056",
      "matches": [
       {
@@ -10560,7 +10183,7 @@
     {
      "competition": "الدوري السوري الممتاز",
      "competition_en": "Syrian Premier League",
-     "rank": 121,
+     "rank": 122,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v7/Competitions/564",
      "matches": [
       {
@@ -10587,7 +10210,7 @@
     {
      "competition": "ليغ تو",
      "competition_en": "League Two",
-     "rank": 125,
+     "rank": 126,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/3",
      "matches": [
       {
@@ -10614,7 +10237,7 @@
     {
      "competition": "الدوري الاندونيسي",
      "competition_en": "Super League",
-     "rank": 127,
+     "rank": 128,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/5431",
      "matches": [
       {
@@ -10660,7 +10283,7 @@
     {
      "competition": "الدوري البولندي الممتاز",
      "competition_en": "Ekstraklasa",
-     "rank": 128,
+     "rank": 129,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/153",
      "matches": [
       {
@@ -10687,7 +10310,7 @@
     {
      "competition": "كأس جلالة السلطان المعظم",
      "competition_en": "Sultan Cup",
-     "rank": 129,
+     "rank": 130,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/5836",
      "matches": [
       {
@@ -10733,7 +10356,7 @@
     {
      "competition": "الدوري الهندي الممتاز",
      "competition_en": "Indian Super League",
-     "rank": 130,
+     "rank": 132,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/6172",
      "matches": [
       {
@@ -10779,7 +10402,7 @@
     {
      "competition": "دوري الهوندوراس",
      "competition_en": "Liga Nacional",
-     "rank": 132,
+     "rank": 133,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/5071",
      "matches": [
       {
@@ -10806,7 +10429,7 @@
     {
      "competition": "الدوري التركي الدرجة الأولى",
      "competition_en": "1. Lig",
-     "rank": 133,
+     "rank": 134,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/81",
      "matches": [
       {
@@ -10833,7 +10456,7 @@
     {
      "competition": "الدوري الممتاز",
      "competition_en": "Premier Division",
-     "rank": 138,
+     "rank": 139,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/5621",
      "matches": [
       {
@@ -10852,6 +10475,25 @@
        "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/67619",
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/11991",
        "s365_id": 4922173,
+       "round": "الجولة 10",
+       "arab": []
+      },
+      {
+       "id": "s365-4886453",
+       "kickoff": "2026-12-17T17:30:00+03:00",
+       "time_ar": "5:30 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "كانون",
+       "away": "يونيون دوالا",
+       "home_en": "Canon Yaounde",
+       "away_en": "Union Sportive d'Abong",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/11987",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/10473",
+       "s365_id": 4886453,
        "round": "الجولة 10",
        "arab": []
       },
@@ -10894,7 +10536,7 @@
        "arab": []
       },
       {
-       "id": "s365-4886453",
+       "id": "s365-4922174",
        "kickoff": "2026-12-17T19:00:00+03:00",
        "time_ar": "7:00 م",
        "venue": "",
@@ -10902,13 +10544,13 @@
        "broadcast_on": [],
        "channels": [],
        "source_url": "",
-       "home": "كانون",
-       "away": "يونيون دوالا",
-       "home_en": "Canon Yaounde",
-       "away_en": "Union Sportive d'Abong",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/11987",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/10473",
-       "s365_id": 4886453,
+       "home": "Aigle Moungo",
+       "away": "دينامو دوالا",
+       "home_en": "Aigle Moungo",
+       "away_en": "Dynamo Douala",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/85642",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/77798",
+       "s365_id": 4922174,
        "round": "الجولة 10",
        "arab": []
       }
@@ -10917,7 +10559,7 @@
     {
      "competition": "PL International Cup",
      "competition_en": "PL International Cup",
-     "rank": 139,
+     "rank": 140,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/7062",
      "matches": [
       {
@@ -10944,7 +10586,7 @@
     {
      "competition": "كأس السوبر البحريني",
      "competition_en": "Super Cup",
-     "rank": 142,
+     "rank": 143,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/6904",
      "matches": [
       {
@@ -10953,7 +10595,9 @@
        "time_ar": "6:30 م",
        "venue": "",
        "status": "",
-       "broadcast_on": [],
+       "broadcast_on": [
+        "Bahrain Sport HD"
+       ],
        "channels": [],
        "source_url": "",
        "home": "المحرق",
@@ -10964,14 +10608,22 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/68794",
        "s365_id": 4923406,
        "round": "",
-       "arab": []
+       "arab": [
+        {
+         "name": "Bahrain Sport HD",
+         "name_src": "Bahrain Sport HD",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       }
      ]
     },
     {
      "competition": "V-الدوري",
      "competition_en": "V- League 1",
-     "rank": 148,
+     "rank": 149,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v4/Competitions/652",
      "matches": [
       {
@@ -11030,13 +10682,32 @@
        "s365_id": 4826867,
        "round": "",
        "arab": []
+      },
+      {
+       "id": "s365-4924742",
+       "kickoff": "2026-12-17T15:15:00+03:00",
+       "time_ar": "3:15 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "كونغ آن هانوي",
+       "away": "هاي فونغ",
+       "home_en": "Công An Hà Nội",
+       "away_en": "Hai Phong",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v4/Competitors/72909",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/10748",
+       "s365_id": 4924742,
+       "round": "الجولة 12",
+       "arab": []
       }
      ]
     },
     {
      "competition": "Paulista Women",
      "competition_en": "Paulista Women",
-     "rank": 149,
+     "rank": 150,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7762",
      "matches": [
       {
@@ -11063,7 +10734,7 @@
     {
      "competition": "الدوري الاولى ",
      "competition_en": "Championship",
-     "rank": 152,
+     "rank": 153,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/5822",
      "matches": [
       {
@@ -11090,7 +10761,7 @@
     {
      "competition": "ASEAN Club Championship",
      "competition_en": "ASEAN Club Championship",
-     "rank": 157,
+     "rank": 158,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/8490",
      "matches": [
       {
@@ -11113,25 +10784,6 @@
        "arab": []
       },
       {
-       "id": "s365-4733816",
-       "kickoff": "2026-12-17T15:00:00+03:00",
-       "time_ar": "3:00 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "يرسيب باندونغ",
-       "away": "جوهور",
-       "home_en": "Persib Bandung",
-       "away_en": "Johor Darul Ta’zim",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/6034",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/10080",
-       "s365_id": 4733816,
-       "round": "الجولة 4",
-       "arab": []
-      },
-      {
        "id": "s365-4733817",
        "kickoff": "2026-12-17T15:00:00+03:00",
        "time_ar": "3:00 م",
@@ -11149,13 +10801,32 @@
        "s365_id": 4733817,
        "round": "الجولة 4",
        "arab": []
+      },
+      {
+       "id": "s365-4733816",
+       "kickoff": "2026-12-17T15:30:00+03:00",
+       "time_ar": "3:30 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "يرسيب باندونغ",
+       "away": "جوهور",
+       "home_en": "Persib Bandung",
+       "away_en": "Johor Darul Ta’zim",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/6034",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/10080",
+       "s365_id": 4733816,
+       "round": "الجولة 4",
+       "arab": []
       }
      ]
     },
     {
      "competition": "Division 4",
      "competition_en": "Division 4",
-     "rank": 158,
+     "rank": 159,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/7698",
      "matches": [
       {
@@ -12307,82 +11978,19 @@
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/37",
      "matches": [
       {
-       "id": "s365-4903529",
+       "id": "5844640",
        "kickoff": "2026-12-18T20:00:00+03:00",
        "time_ar": "8:00 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [
-        "beIN SPORTS"
-       ],
-       "channels": [],
-       "source_url": "",
-       "home": "نيم",
-       "away": "كان",
-       "home_en": "Nimes",
-       "away_en": "Cannes",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/509",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/6021",
-       "s365_id": 4903529,
-       "round": "",
-       "arab": []
-      },
-      {
-       "id": "s365-4903532",
-       "kickoff": "2026-12-18T20:00:00+03:00",
-       "time_ar": "8:00 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [
-        "beIN SPORTS"
-       ],
-       "channels": [],
-       "source_url": "",
-       "home": "نيس",
-       "away": "تولوز",
-       "home_en": "OGC Nice",
-       "away_en": "Toulouse",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v5/Competitors/470",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v5/Competitors/482",
-       "s365_id": 4903532,
-       "round": "",
-       "arab": []
-      },
-      {
-       "id": "s365-4903567",
-       "kickoff": "2026-12-18T20:00:00+03:00",
-       "time_ar": "8:00 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [
-        "beIN SPORTS"
-       ],
-       "channels": [],
-       "source_url": "",
-       "home": "ستاد ريمس",
-       "away": "روان",
-       "home_en": "Reims",
-       "away_en": "Rouen",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v4/Competitors/499",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v5/Competitors/6068",
-       "s365_id": 4903567,
-       "round": "",
-       "arab": []
-      },
-      {
-       "id": "5844653",
-       "kickoff": "2026-12-18T22:45:00+03:00",
-       "time_ar": "10:45 م",
-       "venue": "Stade Sainte-Germaine",
+       "venue": "Allianz Riviera",
        "status": "EventScheduled",
        "broadcast_on": [
-        "beIN SPORTS 2",
-        "beIN SPORTS MAX 7"
+        "beIN SPORTS 2"
        ],
        "channels": [
         {
          "name": "beIN SPORTS 2",
          "countries": [
+          "France",
           "Algeria",
           "Bahrain",
           "Chad",
@@ -12412,60 +12020,16 @@
          "free": false,
          "sat": [
           {
-           "position": "7.0W",
-           "satellite": "Nilesat 7.0W",
-           "frequency": 11013,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "beIN SPORTS 2",
-           "kos_id": "",
-           "country": "MENA",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "نايل سات",
-           "source": "book"
-          },
-          {
-           "position": "26.0E",
-           "satellite": "Badr 26.0E",
-           "frequency": 10810,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "beIN SPORTS 2",
-           "kos_id": "",
-           "country": "Qatar",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "بدر / سهيل سات",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "beIN SPORTS MAX 7",
-         "countries": [
-          "France"
-         ],
-         "arab_rights": true,
-         "free": false,
-         "sat": [
-          {
            "position": "19.2E",
            "satellite": "Astra 19.2E",
-           "frequency": 12324,
+           "frequency": 11856,
            "polarization": "V",
            "symbol_rate": 29700,
            "fec": "",
            "standard": "",
-           "name": "beIN Sports MAX 7",
+           "name": "beIN Sports 2 France",
            "kos_id": "",
-           "country": "",
+           "country": "France",
            "package": "",
            "encryption": "",
            "free": false,
@@ -12475,7 +12039,7 @@
          ]
         },
         {
-         "name": "sportdigital1+",
+         "name": "Sportdigital FUSSBALL",
          "countries": [
           "Austria",
           "Germany",
@@ -12492,7 +12056,7 @@
            "symbol_rate": 22000,
            "fec": "",
            "standard": "",
-           "name": "Sportdigital 1+ HD",
+           "name": "Sportdigital Fussball HD",
            "kos_id": "",
            "country": "Germany",
            "package": "",
@@ -12502,16 +12066,85 @@
            "source": "book"
           }
          ]
+        },
+        {
+         "name": "beIN Sports 4 Turkey",
+         "countries": [
+          "Turkey"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "42.0E",
+           "satellite": "Türksat 42.0E",
+           "frequency": 11265,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "beIN Sports 4 Turkey",
+           "kos_id": "",
+           "country": "Turkey",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "ترك سات",
+           "source": "book"
+          }
+         ]
         }
        ],
-       "source_url": "https://www.livesoccertv.com/match/lorient-vs-stade-bordelais/87mz3",
-       "home": "Stade Bordelais",
-       "away": "لوريان",
-       "home_en": "Stade Bordelais",
-       "away_en": "Lorient",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/10046",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v5/Competitors/472",
-       "s365_id": 4903561,
+       "source_url": "https://www.livesoccertv.com/match/nice-vs-toulouse/1exhn",
+       "home": "نيس",
+       "away": "تولوز",
+       "home_en": "Nice",
+       "away_en": "Toulouse",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v5/Competitors/470",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v5/Competitors/482",
+       "s365_id": 4903532,
+       "round": "",
+       "arab": []
+      },
+      {
+       "id": "s365-4903529",
+       "kickoff": "2026-12-18T20:00:00+03:00",
+       "time_ar": "8:00 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [
+        "beIN SPORTS"
+       ],
+       "channels": [],
+       "source_url": "",
+       "home": "نيم",
+       "away": "كان",
+       "home_en": "Nimes",
+       "away_en": "Cannes",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/509",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/6021",
+       "s365_id": 4903529,
+       "round": "",
+       "arab": []
+      },
+      {
+       "id": "s365-4903567",
+       "kickoff": "2026-12-18T20:00:00+03:00",
+       "time_ar": "8:00 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [
+        "beIN SPORTS"
+       ],
+       "channels": [],
+       "source_url": "",
+       "home": "ستاد ريمس",
+       "away": "روان",
+       "home_en": "Reims",
+       "away_en": "Rouen",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v4/Competitors/499",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v5/Competitors/6068",
+       "s365_id": 4903567,
        "round": "",
        "arab": []
       },
@@ -12658,6 +12291,152 @@
        "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/45912",
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v5/Competitors/479",
        "s365_id": 4903575,
+       "round": "",
+       "arab": []
+      },
+      {
+       "id": "5844653",
+       "kickoff": "2026-12-18T22:45:00+03:00",
+       "time_ar": "10:45 م",
+       "venue": "Stade Sainte-Germaine",
+       "status": "EventScheduled",
+       "broadcast_on": [
+        "beIN SPORTS 2",
+        "beIN SPORTS MAX 7"
+       ],
+       "channels": [
+        {
+         "name": "beIN SPORTS 2",
+         "countries": [
+          "Algeria",
+          "Bahrain",
+          "Chad",
+          "Djibouti",
+          "Egypt",
+          "Iran",
+          "Iraq",
+          "Jordan",
+          "Kuwait",
+          "Lebanon",
+          "Libya",
+          "Mauritania",
+          "Morocco",
+          "Oman",
+          "Palestine",
+          "Qatar",
+          "Saudi Arabia",
+          "Somalia",
+          "South Sudan",
+          "Sudan",
+          "Syria",
+          "Tunisia",
+          "United Arab Emirates",
+          "Yemen"
+         ],
+         "arab_rights": true,
+         "free": false,
+         "sat": [
+          {
+           "position": "7.0W",
+           "satellite": "Nilesat 7.0W",
+           "frequency": 11013,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "beIN SPORTS 2",
+           "kos_id": "",
+           "country": "MENA",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "نايل سات",
+           "source": "book"
+          },
+          {
+           "position": "26.0E",
+           "satellite": "Badr 26.0E",
+           "frequency": 10810,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "beIN SPORTS 2",
+           "kos_id": "",
+           "country": "Qatar",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "بدر / سهيل سات",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "beIN SPORTS MAX 7",
+         "countries": [
+          "France"
+         ],
+         "arab_rights": true,
+         "free": false,
+         "sat": [
+          {
+           "position": "19.2E",
+           "satellite": "Astra 19.2E",
+           "frequency": 12324,
+           "polarization": "V",
+           "symbol_rate": 29700,
+           "fec": "",
+           "standard": "",
+           "name": "beIN Sports MAX 7",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "أسترا 19.2",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "sportdigital1+",
+         "countries": [
+          "Austria",
+          "Germany",
+          "Switzerland"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "19.2E",
+           "satellite": "Astra 19.2E",
+           "frequency": 11186,
+           "polarization": "V",
+           "symbol_rate": 22000,
+           "fec": "",
+           "standard": "",
+           "name": "Sportdigital 1+ HD",
+           "kos_id": "",
+           "country": "Germany",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "أسترا 19.2",
+           "source": "book"
+          }
+         ]
+        }
+       ],
+       "source_url": "https://www.livesoccertv.com/match/lorient-vs-stade-bordelais/87mz3",
+       "home": "Stade Bordelais",
+       "away": "لوريان",
+       "home_en": "Stade Bordelais",
+       "away_en": "Lorient",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/10046",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v5/Competitors/472",
+       "s365_id": 4903561,
        "round": "",
        "arab": []
       },
@@ -13648,6 +13427,25 @@
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v4/Competitions/321",
      "matches": [
       {
+       "id": "s365-4924769",
+       "kickoff": "2026-12-18T19:00:00+03:00",
+       "time_ar": "7:00 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "جانجون",
+       "away": "كان",
+       "home_en": "Guingamp",
+       "away_en": "Caen",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/496",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/475",
+       "s365_id": 4924769,
+       "round": "",
+       "arab": []
+      },
+      {
        "id": "s365-4922302",
        "kickoff": "2026-12-18T20:00:00+03:00",
        "time_ar": "8:00 م",
@@ -13837,6 +13635,25 @@
        "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/46062",
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/8221",
        "s365_id": 4919517,
+       "round": "الجولة 13",
+       "arab": []
+      },
+      {
+       "id": "s365-4924844",
+       "kickoff": "2026-12-18T17:00:00+03:00",
+       "time_ar": "5:00 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "نجم بني ولبان",
+       "away": "أتلتيك بارادو",
+       "home_en": "Beni Oulbane",
+       "away_en": "Paradou AC",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/90198",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/11116",
+       "s365_id": 4924844,
        "round": "الجولة 13",
        "arab": []
       }
@@ -14105,7 +13922,7 @@
     {
      "competition": "الدوري السوري الممتاز",
      "competition_en": "Syrian Premier League",
-     "rank": 137,
+     "rank": 138,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v7/Competitions/564",
      "matches": [
       {
@@ -14208,7 +14025,7 @@
     {
      "competition": "الدرجة الممتازة",
      "competition_en": "National League",
-     "rank": 140,
+     "rank": 141,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v4/Competitions/43",
      "matches": [
       {
@@ -14395,7 +14212,7 @@
     {
      "competition": "الدوري الهولندي - الدرجة الأولى",
      "competition_en": "Eerste Divisie",
-     "rank": 141,
+     "rank": 142,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/58",
      "matches": [
       {
@@ -14555,7 +14372,7 @@
     {
      "competition": "الدوري البرتغالي الدرجة الثانية",
      "competition_en": "Liga Portugal 2",
-     "rank": 144,
+     "rank": 145,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v5/Competitions/74",
      "matches": [
       {
@@ -14582,7 +14399,7 @@
     {
      "competition": "الدوري الأسترالي للدرجة الأولى",
      "competition_en": "A-League",
-     "rank": 145,
+     "rank": 146,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/151",
      "matches": [
       {
@@ -14609,7 +14426,7 @@
     {
      "competition": "الدوري الروماني الدرجة الأولى",
      "competition_en": "Liga 1",
-     "rank": 146,
+     "rank": 147,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/136",
      "matches": [
       {
@@ -14655,7 +14472,7 @@
     {
      "competition": "الدوري الكرواتي - الدرجة الأولى",
      "competition_en": "HNL",
-     "rank": 148,
+     "rank": 149,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v5/Competitions/158",
      "matches": [
       {
@@ -14682,7 +14499,7 @@
     {
      "competition": "الدوري الاندونيسي",
      "competition_en": "Super League",
-     "rank": 149,
+     "rank": 150,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/5431",
      "matches": [
       {
@@ -14850,7 +14667,7 @@
     {
      "competition": "الدوري الأسكتلندي الدرجة الأولى",
      "competition_en": "Scottish Championship",
-     "rank": 154,
+     "rank": 155,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/62",
      "matches": [
       {
@@ -14877,7 +14694,7 @@
     {
      "competition": "الدوري التركي الدرجة الأولى",
      "competition_en": "1. Lig",
-     "rank": 156,
+     "rank": 157,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/81",
      "matches": [
       {
@@ -14904,7 +14721,7 @@
     {
      "competition": "الدوري الألماني الدرجة الثالثة",
      "competition_en": "3. Liga",
-     "rank": 157,
+     "rank": 158,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/34",
      "matches": [
       {
@@ -14931,7 +14748,7 @@
     {
      "competition": "الدوري الوطني الأنجليزي",
      "competition_en": "National League",
-     "rank": 158,
+     "rank": 159,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/4",
      "matches": [
       {
@@ -14958,7 +14775,7 @@
     {
      "competition": "دوري الدرجة الثانية",
      "competition_en": "Challenger Pro League",
-     "rank": 159,
+     "rank": 160,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/6142",
      "matches": [
       {
@@ -14985,7 +14802,7 @@
     {
      "competition": "الدوري الإماراتي الدرجة الأولى",
      "competition_en": "Division 1",
-     "rank": 160,
+     "rank": 161,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/5449",
      "matches": [
       {
@@ -15031,7 +14848,7 @@
     {
      "competition": "دوري جواتيمالا",
      "competition_en": "Liga Nacional",
-     "rank": 161,
+     "rank": 162,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/6211",
      "matches": [
       {
@@ -15058,7 +14875,7 @@
     {
      "competition": "دوري التحدي السويسري",
      "competition_en": "Challenge League",
-     "rank": 163,
+     "rank": 164,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/96",
      "matches": [
       {
@@ -15142,7 +14959,7 @@
     {
      "competition": "الدرجة الاولى",
      "competition_en": "Premier League",
-     "rank": 165,
+     "rank": 166,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/6896",
      "matches": [
       {
@@ -15397,7 +15214,7 @@
     {
      "competition": "دوري الدرجة الثالثة الإيطالي",
      "competition_en": "Serie C",
-     "rank": 166,
+     "rank": 167,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/6168",
      "matches": [
       {
@@ -15500,7 +15317,7 @@
     {
      "competition": "الدوري الماليزي",
      "competition_en": "Liga Super",
-     "rank": 167,
+     "rank": 168,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/5432",
      "matches": [
       {
@@ -15546,7 +15363,7 @@
     {
      "competition": "الدوري الجنوبي لكرة القدم",
      "competition_en": "Non League Premier",
-     "rank": 170,
+     "rank": 171,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/5677",
      "matches": [
       {
@@ -15611,7 +15428,7 @@
     {
      "competition": "PL International Cup",
      "competition_en": "PL International Cup",
-     "rank": 172,
+     "rank": 173,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/7062",
      "matches": [
       {
@@ -15636,9 +15453,36 @@
      ]
     },
     {
+     "competition": "الدوري السوبر",
+     "competition_en": "Superliga",
+     "rank": 182,
+     "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/6803",
+     "matches": [
+      {
+       "id": "s365-4924722",
+       "kickoff": "2026-12-18T15:00:00+03:00",
+       "time_ar": "3:00 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "لابي",
+       "away": "Feronikeli",
+       "home_en": "Llapi",
+       "away_en": "Feronikeli",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/45031",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/45028",
+       "s365_id": 4924722,
+       "round": "",
+       "arab": []
+      }
+     ]
+    },
+    {
      "competition": "الدوري الممتاز",
      "competition_en": "Premier Division",
-     "rank": 181,
+     "rank": 183,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/5805",
      "matches": [
       {
@@ -15665,7 +15509,7 @@
     {
      "competition": "V-الدوري",
      "competition_en": "V- League 1",
-     "rank": 183,
+     "rank": 185,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v4/Competitions/652",
      "matches": [
       {
@@ -15692,7 +15536,7 @@
     {
      "competition": "بطولة إيرلندا الشمالية",
      "competition_en": "NIFL Championship",
-     "rank": 187,
+     "rank": 189,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/5819",
      "matches": [
       {
@@ -15757,7 +15601,7 @@
     {
      "competition": "دوري أنغولا الممتاز",
      "competition_en": "Liga Unitel Girabola",
-     "rank": 190,
+     "rank": 192,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7337",
      "matches": [
       {
@@ -15784,7 +15628,7 @@
     {
      "competition": "الدوري الإسباني الدرجة الثالثة",
      "competition_en": "Primera Division RFEF",
-     "rank": 193,
+     "rank": 195,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7865",
      "matches": [
       {
@@ -15849,7 +15693,7 @@
     {
      "competition": "دوري ساحل العاج الدرجة الأولى",
      "competition_en": "Ligue 1",
-     "rank": 194,
+     "rank": 196,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7302",
      "matches": [
       {
@@ -15876,7 +15720,7 @@
     {
      "competition": "كأس ملك البحرين",
      "competition_en": "King's Cup",
-     "rank": 196,
+     "rank": 198,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7184",
      "matches": [
       {
@@ -15922,7 +15766,7 @@
     {
      "competition": "درع السوبر الإماراتي القطري",
      "competition_en": "UAE-Qatar Super Shield",
-     "rank": 197,
+     "rank": 199,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/8095",
      "matches": [
       {
@@ -15949,7 +15793,7 @@
     {
      "competition": "Primera Division Women",
      "competition_en": "Primera Division Women",
-     "rank": 198,
+     "rank": 200,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/7546",
      "matches": [
       {
@@ -15976,7 +15820,7 @@
     {
      "competition": "ريكيافيك المفتوحة لكرة القدم",
      "competition_en": "Reykjavik Cup",
-     "rank": 199,
+     "rank": 201,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/6335",
      "matches": [
       {
@@ -16003,7 +15847,7 @@
     {
      "competition": "Liga BPI",
      "competition_en": "Liga BPI",
-     "rank": 204,
+     "rank": 206,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/7855",
      "matches": [
       {
@@ -16030,7 +15874,7 @@
     {
      "competition": "Division 4",
      "competition_en": "Division 4",
-     "rank": 205,
+     "rank": 207,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/7698",
      "matches": [
       {
@@ -16110,6 +15954,25 @@
        "arab": []
       },
       {
+       "id": "s365-4924867",
+       "kickoff": "2026-12-18T14:15:00+03:00",
+       "time_ar": "2:15 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "Tzofi Haifa",
+       "away": "مكابي طيرة الكرمل",
+       "home_en": "Tzofi Haifa",
+       "away_en": "MS Tirat HaCarmel",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/72241",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v4/Competitors/593",
+       "s365_id": 4924867,
+       "round": "",
+       "arab": []
+      },
+      {
        "id": "s365-4924380",
        "kickoff": "2026-12-18T14:30:00+03:00",
        "time_ar": "2:30 م",
@@ -16127,13 +15990,32 @@
        "s365_id": 4924380,
        "round": "",
        "arab": []
+      },
+      {
+       "id": "s365-4924772",
+       "kickoff": "2026-12-18T15:30:00+03:00",
+       "time_ar": "3:30 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "Hapoel Bnei Ba'ana",
+       "away": "هابوعيل أبناء الجديدة",
+       "home_en": "Hapoel Bnei Ba'ana",
+       "away_en": "Maccabi Bnei Jdeide",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v5/Competitors/7915",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/7920",
+       "s365_id": 4924772,
+       "round": "",
+       "arab": []
       }
      ]
     },
     {
      "competition": "Premiere Division",
      "competition_en": "Premiere Division",
-     "rank": 206,
+     "rank": 208,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/8063",
      "matches": [
       {
@@ -16194,28 +16076,9 @@
        "arab": []
       },
       {
-       "id": "s365-4924190",
+       "id": "s365-4924191",
        "kickoff": "2026-12-18T19:00:00+03:00",
        "time_ar": "7:00 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "أونز كرياتورز",
-       "away": "Us Bougouba",
-       "home_en": "Onze Créateurs",
-       "away_en": "Us Bougouba",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/10533",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/79065",
-       "s365_id": 4924190,
-       "round": "الجولة 8",
-       "arab": []
-      },
-      {
-       "id": "s365-4924191",
-       "kickoff": "2026-12-18T21:30:00+03:00",
-       "time_ar": "9:30 م",
        "venue": "",
        "status": "",
        "broadcast_on": [],
@@ -16255,7 +16118,7 @@
     {
      "competition": "Division 3",
      "competition_en": "Division 3",
-     "rank": 208,
+     "rank": 210,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/8248",
      "matches": [
       {
@@ -16434,7 +16297,7 @@
     {
      "competition": "Ligue Haitienne",
      "competition_en": "Ligue Haitienne",
-     "rank": 209,
+     "rank": 211,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1794170836/Competitions/8536",
      "matches": [
       {
@@ -26992,7 +26855,7 @@
        "away": "باريس سان جيرمان",
        "home_en": "Saint-Pierre Milizac",
        "away_en": "PSG",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/85036",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/85036",
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v7/Competitors/480",
        "s365_id": 4903560,
        "round": "",
@@ -29598,6 +29461,25 @@
        "s365_id": 4921445,
        "round": "الجولة 13",
        "arab": []
+      },
+      {
+       "id": "s365-4924845",
+       "kickoff": "2026-12-19T16:00:00+03:00",
+       "time_ar": "4:00 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "الاتحاد الرياضي لبلدية النزلة",
+       "away": "اتحاد الشاوية",
+       "home_en": "Nezla",
+       "away_en": "US Chaouia",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/85726",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/11082",
+       "s365_id": 4924845,
+       "round": "الجولة 13",
+       "arab": []
       }
      ]
     },
@@ -30035,7 +29917,7 @@
     {
      "competition": "الدوري اليوناني الممتاز",
      "competition_en": "Super League",
-     "rank": 142,
+     "rank": 143,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/84",
      "matches": [
       {
@@ -30100,7 +29982,7 @@
     {
      "competition": "الدوري السوري الممتاز",
      "competition_en": "Syrian Premier League",
-     "rank": 145,
+     "rank": 146,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v7/Competitions/564",
      "matches": [
       {
@@ -30127,7 +30009,7 @@
     {
      "competition": "الدوري المغربي القسم الثاني",
      "competition_en": "Botola 2",
-     "rank": 147,
+     "rank": 148,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/5651",
      "matches": [
       {
@@ -30154,7 +30036,7 @@
     {
      "competition": "الدوري السويسري - الدرجة الممتازة",
      "competition_en": "Super League",
-     "rank": 148,
+     "rank": 149,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/95",
      "matches": [
       {
@@ -30219,7 +30101,7 @@
     {
      "competition": "الرابطة التونسية المحترفة الأولى",
      "competition_en": "Division 1",
-     "rank": 151,
+     "rank": 152,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/554",
      "matches": [
       {
@@ -30246,7 +30128,7 @@
     {
      "competition": "الدوري الهولندي - الدرجة الأولى",
      "competition_en": "Eerste Divisie",
-     "rank": 152,
+     "rank": 153,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/58",
      "matches": [
       {
@@ -31002,7 +30884,7 @@
     {
      "competition": "الدرجة الأولى",
      "competition_en": "Persian Gulf Pro League",
-     "rank": 167,
+     "rank": 166,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/561",
      "matches": [
       {
@@ -33671,7 +33553,7 @@
     {
      "competition": "الدوري الاولى ",
      "competition_en": "Premier League",
-     "rank": 207,
+     "rank": 208,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/5799",
      "matches": [
       {
@@ -33698,7 +33580,7 @@
     {
      "competition": "الدوري الثالث",
      "competition_en": "Tweede Divisie",
-     "rank": 212,
+     "rank": 213,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/6807",
      "matches": [
       {
@@ -33763,7 +33645,7 @@
     {
      "competition": "الدوري الأسكتلندي الدرجة الثانية",
      "competition_en": "League One",
-     "rank": 213,
+     "rank": 214,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/66",
      "matches": [
       {
@@ -33866,7 +33748,7 @@
     {
      "competition": "بطولة إيرلندا الشمالية",
      "competition_en": "NIFL Championship",
-     "rank": 215,
+     "rank": 216,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/5819",
      "matches": [
       {
@@ -33969,7 +33851,7 @@
     {
      "competition": "الدوري الأسكتلندي الدرجة الثالثة",
      "competition_en": "League Two",
-     "rank": 217,
+     "rank": 218,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/67",
      "matches": [
       {
@@ -34072,7 +33954,7 @@
     {
      "competition": "دوري أنغولا الممتاز",
      "competition_en": "Liga Unitel Girabola",
-     "rank": 219,
+     "rank": 220,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7337",
      "matches": [
       {
@@ -34118,7 +34000,7 @@
     {
      "competition": "الدوري الإسباني الدرجة الثالثة",
      "competition_en": "Primera Division RFEF",
-     "rank": 222,
+     "rank": 223,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7865",
      "matches": [
       {
@@ -34278,7 +34160,7 @@
     {
      "competition": "دوري ساحل العاج الدرجة الأولى",
      "competition_en": "Ligue 1",
-     "rank": 223,
+     "rank": 224,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7302",
      "matches": [
       {
@@ -34324,7 +34206,7 @@
     {
      "competition": "دوري ميانمار - الدرجة الأولى",
      "competition_en": "National League",
-     "rank": 224,
+     "rank": 225,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/7299",
      "matches": [
       {
@@ -34389,7 +34271,7 @@
     {
      "competition": "كأس QSL",
      "competition_en": "QSL Cup",
-     "rank": 225,
+     "rank": 226,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v5/Competitions/7653",
      "matches": [
       {
@@ -34454,7 +34336,7 @@
     {
      "competition": "الدرجة الرابعة - تصفيات",
      "competition_en": "3. Lig",
-     "rank": 226,
+     "rank": 227,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/6364",
      "matches": [
       {
@@ -34671,7 +34553,7 @@
     {
      "competition": "Segunda RFEF ",
      "competition_en": "Segunda RFEF ",
-     "rank": 228,
+     "rank": 229,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v4/Competitions/7741",
      "matches": [
       {
@@ -35002,7 +34884,7 @@
     {
      "competition": "كأس ملك البحرين",
      "competition_en": "King's Cup",
-     "rank": 229,
+     "rank": 230,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7184",
      "matches": [
       {
@@ -35027,9 +34909,74 @@
      ]
     },
     {
+     "competition": "Ligue 1",
+     "competition_en": "Ligue 1",
+     "rank": 231,
+     "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/7700",
+     "matches": [
+      {
+       "id": "s365-4924717",
+       "kickoff": "2026-12-19T19:30:00+03:00",
+       "time_ar": "7:30 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "ASC HLM",
+       "away": "جينيراسيون فوت",
+       "home_en": "ASC HLM",
+       "away_en": "Génération Foot",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/10526",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/45884",
+       "s365_id": 4924717,
+       "round": "الجولة 10",
+       "arab": []
+      },
+      {
+       "id": "s365-4924811",
+       "kickoff": "2026-12-19T19:30:00+03:00",
+       "time_ar": "7:30 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "ASC Linguère",
+       "away": "Ajel",
+       "home_en": "ASC Linguère",
+       "away_en": "Ajel",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/18362",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/85432",
+       "s365_id": 4924811,
+       "round": "",
+       "arab": []
+      },
+      {
+       "id": "s365-4924812",
+       "kickoff": "2026-12-19T20:00:00+03:00",
+       "time_ar": "8:00 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "Dakar SC",
+       "away": "Wally Daan",
+       "home_en": "Dakar SC",
+       "away_en": "Wally Daan",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/18364",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/85126",
+       "s365_id": 4924812,
+       "round": "",
+       "arab": []
+      }
+     ]
+    },
+    {
      "competition": "كأس التحدي القطري الإماراتي",
      "competition_en": "Qatar-UAE Challenge Cup",
-     "rank": 233,
+     "rank": 235,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/8496",
      "matches": [
       {
@@ -35056,7 +35003,7 @@
     {
      "competition": "الدوري الألباني -الدرجة الأولى",
      "competition_en": "Kategoria e Parë",
-     "rank": 235,
+     "rank": 237,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/7540",
      "matches": [
       {
@@ -35140,7 +35087,7 @@
     {
      "competition": "Liga BPI",
      "competition_en": "Liga BPI",
-     "rank": 239,
+     "rank": 241,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/7855",
      "matches": [
       {
@@ -35186,7 +35133,7 @@
     {
      "competition": "الدوري البرتغالي الدرجة الثالثة",
      "competition_en": "Liga 3",
-     "rank": 240,
+     "rank": 242,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v4/Competitions/7927",
      "matches": [
       {
@@ -35289,7 +35236,7 @@
     {
      "competition": "National League N/S",
      "competition_en": "National League N/S",
-     "rank": 242,
+     "rank": 244,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/7852",
      "matches": [
       {
@@ -35753,9 +35700,28 @@
     {
      "competition": "Premiere Division",
      "competition_en": "Premiere Division",
-     "rank": 243,
+     "rank": 245,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/8063",
      "matches": [
+      {
+       "id": "s365-4924190",
+       "kickoff": "2026-12-19T19:00:00+03:00",
+       "time_ar": "7:00 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "أونز كرياتورز",
+       "away": "Us Bougouba",
+       "home_en": "Onze Créateurs",
+       "away_en": "Us Bougouba",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/10533",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/79065",
+       "s365_id": 4924190,
+       "round": "الجولة 8",
+       "arab": []
+      },
       {
        "id": "s365-4924193",
        "kickoff": "2026-12-19T19:00:00+03:00",
@@ -35780,7 +35746,7 @@
     {
      "competition": "Division 3",
      "competition_en": "Division 3",
-     "rank": 245,
+     "rank": 247,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/8248",
      "matches": [
       {
@@ -35921,7 +35887,7 @@
     {
      "competition": "Torneo Reservas",
      "competition_en": "Torneo Reservas",
-     "rank": 246,
+     "rank": 248,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/8413",
      "matches": [
       {
@@ -35948,7 +35914,7 @@
     {
      "competition": "Campionato",
      "competition_en": "Campionato",
-     "rank": 247,
+     "rank": 249,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/7734",
      "matches": [
       {
@@ -36032,7 +35998,7 @@
     {
      "competition": "2. Lig",
      "competition_en": "2. Lig",
-     "rank": 248,
+     "rank": 250,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/8587",
      "matches": [
       {
@@ -36154,7 +36120,7 @@
     {
      "competition": "Trofeo de Campeonas (W)",
      "competition_en": "Trofeo de Campeonas (W)",
-     "rank": 249,
+     "rank": 251,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/8960",
      "matches": [
       {
@@ -38597,7 +38563,35 @@
        "broadcast_on": [
         "beIN SPORTS"
        ],
-       "channels": [],
+       "channels": [
+        {
+         "name": "ONE Sports",
+         "countries": [
+          "Israel"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "4.0W",
+           "satellite": "Amos 4.0W",
+           "frequency": 11258,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "ONE HD",
+           "kos_id": "",
+           "country": "Israel",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "عاموس",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "",
        "home": "رايو فاييكانو",
        "away": "مالقا",
@@ -40060,6 +40054,33 @@
            "source": "book"
           }
          ]
+        },
+        {
+         "name": "ONE Sports",
+         "countries": [
+          "Israel"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "4.0W",
+           "satellite": "Amos 4.0W",
+           "frequency": 11258,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "ONE HD",
+           "kos_id": "",
+           "country": "Israel",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "عاموس",
+           "source": "book"
+          }
+         ]
         }
        ],
        "source_url": "https://www.livesoccertv.com/match/elche-vs-deportivo-alaves/77uma",
@@ -41505,6 +41526,33 @@
            "source": "book"
           }
          ]
+        },
+        {
+         "name": "ONE Sports",
+         "countries": [
+          "Israel"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "4.0W",
+           "satellite": "Amos 4.0W",
+           "frequency": 11258,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "ONE HD",
+           "kos_id": "",
+           "country": "Israel",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "عاموس",
+           "source": "book"
+          }
+         ]
         }
        ],
        "source_url": "https://www.livesoccertv.com/match/deportivo-la-coruna-vs-real-madrid/1b4j8",
@@ -42103,6 +42151,33 @@
            "encryption": "",
            "free": false,
            "satellite_ar": "ثور",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "ONE2 HD",
+         "countries": [
+          "Israel"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "4.0W",
+           "satellite": "Amos 4.0W",
+           "frequency": 11258,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "ONE 2 HD",
+           "kos_id": "",
+           "country": "Israel",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "عاموس",
            "source": "book"
           }
          ]
@@ -44817,122 +44892,6 @@
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/37",
      "matches": [
       {
-       "id": "5844657",
-       "kickoff": "2026-12-20T16:45:00+03:00",
-       "time_ar": "4:45 م",
-       "venue": "Stade du Hainaut",
-       "status": "EventScheduled",
-       "broadcast_on": [
-        "beIN SPORTS 8",
-        "beIN SPORTS MAX 5"
-       ],
-       "channels": [
-        {
-         "name": "beIN SPORTS 8",
-         "countries": [
-          "United Arab Emirates",
-          "Algeria",
-          "Bahrain",
-          "Chad",
-          "Djibouti",
-          "Egypt",
-          "Iran",
-          "Iraq",
-          "Jordan",
-          "Kuwait",
-          "Lebanon",
-          "Libya",
-          "Mauritania",
-          "Morocco",
-          "Oman",
-          "Palestine",
-          "Qatar",
-          "Saudi Arabia",
-          "Somalia",
-          "Sudan",
-          "Syria",
-          "Tunisia",
-          "Yemen"
-         ],
-         "arab_rights": true,
-         "free": false,
-         "sat": [
-          {
-           "position": "7.0W",
-           "satellite": "Nilesat 7.0W",
-           "frequency": 11054,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "beIN SPORTS 8",
-           "kos_id": "",
-           "country": "MENA",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "نايل سات",
-           "source": "book"
-          },
-          {
-           "position": "26.0E",
-           "satellite": "Badr 26.0E",
-           "frequency": 10810,
-           "polarization": "V",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "beIN SPORTS 8",
-           "kos_id": "",
-           "country": "Qatar",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "بدر / سهيل سات",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "beIN SPORTS MAX 5",
-         "countries": [
-          "France"
-         ],
-         "arab_rights": true,
-         "free": false,
-         "sat": [
-          {
-           "position": "19.2E",
-           "satellite": "Astra 19.2E",
-           "frequency": 12324,
-           "polarization": "V",
-           "symbol_rate": 29700,
-           "fec": "",
-           "standard": "",
-           "name": "beIN Sports MAX 5",
-           "kos_id": "",
-           "country": "",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "أسترا 19.2",
-           "source": "book"
-          }
-         ]
-        }
-       ],
-       "source_url": "https://www.livesoccertv.com/match/lille-vs-valenciennes/1eqrq",
-       "home": "فالنسيان",
-       "away": "ليل",
-       "home_en": "Valenciennes",
-       "away_en": "Lille",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/473",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v6/Competitors/478",
-       "s365_id": 4903568,
-       "round": "",
-       "arab": []
-      },
-      {
        "id": "5844637",
        "kickoff": "2026-12-20T16:45:00+03:00",
        "time_ar": "4:45 م",
@@ -45420,6 +45379,27 @@
        "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/8829",
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v5/Competitors/477",
        "s365_id": 4903556,
+       "round": "",
+       "arab": []
+      },
+      {
+       "id": "s365-4903568",
+       "kickoff": "2026-12-20T16:45:00+03:00",
+       "time_ar": "4:45 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [
+        "beIN SPORTS"
+       ],
+       "channels": [],
+       "source_url": "",
+       "home": "فالنسيان",
+       "away": "ليل",
+       "home_en": "Valenciennes",
+       "away_en": "Lille",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/473",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v6/Competitors/478",
+       "s365_id": 4903568,
        "round": "",
        "arab": []
       },
@@ -47712,7 +47692,35 @@
        "venue": "استاد القاهرة الدولي",
        "status": "",
        "broadcast_on": [],
-       "channels": [],
+       "channels": [
+        {
+         "name": "Sport 5 Live HD",
+         "countries": [
+          "Israel"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "4.0W",
+           "satellite": "Amos 4.0W",
+           "frequency": 11258,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "5LIVE HD",
+           "kos_id": "",
+           "country": "Israel",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "عاموس",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "",
        "home": "الأهلي",
        "away": "الرجاء البيضاوي",
@@ -47731,7 +47739,35 @@
        "venue": "",
        "status": "",
        "broadcast_on": [],
-       "channels": [],
+       "channels": [
+        {
+         "name": "5 Stars",
+         "countries": [
+          "Israel"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "4.0W",
+           "satellite": "Amos 4.0W",
+           "frequency": 11258,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "5STARS HD",
+           "kos_id": "",
+           "country": "Israel",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "عاموس",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "",
        "home": "اتحاد العاصمة",
        "away": "الصفاقسي",
@@ -47869,7 +47905,35 @@
        "venue": "",
        "status": "",
        "broadcast_on": [],
-       "channels": [],
+       "channels": [
+        {
+         "name": "ONE2 HD",
+         "countries": [
+          "Israel"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "4.0W",
+           "satellite": "Amos 4.0W",
+           "frequency": 11258,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "ONE 2 HD",
+           "kos_id": "",
+           "country": "Israel",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "عاموس",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "",
        "home": "سبورتينج خيخون",
        "away": "ليجانيس",
@@ -47888,7 +47952,35 @@
        "venue": "",
        "status": "",
        "broadcast_on": [],
-       "channels": [],
+       "channels": [
+        {
+         "name": "ONE2 HD",
+         "countries": [
+          "Israel"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "4.0W",
+           "satellite": "Amos 4.0W",
+           "frequency": 11258,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "ONE 2 HD",
+           "kos_id": "",
+           "country": "Israel",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "عاموس",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "",
        "home": "كاستييون",
        "away": "غرناطة",
@@ -47915,7 +48007,35 @@
        "venue": "",
        "status": "",
        "broadcast_on": [],
-       "channels": [],
+       "channels": [
+        {
+         "name": "Sport 2",
+         "countries": [
+          "Israel"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "4.0W",
+           "satellite": "Amos 4.0W",
+           "frequency": 11258,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Sport 2 HD",
+           "kos_id": "",
+           "country": "Israel",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "عاموس",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "",
        "home": "هبوعيل بئر سبع",
        "away": "هبوعيل رمات غان",
@@ -48080,7 +48200,35 @@
        "venue": "",
        "status": "",
        "broadcast_on": [],
-       "channels": [],
+       "channels": [
+        {
+         "name": "Sport 5 Live HD",
+         "countries": [
+          "Israel"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "4.0W",
+           "satellite": "Amos 4.0W",
+           "frequency": 11258,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "5LIVE HD",
+           "kos_id": "",
+           "country": "Israel",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "عاموس",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "",
        "home": "أبردين",
        "away": "سيلتيك",
@@ -48099,7 +48247,35 @@
        "venue": "",
        "status": "",
        "broadcast_on": [],
-       "channels": [],
+       "channels": [
+        {
+         "name": "Sport 5 Live HD",
+         "countries": [
+          "Israel"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "4.0W",
+           "satellite": "Amos 4.0W",
+           "frequency": 11258,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "5LIVE HD",
+           "kos_id": "",
+           "country": "Israel",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "عاموس",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "",
        "home": "رينجرز",
        "away": "هارت اوف ميدلوثيان",
@@ -48365,7 +48541,7 @@
     {
      "competition": "الدوري اليوناني الممتاز",
      "competition_en": "Super League",
-     "rank": 143,
+     "rank": 144,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/84",
      "matches": [
       {
@@ -48430,7 +48606,7 @@
     {
      "competition": "الدرجة الاولى",
      "competition_en": "liga FPD",
-     "rank": 145,
+     "rank": 146,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v7/Competitions/5056",
      "matches": [
       {
@@ -48704,7 +48880,7 @@
     {
      "competition": "الدوري المغربي القسم الثاني",
      "competition_en": "Botola 2",
-     "rank": 148,
+     "rank": 149,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/5651",
      "matches": [
       {
@@ -48731,7 +48907,7 @@
     {
      "competition": "الدوري السويسري - الدرجة الممتازة",
      "competition_en": "Super League",
-     "rank": 149,
+     "rank": 150,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/95",
      "matches": [
       {
@@ -48796,7 +48972,7 @@
     {
      "competition": "الرابطة التونسية المحترفة الأولى",
      "competition_en": "Division 1",
-     "rank": 152,
+     "rank": 153,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/554",
      "matches": [
       {
@@ -48880,13 +49056,13 @@
     {
      "competition": "ميتروبوليتانا ب",
      "competition_en": "Primera B Metropolitana",
-     "rank": 154,
+     "rank": 155,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v4/Competitions/5077",
      "matches": [
       {
        "id": "s365-4908404",
-       "kickoff": "2026-12-20T00:00:00+03:00",
-       "time_ar": "12:00 ص",
+       "kickoff": "2026-12-20T23:00:00+03:00",
+       "time_ar": "11:00 م",
        "venue": "",
        "status": "",
        "broadcast_on": [],
@@ -48907,7 +49083,7 @@
     {
      "competition": "ليغ تو",
      "competition_en": "League Two",
-     "rank": 156,
+     "rank": 157,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/3",
      "matches": [
       {
@@ -48934,7 +49110,7 @@
     {
      "competition": "الدوري البرتغالي الدرجة الثانية",
      "competition_en": "Liga Portugal 2",
-     "rank": 157,
+     "rank": 158,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v5/Competitions/74",
      "matches": [
       {
@@ -48999,7 +49175,7 @@
     {
      "competition": "الدوري الأسترالي للدرجة الأولى",
      "competition_en": "A-League",
-     "rank": 159,
+     "rank": 160,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/151",
      "matches": [
       {
@@ -49026,7 +49202,7 @@
     {
      "competition": "الدوري الروماني الدرجة الأولى",
      "competition_en": "Liga 1",
-     "rank": 160,
+     "rank": 161,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/136",
      "matches": [
       {
@@ -49072,7 +49248,7 @@
     {
      "competition": "الدوري الممتاز الجنوب أفريقي",
      "competition_en": "Premier League",
-     "rank": 161,
+     "rank": 162,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/414",
      "matches": [
       {
@@ -49131,32 +49307,13 @@
        "s365_id": 4795360,
        "round": "الجولة 14",
        "arab": []
-      },
-      {
-       "id": "s365-4795353",
-       "kickoff": "2026-12-20T19:00:00+03:00",
-       "time_ar": "7:00 م",
-       "venue": "ملعب تشاتسوورث",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "ديربان سيتي",
-       "away": "شيبا يونايتد",
-       "home_en": "Durban City",
-       "away_en": "Chippa United",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v4/Competitors/82528",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/9813",
-       "s365_id": 4795353,
-       "round": "الجولة 14",
-       "arab": []
       }
      ]
     },
     {
      "competition": "الدوري الكرواتي - الدرجة الأولى",
      "competition_en": "HNL",
-     "rank": 162,
+     "rank": 163,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v5/Competitions/158",
      "matches": [
       {
@@ -49183,7 +49340,7 @@
     {
      "competition": "الدوري الاندونيسي",
      "competition_en": "Super League",
-     "rank": 163,
+     "rank": 164,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/5431",
      "matches": [
       {
@@ -49229,7 +49386,7 @@
     {
      "competition": "الدوري الهندي الممتاز",
      "competition_en": "Indian Super League",
-     "rank": 167,
+     "rank": 169,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/6172",
      "matches": [
       {
@@ -49275,7 +49432,7 @@
     {
      "competition": "الدوري التايلاندي الممتاز",
      "competition_en": "Premier League",
-     "rank": 169,
+     "rank": 170,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/475",
      "matches": [
       {
@@ -49340,7 +49497,7 @@
     {
      "competition": "دوري الهوندوراس",
      "competition_en": "Liga Nacional",
-     "rank": 171,
+     "rank": 172,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/5071",
      "matches": [
       {
@@ -49367,7 +49524,7 @@
     {
      "competition": "الدوري التركي الدرجة الأولى",
      "competition_en": "1. Lig",
-     "rank": 172,
+     "rank": 173,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/81",
      "matches": [
       {
@@ -49432,7 +49589,7 @@
     {
      "competition": "الدوري الألماني الدرجة الثالثة",
      "competition_en": "3. Liga",
-     "rank": 173,
+     "rank": 174,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/34",
      "matches": [
       {
@@ -49497,7 +49654,7 @@
     {
      "competition": "دوري الدرجة الممتازة النيجيري",
      "competition_en": "NPFL",
-     "rank": 174,
+     "rank": 175,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/405",
      "matches": [
       {
@@ -49657,7 +49814,7 @@
     {
      "competition": "الدوري الوطني الأنجليزي",
      "competition_en": "National League",
-     "rank": 175,
+     "rank": 176,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/4",
      "matches": [
       {
@@ -49722,7 +49879,7 @@
     {
      "competition": "دوري الدرجة الثانية",
      "competition_en": "Challenger Pro League",
-     "rank": 176,
+     "rank": 177,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/6142",
      "matches": [
       {
@@ -49749,7 +49906,7 @@
     {
      "competition": "الدرجة الأولى",
      "competition_en": "OTP Bank Liga",
-     "rank": 177,
+     "rank": 178,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/137",
      "matches": [
       {
@@ -49943,180 +50100,9 @@
        "arab": []
       },
       {
-       "id": "s365-4848646",
-       "kickoff": "2026-12-20T18:30:00+03:00",
-       "time_ar": "6:30 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "دريمز",
-       "away": "Young Apostles",
-       "home_en": "Dream Fc",
-       "away_en": "Young Apostles",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/29043",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/82124",
-       "s365_id": 4848646,
-       "round": "الجولة 16",
-       "arab": []
-      },
-      {
-       "id": "s365-4848647",
-       "kickoff": "2026-12-20T18:30:00+03:00",
-       "time_ar": "6:30 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "Vision",
-       "away": "أشانتي كوتوكو",
-       "home_en": "Vision",
-       "away_en": "Asante Kotoko",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/82123",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/8968",
-       "s365_id": 4848647,
-       "round": "الجولة 16",
-       "arab": []
-      },
-      {
-       "id": "s365-4848648",
-       "kickoff": "2026-12-20T18:30:00+03:00",
-       "time_ar": "6:30 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "بيبياني جولد ستارز",
-       "away": "بيريكوم تشلسي",
-       "home_en": "Bibiani Gold Stars FC",
-       "away_en": "Berekum Chelsea",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/19721",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/8981",
-       "s365_id": 4848648,
-       "round": "الجولة 16",
-       "arab": []
-      },
-      {
-       "id": "s365-4848649",
-       "kickoff": "2026-12-20T18:30:00+03:00",
-       "time_ar": "6:30 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "Bechem United",
-       "away": "ميدياما",
-       "home_en": "Bechem United",
-       "away_en": "Medeama SC",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/8975",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/8982",
-       "s365_id": 4848649,
-       "round": "الجولة 16",
-       "arab": []
-      },
-      {
-       "id": "s365-4848650",
-       "kickoff": "2026-12-20T18:30:00+03:00",
-       "time_ar": "6:30 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "Basake Holy Stars FC",
-       "away": "أدوانا ستارز",
-       "home_en": "Basake Holy Stars FC",
-       "away_en": "Aduana Stars",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/82122",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/8977",
-       "s365_id": 4848650,
-       "round": "الجولة 16",
-       "arab": []
-      },
-      {
-       "id": "s365-4848651",
-       "kickoff": "2026-12-20T18:30:00+03:00",
-       "time_ar": "6:30 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "Karela",
-       "away": "Heart of Lions",
-       "home_en": "Karela",
-       "away_en": "Heart of Lions",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/51185",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/8976",
-       "s365_id": 4848651,
-       "round": "الجولة 16",
-       "arab": []
-      },
-      {
-       "id": "s365-4891802",
-       "kickoff": "2026-12-20T18:30:00+03:00",
-       "time_ar": "6:30 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "هارتس اوف اوك",
-       "away": "اشانتي جولد",
-       "home_en": "Hearts of Oak",
-       "away_en": "Ashanti Gold",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/8983",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/8970",
-       "s365_id": 4891802,
-       "round": "الجولة 16",
-       "arab": []
-      },
-      {
-       "id": "s365-4891803",
-       "kickoff": "2026-12-20T18:30:00+03:00",
-       "time_ar": "6:30 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "Debibi",
-       "away": "سامارتكس",
-       "home_en": "Debibi",
-       "away_en": "Samartex",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/73627",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/24978",
-       "s365_id": 4891803,
-       "round": "الجولة 16",
-       "arab": []
-      },
-      {
-       "id": "s365-4891804",
-       "kickoff": "2026-12-20T18:30:00+03:00",
-       "time_ar": "6:30 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "Port City",
-       "away": "Swedru All Blacks",
-       "home_en": "Port City",
-       "away_en": "Swedru All Blacks",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/96534",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/90196",
-       "s365_id": 4891804,
-       "round": "الجولة 16",
-       "arab": []
-      },
-      {
        "id": "s365-4788965",
-       "kickoff": "2026-12-20T19:00:00+03:00",
-       "time_ar": "7:00 م",
+       "kickoff": "2026-12-20T18:00:00+03:00",
+       "time_ar": "6:00 م",
        "venue": "",
        "status": "",
        "broadcast_on": [],
@@ -50156,7 +50142,7 @@
     {
      "competition": "الدوري الإماراتي الدرجة الأولى",
      "competition_en": "Division 1",
-     "rank": 178,
+     "rank": 179,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/5449",
      "matches": [
       {
@@ -50221,7 +50207,7 @@
     {
      "competition": "الدوري القبرصي - الدرجة الأولى",
      "competition_en": "Cyta Championship",
-     "rank": 180,
+     "rank": 181,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/160",
      "matches": [
       {
@@ -50286,7 +50272,7 @@
     {
      "competition": "الدوري الممتاز",
      "competition_en": "First Division",
-     "rank": 181,
+     "rank": 182,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/6108",
      "matches": [
       {
@@ -50484,7 +50470,7 @@
     {
      "competition": "الدوري القطري الدرجة الثانية",
      "competition_en": "Q League",
-     "rank": 185,
+     "rank": 186,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/5831",
      "matches": [
       {
@@ -50503,44 +50489,6 @@
        "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/13343",
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/7082",
        "s365_id": 4816646,
-       "round": "الجولة 10",
-       "arab": []
-      },
-      {
-       "id": "s365-4816647",
-       "kickoff": "2026-12-20T18:00:00+03:00",
-       "time_ar": "6:00 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "الخريطيات",
-       "away": "معيذر",
-       "home_en": "Al Kharitiyat",
-       "away_en": "Muaither",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/7078",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/13313",
-       "s365_id": 4816647,
-       "round": "الجولة 10",
-       "arab": []
-      },
-      {
-       "id": "s365-4816648",
-       "kickoff": "2026-12-20T18:00:00+03:00",
-       "time_ar": "6:00 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "مسيمير",
-       "away": "الوعب",
-       "home_en": "Mesaimeer SC",
-       "away_en": "Al Waab",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/16639",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v6/Competitors/57283",
-       "s365_id": 4816648,
        "round": "الجولة 10",
        "arab": []
       },
@@ -50587,7 +50535,7 @@
     {
      "competition": "دوري الدرجة الثالثة الإيطالي",
      "competition_en": "Serie C",
-     "rank": 188,
+     "rank": 189,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/6168",
      "matches": [
       {
@@ -50842,7 +50790,7 @@
     {
      "competition": "الدوري الماليزي",
      "competition_en": "Liga Super",
-     "rank": 190,
+     "rank": 191,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/5432",
      "matches": [
       {
@@ -50869,7 +50817,7 @@
     {
      "competition": "الدوري اليوناني الدرجة الأولى",
      "competition_en": "Super League 2",
-     "rank": 193,
+     "rank": 194,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/86",
      "matches": [
       {
@@ -50915,7 +50863,7 @@
     {
      "competition": "الدوري الاولى ",
      "competition_en": "Premier League",
-     "rank": 213,
+     "rank": 215,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/5799",
      "matches": [
       {
@@ -50961,7 +50909,7 @@
     {
      "competition": "V-الدوري",
      "competition_en": "V- League 1",
-     "rank": 214,
+     "rank": 216,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v4/Competitions/652",
      "matches": [
       {
@@ -50988,7 +50936,7 @@
     {
      "competition": "كأس الأبطال",
      "competition_en": "Trofeo de Campeones",
-     "rank": 215,
+     "rank": 217,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v7/Competitions/7285",
      "matches": [
       {
@@ -51015,7 +50963,7 @@
     {
      "competition": "Paulista Women",
      "competition_en": "Paulista Women",
-     "rank": 216,
+     "rank": 218,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7762",
      "matches": [
       {
@@ -51042,7 +50990,7 @@
     {
      "competition": "دوري أنغولا الممتاز",
      "competition_en": "Liga Unitel Girabola",
-     "rank": 225,
+     "rank": 227,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7337",
      "matches": [
       {
@@ -51107,7 +51055,7 @@
     {
      "competition": "الدوري الإسباني الدرجة الثالثة",
      "competition_en": "Primera Division RFEF",
-     "rank": 228,
+     "rank": 230,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7865",
      "matches": [
       {
@@ -51286,9 +51234,28 @@
     {
      "competition": "دوري ساحل العاج الدرجة الأولى",
      "competition_en": "Ligue 1",
-     "rank": 229,
+     "rank": 231,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7302",
      "matches": [
+      {
+       "id": "s365-4924102",
+       "kickoff": "2026-12-20T18:30:00+03:00",
+       "time_ar": "6:30 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "Yamoussoukro FC",
+       "away": "Tchologo",
+       "home_en": "Yamoussoukro FC",
+       "away_en": "Tchologo",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/98228",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/90312",
+       "s365_id": 4924102,
+       "round": "الجولة 10",
+       "arab": []
+      },
       {
        "id": "s365-4924103",
        "kickoff": "2026-12-20T18:30:00+03:00",
@@ -51364,32 +51331,13 @@
        "s365_id": 4924106,
        "round": "الجولة 10",
        "arab": []
-      },
-      {
-       "id": "s365-4924102",
-       "kickoff": "2026-12-20T19:00:00+03:00",
-       "time_ar": "7:00 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "Yamoussoukro FC",
-       "away": "Tchologo",
-       "home_en": "Yamoussoukro FC",
-       "away_en": "Tchologo",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/98228",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/90312",
-       "s365_id": 4924102,
-       "round": "الجولة 10",
-       "arab": []
       }
      ]
     },
     {
      "competition": "دوري ميانمار - الدرجة الأولى",
      "competition_en": "National League",
-     "rank": 230,
+     "rank": 232,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/7299",
      "matches": [
       {
@@ -51435,7 +51383,7 @@
     {
      "competition": "كأس QSL",
      "competition_en": "QSL Cup",
-     "rank": 231,
+     "rank": 233,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v5/Competitions/7653",
      "matches": [
       {
@@ -51475,13 +51423,32 @@
        "s365_id": 4850763,
        "round": "الجولة 3",
        "arab": []
+      },
+      {
+       "id": "s365-4850766",
+       "kickoff": "2026-12-20T18:30:00+03:00",
+       "time_ar": "6:30 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "الريان",
+       "away": "الخريطيات",
+       "home_en": "Al Rayyan",
+       "away_en": "Al Kharitiyat",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/7077",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/7078",
+       "s365_id": 4850766,
+       "round": "الجولة 3",
+       "arab": []
       }
      ]
     },
     {
      "competition": "الدرجة الرابعة - تصفيات",
      "competition_en": "3. Lig",
-     "rank": 232,
+     "rank": 234,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/6364",
      "matches": [
       {
@@ -51641,7 +51608,7 @@
     {
      "competition": "U18 Friendly International",
      "competition_en": "U18 Friendly International",
-     "rank": 234,
+     "rank": 236,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/7943",
      "matches": [
       {
@@ -51668,7 +51635,7 @@
     {
      "competition": "Segunda RFEF ",
      "competition_en": "Segunda RFEF ",
-     "rank": 235,
+     "rank": 237,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v4/Competitions/7741",
      "matches": [
       {
@@ -52128,25 +52095,6 @@
        "arab": []
       },
       {
-       "id": "s365-4754718",
-       "kickoff": "2026-12-20T20:00:00+03:00",
-       "time_ar": "8:00 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "كالاموتشا",
-       "away": "خيتافي ب",
-       "home_en": "Calamocha",
-       "away_en": "Getafe B",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/53763",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/9233",
-       "s365_id": 4754718,
-       "round": "الجولة 16",
-       "arab": []
-      },
-      {
        "id": "s365-4754721",
        "kickoff": "2026-12-20T20:00:00+03:00",
        "time_ar": "8:00 م",
@@ -52208,7 +52156,7 @@
     {
      "competition": "كأس ملك البحرين",
      "competition_en": "King's Cup",
-     "rank": 236,
+     "rank": 238,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7184",
      "matches": [
       {
@@ -52252,9 +52200,112 @@
      ]
     },
     {
+     "competition": "Ligue 1",
+     "competition_en": "Ligue 1",
+     "rank": 239,
+     "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/7700",
+     "matches": [
+      {
+       "id": "s365-4924718",
+       "kickoff": "2026-12-20T19:30:00+03:00",
+       "time_ar": "7:30 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "بايكاين",
+       "away": "Gorée",
+       "home_en": "AS Pikine",
+       "away_en": "Gorée",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/18371",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/28345",
+       "s365_id": 4924718,
+       "round": "الجولة 10",
+       "arab": []
+      },
+      {
+       "id": "s365-4924719",
+       "kickoff": "2026-12-20T19:30:00+03:00",
+       "time_ar": "7:30 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "Guédiawaye Fc",
+       "away": "ديامبارز",
+       "home_en": "Guédiawaye Fc",
+       "away_en": "ASC Diambars",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/23542",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/18375",
+       "s365_id": 4924719,
+       "round": "الجولة 10",
+       "arab": []
+      },
+      {
+       "id": "s365-4924720",
+       "kickoff": "2026-12-20T19:30:00+03:00",
+       "time_ar": "7:30 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "تونغيث",
+       "away": "Essamaye FC",
+       "home_en": "Teungueth",
+       "away_en": "Essamaye FC",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/45885",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/97231",
+       "s365_id": 4924720,
+       "round": "الجولة 10",
+       "arab": []
+      },
+      {
+       "id": "s365-4924721",
+       "kickoff": "2026-12-20T19:30:00+03:00",
+       "time_ar": "7:30 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "Us Ouakam",
+       "away": "Stade Mbour",
+       "home_en": "Us Ouakam",
+       "away_en": "Stade Mbour",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/18363",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/18365",
+       "s365_id": 4924721,
+       "round": "الجولة 10",
+       "arab": []
+      },
+      {
+       "id": "s365-4924810",
+       "kickoff": "2026-12-20T19:30:00+03:00",
+       "time_ar": "7:30 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "كاسا سبورت",
+       "away": "جراف",
+       "home_en": "Casa Sport",
+       "away_en": "Jaraaf",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/18372",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/28346",
+       "s365_id": 4924810,
+       "round": "",
+       "arab": []
+      }
+     ]
+    },
+    {
      "competition": "كأس السوبر القطري الإماراتي",
      "competition_en": "Qatar-UAE Super Cup",
-     "rank": 237,
+     "rank": 240,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/8094",
      "matches": [
       {
@@ -52281,7 +52332,7 @@
     {
      "competition": "الدوري الألباني -الدرجة الأولى",
      "competition_en": "Kategoria e Parë",
-     "rank": 243,
+     "rank": 246,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/7540",
      "matches": [
       {
@@ -52327,7 +52378,7 @@
     {
      "competition": "Liga BPI",
      "competition_en": "Liga BPI",
-     "rank": 247,
+     "rank": 250,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/7855",
      "matches": [
       {
@@ -52354,7 +52405,7 @@
     {
      "competition": "الدوري البرتغالي الدرجة الثالثة",
      "competition_en": "Liga 3",
-     "rank": 248,
+     "rank": 251,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v4/Competitions/7927",
      "matches": [
       {
@@ -52457,7 +52508,7 @@
     {
      "competition": "Division 3",
      "competition_en": "Division 3",
-     "rank": 254,
+     "rank": 257,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/8248",
      "matches": [
       {
@@ -52503,7 +52554,7 @@
     {
      "competition": "Campionato",
      "competition_en": "Campionato",
-     "rank": 256,
+     "rank": 259,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/7734",
      "matches": [
       {
@@ -52587,7 +52638,7 @@
     {
      "competition": "2. Lig",
      "competition_en": "2. Lig",
-     "rank": 257,
+     "rank": 260,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/8587",
      "matches": [
       {
@@ -52785,7 +52836,7 @@
     {
      "competition": "Ligue Haitienne",
      "competition_en": "Ligue Haitienne",
-     "rank": 259,
+     "rank": 262,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1794170836/Competitions/8536",
      "matches": [
       {
@@ -53839,7 +53890,35 @@
        "broadcast_on": [
         "beIN SPORTS"
        ],
-       "channels": [],
+       "channels": [
+        {
+         "name": "ONE Sports",
+         "countries": [
+          "Israel"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "4.0W",
+           "satellite": "Amos 4.0W",
+           "frequency": 11258,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "ONE HD",
+           "kos_id": "",
+           "country": "Israel",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "عاموس",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "",
        "home": "أتلتيك بلباو",
        "away": "ريال بيتيس",
@@ -53866,7 +53945,35 @@
        "venue": "",
        "status": "",
        "broadcast_on": [],
-       "channels": [],
+       "channels": [
+        {
+         "name": "Sport 2",
+         "countries": [
+          "Israel"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "4.0W",
+           "satellite": "Amos 4.0W",
+           "frequency": 11258,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Sport 2 HD",
+           "kos_id": "",
+           "country": "Israel",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "عاموس",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "",
        "home": "ريو آفي",
        "away": "بنفيكا",
@@ -54559,7 +54666,7 @@
     {
      "competition": "الدرجة الممتازة",
      "competition_en": "National League",
-     "rank": 151,
+     "rank": 152,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v4/Competitions/43",
      "matches": [
       {
@@ -54569,7 +54676,35 @@
        "venue": "",
        "status": "",
        "broadcast_on": [],
-       "channels": [],
+       "channels": [
+        {
+         "name": "Sport 5+ HD",
+         "countries": [
+          "Israel"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "4.0W",
+           "satellite": "Amos 4.0W",
+           "frequency": 11258,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "5PLUS HD",
+           "kos_id": "",
+           "country": "Israel",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "عاموس",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "",
        "home": "مكابي كافيليو يافا",
        "away": "النادي الرياضي اشدود",
@@ -54588,7 +54723,35 @@
        "venue": "",
        "status": "",
        "broadcast_on": [],
-       "channels": [],
+       "channels": [
+        {
+         "name": "5 Stars",
+         "countries": [
+          "Israel"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "4.0W",
+           "satellite": "Amos 4.0W",
+           "frequency": 11258,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "5STARS HD",
+           "kos_id": "",
+           "country": "Israel",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "عاموس",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "",
        "home": "هابوعيل كفار شاليم",
        "away": "بني يهودا",
@@ -54607,7 +54770,35 @@
        "venue": "",
        "status": "",
        "broadcast_on": [],
-       "channels": [],
+       "channels": [
+        {
+         "name": "Sport 5 Live HD",
+         "countries": [
+          "Israel"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "4.0W",
+           "satellite": "Amos 4.0W",
+           "frequency": 11258,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "5LIVE HD",
+           "kos_id": "",
+           "country": "Israel",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "عاموس",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "",
        "home": "عيروني موديعين",
        "away": "هبوعيل كفار سابا",
@@ -54624,7 +54815,7 @@
     {
      "competition": "الدوري الأسترالي للدرجة الأولى",
      "competition_en": "A-League",
-     "rank": 159,
+     "rank": 160,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/151",
      "matches": [
       {
@@ -54651,7 +54842,7 @@
     {
      "competition": "الدوري العماني",
      "competition_en": "Professional League",
-     "rank": 160,
+     "rank": 161,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/5480",
      "matches": [
       {
@@ -54716,7 +54907,7 @@
     {
      "competition": "الدوري الروماني الدرجة الأولى",
      "competition_en": "Liga 1",
-     "rank": 161,
+     "rank": 162,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/136",
      "matches": [
       {
@@ -54743,7 +54934,7 @@
     {
      "competition": "الدوري الاندونيسي",
      "competition_en": "Super League",
-     "rank": 164,
+     "rank": 165,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/5431",
      "matches": [
       {
@@ -54770,7 +54961,7 @@
     {
      "competition": "الدوري الهندي الممتاز",
      "competition_en": "Indian Super League",
-     "rank": 168,
+     "rank": 170,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/6172",
      "matches": [
       {
@@ -54797,7 +54988,7 @@
     {
      "competition": "الدوري التركي الدرجة الأولى",
      "competition_en": "1. Lig",
-     "rank": 173,
+     "rank": 174,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/81",
      "matches": [
       {
@@ -54843,7 +55034,7 @@
     {
      "competition": "دوري الدرجة الممتازة النيجيري",
      "competition_en": "NPFL",
-     "rank": 175,
+     "rank": 176,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/405",
      "matches": [
       {
@@ -54870,7 +55061,7 @@
     {
      "competition": "دوري جواتيمالا",
      "competition_en": "Liga Nacional",
-     "rank": 180,
+     "rank": 181,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/6211",
      "matches": [
       {
@@ -54897,7 +55088,7 @@
     {
      "competition": "الدوري القبرصي - الدرجة الأولى",
      "competition_en": "Cyta Championship",
-     "rank": 181,
+     "rank": 182,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/160",
      "matches": [
       {
@@ -54924,7 +55115,7 @@
     {
      "competition": "الرابطة التونسية المحترفة الثانية",
      "competition_en": "Division 2",
-     "rank": 185,
+     "rank": 186,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/555",
      "matches": [
       {
@@ -55084,7 +55275,7 @@
     {
      "competition": "الدرجة الاولى",
      "competition_en": "Premier League",
-     "rank": 188,
+     "rank": 189,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/5798",
      "matches": [
       {
@@ -55263,7 +55454,7 @@
     {
      "competition": "الدوري اليوناني الدرجة الأولى",
      "competition_en": "Super League 2",
-     "rank": 195,
+     "rank": 196,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/86",
      "matches": [
       {
@@ -55309,7 +55500,7 @@
     {
      "competition": "الدوري الممتاز",
      "competition_en": "Premier League",
-     "rank": 196,
+     "rank": 197,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/7318",
      "matches": [
       {
@@ -55374,7 +55565,7 @@
     {
      "competition": "الدوري الجنوبي لكرة القدم",
      "competition_en": "Non League Premier",
-     "rank": 197,
+     "rank": 198,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/5677",
      "matches": [
       {
@@ -55401,7 +55592,7 @@
     {
      "competition": "PL International Cup",
      "competition_en": "PL International Cup",
-     "rank": 200,
+     "rank": 201,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/7062",
      "matches": [
       {
@@ -55428,7 +55619,7 @@
     {
      "competition": "V-الدوري",
      "competition_en": "V- League 1",
-     "rank": 216,
+     "rank": 218,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v4/Competitions/652",
      "matches": [
       {
@@ -55512,7 +55703,7 @@
     {
      "competition": "دوري ميانمار - الدرجة الأولى",
      "competition_en": "National League",
-     "rank": 232,
+     "rank": 234,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/7299",
      "matches": [
       {
@@ -55539,7 +55730,7 @@
     {
      "competition": "كأس QSL",
      "competition_en": "QSL Cup",
-     "rank": 233,
+     "rank": 235,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v5/Competitions/7653",
      "matches": [
       {
@@ -55562,25 +55753,6 @@
        "arab": []
       },
       {
-       "id": "s365-4850815",
-       "kickoff": "2026-12-21T18:30:00+03:00",
-       "time_ar": "6:30 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "لوسيل",
-       "away": "الغرافة",
-       "home_en": "Lusail Sports Club",
-       "away_en": "Al Gharafa",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v7/Competitors/57190",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/6993",
-       "s365_id": 4850815,
-       "round": "الجولة 3",
-       "arab": []
-      },
-      {
        "id": "s365-4850762",
        "kickoff": "2026-12-21T18:30:00+03:00",
        "time_ar": "6:30 م",
@@ -55598,13 +55770,32 @@
        "s365_id": 4850762,
        "round": "الجولة 3",
        "arab": []
+      },
+      {
+       "id": "s365-4850815",
+       "kickoff": "2026-12-21T18:30:00+03:00",
+       "time_ar": "6:30 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "لوسيل",
+       "away": "الغرافة",
+       "home_en": "Lusail Sports Club",
+       "away_en": "Al Gharafa",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v7/Competitors/57190",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/6993",
+       "s365_id": 4850815,
+       "round": "الجولة 3",
+       "arab": []
       }
      ]
     },
     {
      "competition": "كأس ملك البحرين",
      "competition_en": "King's Cup",
-     "rank": 238,
+     "rank": 240,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7184",
      "matches": [
       {
@@ -56900,7 +57091,7 @@
     {
      "competition": "الدوري السوري الممتاز",
      "competition_en": "Syrian Premier League",
-     "rank": 148,
+     "rank": 149,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v7/Competitions/564",
      "matches": [
       {
@@ -56984,7 +57175,7 @@
     {
      "competition": "الرابطة التونسية المحترفة الأولى",
      "competition_en": "Division 1",
-     "rank": 154,
+     "rank": 155,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/554",
      "matches": [
       {
@@ -57011,7 +57202,7 @@
     {
      "competition": "الدوري البرتغالي الدرجة الثانية",
      "competition_en": "Liga Portugal 2",
-     "rank": 159,
+     "rank": 160,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v5/Competitions/74",
      "matches": [
       {
@@ -57057,7 +57248,7 @@
     {
      "competition": "الدوري العماني",
      "competition_en": "Professional League",
-     "rank": 162,
+     "rank": 163,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/5480",
      "matches": [
       {
@@ -57122,7 +57313,7 @@
     {
      "competition": "الدوري الممتاز الجنوب أفريقي",
      "competition_en": "Premier League",
-     "rank": 164,
+     "rank": 165,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/414",
      "matches": [
       {
@@ -57149,7 +57340,7 @@
     {
      "competition": "الدوري الاندونيسي",
      "competition_en": "Super League",
-     "rank": 166,
+     "rank": 167,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/5431",
      "matches": [
       {
@@ -57252,7 +57443,7 @@
     {
      "competition": "الدوري الهندي الممتاز",
      "competition_en": "Indian Super League",
-     "rank": 170,
+     "rank": 172,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/6172",
      "matches": [
       {
@@ -57298,7 +57489,7 @@
     {
      "competition": "الدوري التايلاندي الممتاز",
      "competition_en": "Premier League",
-     "rank": 172,
+     "rank": 173,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/475",
      "matches": [
       {
@@ -57344,7 +57535,7 @@
     {
      "competition": "الرابطة التونسية المحترفة الثانية",
      "competition_en": "Division 2",
-     "rank": 187,
+     "rank": 188,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/555",
      "matches": [
       {
@@ -57409,7 +57600,7 @@
     {
      "competition": "الدرجة الاولى",
      "competition_en": "Premier League",
-     "rank": 190,
+     "rank": 191,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/5798",
      "matches": [
       {
@@ -57550,7 +57741,7 @@
     {
      "competition": "كأس رابطة الأندية الإنجليزية المحترفة",
      "competition_en": "EFL Trophy",
-     "rank": 198,
+     "rank": 199,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/6986",
      "matches": [
       {
@@ -57596,7 +57787,7 @@
     {
      "competition": "الدوري الجنوبي لكرة القدم",
      "competition_en": "Non League Premier",
-     "rank": 200,
+     "rank": 201,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/5677",
      "matches": [
       {
@@ -57623,7 +57814,7 @@
     {
      "competition": "دوري أزادكان",
      "competition_en": "Azadegan League",
-     "rank": 212,
+     "rank": 213,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/5815",
      "matches": [
       {
@@ -57669,7 +57860,7 @@
     {
      "competition": "V-الدوري",
      "competition_en": "V- League 1",
-     "rank": 219,
+     "rank": 221,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v4/Competitions/652",
      "matches": [
       {
@@ -57715,7 +57906,7 @@
     {
      "competition": "Liga Revelacao U23",
      "competition_en": "Liga Revelacao U23",
-     "rank": 229,
+     "rank": 231,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/7260",
      "matches": [
       {
@@ -58463,7 +58654,7 @@
     {
      "competition": "الدوري السوري الممتاز",
      "competition_en": "Syrian Premier League",
-     "rank": 150,
+     "rank": 151,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v7/Competitions/564",
      "matches": [
       {
@@ -58547,7 +58738,7 @@
     {
      "competition": "الرابطة التونسية المحترفة الأولى",
      "competition_en": "Division 1",
-     "rank": 156,
+     "rank": 157,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/554",
      "matches": [
       {
@@ -58574,7 +58765,7 @@
     {
      "competition": "الدوري البرتغالي الدرجة الثانية",
      "competition_en": "Liga Portugal 2",
-     "rank": 161,
+     "rank": 162,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v5/Competitions/74",
      "matches": [
       {
@@ -58618,9 +58809,36 @@
      ]
     },
     {
+     "competition": "الدوري الممتاز الجنوب أفريقي",
+     "competition_en": "Premier League",
+     "rank": 167,
+     "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/414",
+     "matches": [
+      {
+       "id": "s365-4795353",
+       "kickoff": "2026-12-23T20:30:00+03:00",
+       "time_ar": "8:30 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "ديربان سيتي",
+       "away": "شيبا يونايتد",
+       "home_en": "Durban City",
+       "away_en": "Chippa United",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v4/Competitors/82528",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/9813",
+       "s365_id": 4795353,
+       "round": "الجولة 14",
+       "arab": []
+      }
+     ]
+    },
+    {
      "competition": "الدوري الاندونيسي",
      "competition_en": "Super League",
-     "rank": 168,
+     "rank": 169,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/5431",
      "matches": [
       {
@@ -58666,7 +58884,7 @@
     {
      "competition": "الدوري اللبناني",
      "competition_en": "Premier League",
-     "rank": 170,
+     "rank": 171,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/566",
      "matches": [
       {
@@ -58758,7 +58976,7 @@
     {
      "competition": "الدوري التايلاندي الممتاز",
      "competition_en": "Premier League",
-     "rank": 174,
+     "rank": 175,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/475",
      "matches": [
       {
@@ -58823,7 +59041,7 @@
     {
      "competition": "الكاس اليوناني",
      "competition_en": "Greece Cup",
-     "rank": 175,
+     "rank": 176,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/87",
      "matches": [
       {
@@ -58907,7 +59125,7 @@
     {
      "competition": "الدوري الأسكتلندي الدرجة الأولى",
      "competition_en": "Scottish Championship",
-     "rank": 176,
+     "rank": 177,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/62",
      "matches": [
       {
@@ -58953,7 +59171,7 @@
     {
      "competition": "الدوري الممتاز",
      "competition_en": "Abissnet Superiore",
-     "rank": 188,
+     "rank": 189,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/5794",
      "matches": [
       {
@@ -59037,7 +59255,7 @@
     {
      "competition": "كأس",
      "competition_en": "Emperors Cup",
-     "rank": 195,
+     "rank": 196,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/149",
      "matches": [
       {
@@ -59121,7 +59339,7 @@
     {
      "competition": "الدوري الماليزي",
      "competition_en": "Liga Super",
-     "rank": 198,
+     "rank": 199,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/5432",
      "matches": [
       {
@@ -59167,7 +59385,7 @@
     {
      "competition": "الدرجة الاولى",
      "competition_en": "Premier League",
-     "rank": 212,
+     "rank": 213,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/6995",
      "matches": [
       {
@@ -59289,7 +59507,7 @@
     {
      "competition": "دوري أزادكان",
      "competition_en": "Azadegan League",
-     "rank": 216,
+     "rank": 217,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/5815",
      "matches": [
       {
@@ -59411,7 +59629,7 @@
     {
      "competition": "الدوري الأسكتلندي الدرجة الثانية",
      "competition_en": "League One",
-     "rank": 228,
+     "rank": 230,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/66",
      "matches": [
       {
@@ -59457,7 +59675,7 @@
     {
      "competition": "الدوري الأسكتلندي الدرجة الثالثة",
      "competition_en": "League Two",
-     "rank": 232,
+     "rank": 234,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/67",
      "matches": [
       {
@@ -59503,7 +59721,7 @@
     {
      "competition": "دوري أنغولا الممتاز",
      "competition_en": "Liga Unitel Girabola",
-     "rank": 234,
+     "rank": 236,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7337",
      "matches": [
       {
@@ -59530,7 +59748,7 @@
     {
      "competition": "Primera Division Women",
      "competition_en": "Primera Division Women",
-     "rank": 249,
+     "rank": 252,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/7546",
      "matches": [
       {
@@ -59557,7 +59775,7 @@
     {
      "competition": "الدوري الألباني -الدرجة الأولى",
      "competition_en": "Kategoria e Parë",
-     "rank": 253,
+     "rank": 256,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/7540",
      "matches": [
       {
@@ -59584,7 +59802,7 @@
     {
      "competition": "Premiere Division",
      "competition_en": "Premiere Division",
-     "rank": 262,
+     "rank": 265,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/8063",
      "matches": [
       {
@@ -59611,7 +59829,7 @@
     {
      "competition": "Ligue Haitienne",
      "competition_en": "Ligue Haitienne",
-     "rank": 269,
+     "rank": 272,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1794170836/Competitions/8536",
      "matches": [
       {
