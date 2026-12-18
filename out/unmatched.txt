@@ -3,6 +3,7 @@
 222 Hub Premier 2	Singapore
 223 Hub Premier 3	Singapore
 5MAX	Israel
+6th Algeria	عربي
 ANTV	Indonesia
 Almanasa	Iraq
 Amazon Prime Video	Great Britain
@@ -336,7 +337,6 @@ Vamos 3	Spain
 Vision+	Indonesia, Papua New Guinea, Timor-leste
 Watch ESPN	Netherlands
 Watch ESPN Netherlands	Netherlands
-Win Sports	Colombia
 Win+ Futbol	Colombia
 Xsports	Brazil
 YouTube	International
