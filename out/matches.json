@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-19T11:19:06+03:00",
+ "generated": "2026-12-19T18:36:29+03:00",
  "timezone": "Asia/Baghdad",
  "satellites": [
   {
    "position": "7.0W",
    "name_ar": "نايل سات",
-   "channels": 61
+   "channels": 58
   },
   {
    "position": "26.0E",
    "name_ar": "بدر / سهيل سات",
-   "channels": 58
+   "channels": 55
   },
   {
    "position": "13.0E",
@@ -580,23 +580,23 @@
    "rank": 175
   },
   {
+   "name_ar": "الدوري الهندي للمحترفين",
+   "name_en": "I-League",
+   "rank": 176
+  },
+  {
    "name_ar": "الدوري السوبر",
    "name_en": "Superliga",
-   "rank": 177
+   "rank": 178
   },
   {
    "name_ar": "الدوري الاولى ",
    "name_en": "Premier League",
-   "rank": 179
+   "rank": 180
   },
   {
    "name_ar": "الدرجة الاولى",
    "name_en": "Premier League",
-   "rank": 182
-  },
-  {
-   "name_ar": "الدوري الثالث",
-   "name_en": "Tweede Divisie",
    "rank": 183
   },
   {
@@ -605,18 +605,18 @@
    "rank": 183
   },
   {
+   "name_ar": "الدوري الثالث",
+   "name_en": "Tweede Divisie",
+   "rank": 184
+  },
+  {
    "name_ar": "الدوري الأسكتلندي الدرجة الثانية",
    "name_en": "League One",
-   "rank": 184
+   "rank": 185
   },
   {
    "name_ar": "الدوري الممتاز",
    "name_en": "Premier League",
-   "rank": 185
-  },
-  {
-   "name_ar": "بطولة إيرلندا الشمالية",
-   "name_en": "NIFL Championship",
    "rank": 186
   },
   {
@@ -630,54 +630,59 @@
    "rank": 187
   },
   {
+   "name_ar": "بطولة إيرلندا الشمالية",
+   "name_en": "NIFL Championship",
+   "rank": 187
+  },
+  {
    "name_ar": "الدوري الأسكتلندي الدرجة الثالثة",
    "name_en": "League Two",
-   "rank": 188
+   "rank": 189
   },
   {
    "name_ar": "دوري أنغولا الممتاز",
    "name_en": "Liga Unitel Girabola",
-   "rank": 190
+   "rank": 191
   },
   {
    "name_ar": "الدوري الإسباني الدرجة الثالثة",
    "name_en": "Primera Division RFEF",
-   "rank": 192
+   "rank": 193
   },
   {
    "name_ar": "دوري ساحل العاج الدرجة الأولى",
    "name_en": "Ligue 1",
-   "rank": 193
+   "rank": 194
   },
   {
    "name_ar": "V-الدوري",
    "name_en": "V- League 1",
-   "rank": 194
+   "rank": 195
   },
   {
    "name_ar": "دوري ميانمار - الدرجة الأولى",
    "name_en": "National League",
-   "rank": 194
+   "rank": 195
   },
   {
    "name_ar": "كأس QSL",
    "name_en": "QSL Cup",
-   "rank": 195
+   "rank": 196
   },
   {
    "name_ar": "كأس الأبطال",
    "name_en": "Trofeo de Campeones",
-   "rank": 195
+   "rank": 196
   },
   {
    "name_ar": "Paulista Women",
    "name_en": "Paulista Women",
-   "rank": 196
+   "rank": 197
   },
   {
    "name_ar": "الدرجة الرابعة - تصفيات",
    "name_en": "3. Lig",
-   "rank": 196
+   "rank": 197
   },
   {
    "name_ar": "دوري أزادكان",
@@ -687,117 +692,117 @@
   {
    "name_ar": "Segunda RFEF ",
    "name_en": "Segunda RFEF ",
-   "rank": 198
+   "rank": 199
   },
   {
    "name_ar": "كأس ملك البحرين",
    "name_en": "King's Cup",
-   "rank": 199
+   "rank": 200
   },
   {
    "name_ar": "Ligue 1",
    "name_en": "Ligue 1",
-   "rank": 200
+   "rank": 201
   },
   {
    "name_ar": "كأس التحدي القطري الإماراتي",
    "name_en": "Qatar-UAE Challenge Cup",
-   "rank": 204
+   "rank": 205
   },
   {
    "name_ar": "الدوري الألباني -الدرجة الأولى",
    "name_en": "Kategoria e Parë",
-   "rank": 205
+   "rank": 206
   },
   {
    "name_ar": "دوري كو بارا التنزاني",
    "name_en": "Ligi Kuu Bara",
-   "rank": 205
+   "rank": 206
   },
   {
    "name_ar": "Liga BPI",
    "name_en": "Liga BPI",
-   "rank": 207
+   "rank": 208
   },
   {
    "name_ar": "الدوري البرتغالي الدرجة الثالثة",
    "name_en": "Liga 3",
-   "rank": 208
+   "rank": 209
   },
   {
    "name_ar": "Division 4",
    "name_en": "Division 4",
-   "rank": 209
+   "rank": 210
   },
   {
    "name_ar": "National League N/S",
    "name_en": "National League N/S",
-   "rank": 210
+   "rank": 211
   },
   {
    "name_ar": "Premiere Division",
    "name_en": "Premiere Division",
-   "rank": 211
+   "rank": 212
   },
   {
    "name_ar": "Division 3",
    "name_en": "Division 3",
-   "rank": 213
+   "rank": 214
   },
   {
    "name_ar": "Liga Revelacao U23",
    "name_en": "Liga Revelacao U23",
-   "rank": 213
+   "rank": 214
   },
   {
    "name_ar": "U18 Friendly International",
    "name_en": "U18 Friendly International",
-   "rank": 213
+   "rank": 214
   },
   {
    "name_ar": "كأس أمير الكويت",
    "name_en": "Emir Cup",
-   "rank": 213
+   "rank": 214
   },
   {
    "name_ar": "Torneo Reservas",
    "name_en": "Torneo Reservas",
-   "rank": 214
+   "rank": 215
   },
   {
    "name_ar": "Campionato",
    "name_en": "Campionato",
-   "rank": 215
+   "rank": 216
   },
   {
    "name_ar": "2. Lig",
    "name_en": "2. Lig",
-   "rank": 216
+   "rank": 217
   },
   {
    "name_ar": "Trofeo de Campeonas (W)",
    "name_en": "Trofeo de Campeonas (W)",
-   "rank": 217
+   "rank": 218
   },
   {
    "name_ar": "كأس السوبر القطري الإماراتي",
    "name_en": "Qatar-UAE Super Cup",
-   "rank": 217
+   "rank": 218
   },
   {
    "name_ar": "الدرع الأكبر",
    "name_en": "HK Senior Shield",
-   "rank": 227
+   "rank": 228
   },
   {
    "name_ar": "Primera Division Women",
    "name_en": "Primera Division Women",
-   "rank": 233
+   "rank": 234
   },
   {
    "name_ar": "Ligue Haitienne",
    "name_en": "Ligue Haitienne",
-   "rank": 236
+   "rank": 237
   }
  ],
  "days": [
@@ -8682,6 +8687,7 @@
        "venue": "استاد مابي",
        "status": "",
        "broadcast_on": [
+        "تطبيق ستارزبلاي",
         "STARZPLAY"
        ],
        "channels": [
@@ -8724,6 +8730,12 @@
        "round": "الجولة 16",
        "arab": [
         {
+         "name": "تطبيق ستارزبلاي",
+         "name_src": "تطبيق ستارزبلاي",
+         "commentator": "",
+         "satellite": "NileSat"
+        },
+        {
          "name": "STARZPLAY",
          "name_src": "Starz Play App",
          "commentator": "",
@@ -8739,6 +8751,7 @@
        "venue": "Stadio Giuseppe Meazza (Milano)",
        "status": "EventScheduled",
        "broadcast_on": [
+        "تطبيق ستارزبلاي",
         "STARZPLAY"
        ],
        "channels": [
@@ -9409,13 +9422,19 @@
        "round": "الجولة 16",
        "arab": [
         {
+         "name": "تطبيق ستارزبلاي",
+         "name_src": "تطبيق ستارزبلاي",
+         "commentator": "محمد الشامسي",
+         "satellite": "NileSat"
+        },
+        {
          "name": "STARZPLAY",
          "name_src": "Starz Play App",
          "commentator": "",
          "satellite": ""
         }
        ],
-       "commentator": ""
+       "commentator": "محمد الشامسي"
       },
       {
        "id": "5654030",
@@ -9424,6 +9443,7 @@
        "venue": "Stadio Olimpico",
        "status": "EventScheduled",
        "broadcast_on": [
+        "تطبيق ستارزبلاي",
         "STARZPLAY"
        ],
        "channels": [
@@ -10114,13 +10134,19 @@
        "round": "الجولة 16",
        "arab": [
         {
+         "name": "تطبيق ستارزبلاي",
+         "name_src": "تطبيق ستارزبلاي",
+         "commentator": "فارس عوض",
+         "satellite": "NileSat"
+        },
+        {
          "name": "STARZPLAY",
          "name_src": "Starz Play App",
          "commentator": "",
          "satellite": ""
         }
        ],
-       "commentator": ""
+       "commentator": "فارس عوض"
       }
      ]
     },
@@ -10137,6 +10163,7 @@
        "venue": "BayArena",
        "status": "EventScheduled",
        "broadcast_on": [
+        "MBC شاهد",
         "‎MBC Action"
        ],
        "channels": [
@@ -10884,6 +10911,12 @@
        "round": "الجولة 14",
        "arab": [
         {
+         "name": "MBC شاهد",
+         "name_src": "MBC شاهد",
+         "commentator": "",
+         "satellite": "Eutelsat 7"
+        },
+        {
          "name": "‎MBC Action",
          "name_src": "‎MBC Action",
          "commentator": "",
@@ -10899,6 +10932,7 @@
        "venue": "Waldstadion Kaiserlinde",
        "status": "EventScheduled",
        "broadcast_on": [
+        "MBC شاهد",
         "Shahid"
        ],
        "channels": [
@@ -11126,6 +11160,12 @@
        "round": "الجولة 14",
        "arab": [
         {
+         "name": "MBC شاهد",
+         "name_src": "MBC شاهد",
+         "commentator": "",
+         "satellite": "Eutelsat 7"
+        },
+        {
          "name": "Shahid",
          "name_src": "Shahid",
          "commentator": "",
@@ -11141,6 +11181,7 @@
        "venue": "Mewa Arena",
        "status": "EventScheduled",
        "broadcast_on": [
+        "MBC شاهد",
         "Shahid"
        ],
        "channels": [
@@ -11394,6 +11435,12 @@
        "round": "الجولة 14",
        "arab": [
         {
+         "name": "MBC شاهد",
+         "name_src": "MBC شاهد",
+         "commentator": "",
+         "satellite": "Eutelsat 7"
+        },
+        {
          "name": "Shahid",
          "name_src": "Shahid",
          "commentator": "",
@@ -11409,6 +11456,7 @@
        "venue": "",
        "status": "",
        "broadcast_on": [
+        "MBC شاهد",
         "Shahid"
        ],
        "channels": [],
@@ -11422,6 +11470,12 @@
        "s365_id": 4755304,
        "round": "الجولة 14",
        "arab": [
+        {
+         "name": "MBC شاهد",
+         "name_src": "MBC شاهد",
+         "commentator": "",
+         "satellite": "Eutelsat 7"
+        },
         {
          "name": "Shahid",
          "name_src": "Shahid",
@@ -11438,6 +11492,7 @@
        "venue": "Red Bull Arena",
        "status": "EventScheduled",
        "broadcast_on": [
+        "MBC شاهد",
         "Shahid"
        ],
        "channels": [
@@ -12212,6 +12267,12 @@
        "s365_id": 4755307,
        "round": "الجولة 14",
        "arab": [
+        {
+         "name": "MBC شاهد",
+         "name_src": "MBC شاهد",
+         "commentator": "",
+         "satellite": "Eutelsat 7"
+        },
         {
          "name": "Shahid",
          "name_src": "Shahid",
@@ -13647,9 +13708,9 @@
        "arab": [
         {
          "name": "beIN SPORTS 8",
-         "name_src": "beIN SPORTS 8",
+         "name_src": "beIN SPORTS 8 HD",
          "commentator": "",
-         "satellite": ""
+         "satellite": "NileSat"
         }
        ],
        "commentator": ""
@@ -14481,87 +14542,6 @@
        "commentator": ""
       },
       {
-       "id": "s365-4886719",
-       "kickoff": "2026-12-19T19:00:00+03:00",
-       "time_ar": "7:00 م",
-       "venue": "استاد جابر الاحمد الدولي",
-       "status": "",
-       "broadcast_on": [
-        "Thmanyah",
-        "beIN SPORTS 6"
-       ],
-       "channels": [
-        {
-         "name": "beIN SPORTS 6",
-         "countries": [
-          "MENA"
-         ],
-         "arab_rights": true,
-         "free": false,
-         "sat": [
-          {
-           "position": "7.0W",
-           "satellite": "Nilesat 7.0W",
-           "frequency": 11054,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "beIN SPORTS 6",
-           "kos_id": "",
-           "country": "MENA",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "نايل سات",
-           "source": "book"
-          },
-          {
-           "position": "26.0E",
-           "satellite": "Badr 26.0E",
-           "frequency": 10810,
-           "polarization": "V",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "beIN SPORTS 6",
-           "kos_id": "",
-           "country": "Qatar",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "بدر / سهيل سات",
-           "source": "book"
-          }
-         ]
-        }
-       ],
-       "source_url": "",
-       "home": "ديربان سيتي",
-       "away": "الأهلي طرابلس",
-       "home_en": "Durban City",
-       "away_en": "Al Ahli Tripoli",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v4/Competitors/82528",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/8259",
-       "s365_id": 4886719,
-       "round": "الجولة 3",
-       "arab": [
-        {
-         "name": "Thmanyah",
-         "name_src": "ثمانية 3",
-         "commentator": "فهد العتيبي",
-         "satellite": "Eutelsat 7"
-        },
-        {
-         "name": "beIN SPORTS 6",
-         "name_src": "beIN SPORTS 6 HD",
-         "commentator": "",
-         "satellite": "NileSat"
-        }
-       ],
-       "commentator": "فهد العتيبي"
-      },
-      {
        "id": "s365-4886721",
        "kickoff": "2026-12-19T19:00:00+03:00",
        "time_ar": "7:00 م",
@@ -14710,6 +14690,35 @@
         }
        ],
        "commentator": "أحمد عبده"
+      },
+      {
+       "id": "s365-4886719",
+       "kickoff": "2026-12-19T22:00:00+03:00",
+       "time_ar": "10:00 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [
+        "beIN Sport 6 HD"
+       ],
+       "channels": [],
+       "source_url": "",
+       "home": "ديربان سيتي",
+       "away": "الأهلي طرابلس",
+       "home_en": "Durban City",
+       "away_en": "Al Ahli Tripoli",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v4/Competitors/82528",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/8259",
+       "s365_id": 4886719,
+       "round": "الجولة 3",
+       "arab": [
+        {
+         "name": "beIN Sport 6 HD",
+         "name_src": "beIN Sport 6 HD",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       }
      ]
     },
@@ -15460,9 +15469,28 @@
        "arab": []
       },
       {
+       "id": "s365-4925917",
+       "kickoff": "2026-12-19T14:00:00+03:00",
+       "time_ar": "2:00 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "موسفيلسباير",
+       "away": "ستيارنان",
+       "home_en": "Afturelding",
+       "away_en": "Stjarnan",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/7177",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/5924",
+       "s365_id": 4925917,
+       "round": "",
+       "arab": []
+      },
+      {
        "id": "s365-4903308",
-       "kickoff": "2026-12-19T15:15:00+03:00",
-       "time_ar": "3:15 م",
+       "kickoff": "2026-12-19T15:00:00+03:00",
+       "time_ar": "3:00 م",
        "venue": "",
        "status": "",
        "broadcast_on": [],
@@ -15475,6 +15503,25 @@
        "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/1924",
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/1936",
        "s365_id": 4903308,
+       "round": "",
+       "arab": []
+      },
+      {
+       "id": "s365-4925879",
+       "kickoff": "2026-12-19T15:00:00+03:00",
+       "time_ar": "3:00 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "كي آر",
+       "away": "أكرانيس",
+       "home_en": "KR Reykjavik",
+       "away_en": "IA Akranes",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/2098",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/2096",
+       "s365_id": 4925879,
        "round": "",
        "arab": []
       },
@@ -16135,25 +16182,6 @@
        "arab": []
       },
       {
-       "id": "s365-4921444",
-       "kickoff": "2026-12-19T16:00:00+03:00",
-       "time_ar": "4:00 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "وداد مستغانم",
-       "away": "نصر أتلتيك حسين داي",
-       "home_en": "Wa Mostaganem",
-       "away_en": "NA Hussein Dey",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/72724",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/9036",
-       "s365_id": 4921444,
-       "round": "الجولة 13",
-       "arab": []
-      },
-      {
        "id": "s365-4921445",
        "kickoff": "2026-12-19T16:00:00+03:00",
        "time_ar": "4:00 م",
@@ -16800,8 +16828,8 @@
      "matches": [
       {
        "id": "s365-4919269",
-       "kickoff": "2026-12-19T20:00:00+03:00",
-       "time_ar": "8:00 م",
+       "kickoff": "2026-12-19T17:30:00+03:00",
+       "time_ar": "5:30 م",
        "venue": "",
        "status": "",
        "broadcast_on": [],
@@ -19255,6 +19283,44 @@
        "arab": []
       },
       {
+       "id": "s365-4780586",
+       "kickoff": "2026-12-19T18:00:00+03:00",
+       "time_ar": "6:00 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "ويمبورن تاون",
+       "away": "شولينج",
+       "home_en": "Wimborne Town",
+       "away_en": "Sholing",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/22066",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/22037",
+       "s365_id": 4780586,
+       "round": "الجولة 24",
+       "arab": []
+      },
+      {
+       "id": "s365-4783045",
+       "kickoff": "2026-12-19T18:00:00+03:00",
+       "time_ar": "6:00 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "ووركينجتون",
+       "away": "كورزون أشتون",
+       "home_en": "Workington",
+       "away_en": "Curzon Ashton",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/122",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/129",
+       "s365_id": 4783045,
+       "round": "الجولة 24",
+       "arab": []
+      },
+      {
        "id": "s365-4780574",
        "kickoff": "2026-12-19T18:00:00+03:00",
        "time_ar": "6:00 م",
@@ -19296,7 +19362,7 @@
        "id": "s365-4780576",
        "kickoff": "2026-12-19T18:00:00+03:00",
        "time_ar": "6:00 م",
-       "venue": "بنن",
+       "venue": "",
        "status": "",
        "broadcast_on": [],
        "channels": [],
@@ -19483,25 +19549,6 @@
        "arab": []
       },
       {
-       "id": "s365-4780586",
-       "kickoff": "2026-12-19T18:00:00+03:00",
-       "time_ar": "6:00 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "ويمبورن تاون",
-       "away": "شولينج",
-       "home_en": "Wimborne Town",
-       "away_en": "Sholing",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/22066",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/22037",
-       "s365_id": 4780586,
-       "round": "الجولة 24",
-       "arab": []
-      },
-      {
        "id": "s365-4780587",
        "kickoff": "2026-12-19T18:00:00+03:00",
        "time_ar": "6:00 م",
@@ -19650,25 +19697,6 @@
        "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/7634",
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v4/Competitors/21717",
        "s365_id": 4780595,
-       "round": "الجولة 24",
-       "arab": []
-      },
-      {
-       "id": "s365-4783045",
-       "kickoff": "2026-12-19T18:00:00+03:00",
-       "time_ar": "6:00 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "ووركينجتون",
-       "away": "كورزون أشتون",
-       "home_en": "Workington",
-       "away_en": "Curzon Ashton",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/122",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/129",
-       "s365_id": 4783045,
        "round": "الجولة 24",
        "arab": []
       },
@@ -20337,9 +20365,36 @@
      ]
     },
     {
+     "competition": "الدوري الهندي للمحترفين",
+     "competition_en": "I-League",
+     "rank": 176,
+     "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/5694",
+     "matches": [
+      {
+       "id": "s365-4925950",
+       "kickoff": "2026-12-19T16:00:00+03:00",
+       "time_ar": "4:00 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "Gokulam",
+       "away": "Shillong Lajong",
+       "home_en": "Gokulam",
+       "away_en": "Shillong Lajong",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/50627",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/15483",
+       "s365_id": 4925950,
+       "round": "",
+       "arab": []
+      }
+     ]
+    },
+    {
      "competition": "الدوري السوبر",
      "competition_en": "Superliga",
-     "rank": 177,
+     "rank": 178,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/6803",
      "matches": [
       {
@@ -20385,7 +20440,7 @@
     {
      "competition": "الدوري الاولى ",
      "competition_en": "Premier League",
-     "rank": 179,
+     "rank": 180,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/5799",
      "matches": [
       {
@@ -20412,7 +20467,7 @@
     {
      "competition": "الدوري الثالث",
      "competition_en": "Tweede Divisie",
-     "rank": 183,
+     "rank": 184,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/6807",
      "matches": [
       {
@@ -20477,7 +20532,7 @@
     {
      "competition": "الدوري الأسكتلندي الدرجة الثانية",
      "competition_en": "League One",
-     "rank": 184,
+     "rank": 185,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/66",
      "matches": [
       {
@@ -20580,7 +20635,7 @@
     {
      "competition": "بطولة إيرلندا الشمالية",
      "competition_en": "NIFL Championship",
-     "rank": 186,
+     "rank": 187,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/5819",
      "matches": [
       {
@@ -20683,7 +20738,7 @@
     {
      "competition": "الدوري الأسكتلندي الدرجة الثالثة",
      "competition_en": "League Two",
-     "rank": 188,
+     "rank": 189,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/67",
      "matches": [
       {
@@ -20786,7 +20841,7 @@
     {
      "competition": "دوري أنغولا الممتاز",
      "competition_en": "Liga Unitel Girabola",
-     "rank": 190,
+     "rank": 191,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7337",
      "matches": [
       {
@@ -20832,7 +20887,7 @@
     {
      "competition": "الدوري الإسباني الدرجة الثالثة",
      "competition_en": "Primera Division RFEF",
-     "rank": 192,
+     "rank": 193,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7865",
      "matches": [
       {
@@ -20992,7 +21047,7 @@
     {
      "competition": "دوري ساحل العاج الدرجة الأولى",
      "competition_en": "Ligue 1",
-     "rank": 193,
+     "rank": 194,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7302",
      "matches": [
       {
@@ -21038,7 +21093,7 @@
     {
      "competition": "دوري ميانمار - الدرجة الأولى",
      "competition_en": "National League",
-     "rank": 194,
+     "rank": 195,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/7299",
      "matches": [
       {
@@ -21103,7 +21158,7 @@
     {
      "competition": "كأس QSL",
      "competition_en": "QSL Cup",
-     "rank": 195,
+     "rank": 196,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v5/Competitions/7653",
      "matches": [
       {
@@ -21168,7 +21223,7 @@
     {
      "competition": "الدرجة الرابعة - تصفيات",
      "competition_en": "3. Lig",
-     "rank": 196,
+     "rank": 197,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/6364",
      "matches": [
       {
@@ -21385,7 +21440,7 @@
     {
      "competition": "Segunda RFEF ",
      "competition_en": "Segunda RFEF ",
-     "rank": 198,
+     "rank": 199,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v4/Competitions/7741",
      "matches": [
       {
@@ -21773,7 +21828,7 @@
     {
      "competition": "كأس ملك البحرين",
      "competition_en": "King's Cup",
-     "rank": 199,
+     "rank": 200,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7184",
      "matches": [
       {
@@ -21800,7 +21855,7 @@
     {
      "competition": "Ligue 1",
      "competition_en": "Ligue 1",
-     "rank": 200,
+     "rank": 201,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/7700",
      "matches": [
       {
@@ -21865,7 +21920,7 @@
     {
      "competition": "كأس التحدي القطري الإماراتي",
      "competition_en": "Qatar-UAE Challenge Cup",
-     "rank": 204,
+     "rank": 205,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/8496",
      "matches": [
       {
@@ -21987,7 +22042,7 @@
     {
      "competition": "الدوري الألباني -الدرجة الأولى",
      "competition_en": "Kategoria e Parë",
-     "rank": 205,
+     "rank": 206,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/7540",
      "matches": [
       {
@@ -22071,7 +22126,7 @@
     {
      "competition": "Liga BPI",
      "competition_en": "Liga BPI",
-     "rank": 207,
+     "rank": 208,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/7855",
      "matches": [
       {
@@ -22117,7 +22172,7 @@
     {
      "competition": "الدوري البرتغالي الدرجة الثالثة",
      "competition_en": "Liga 3",
-     "rank": 208,
+     "rank": 209,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v4/Competitions/7927",
      "matches": [
       {
@@ -22220,7 +22275,7 @@
     {
      "competition": "Division 4",
      "competition_en": "Division 4",
-     "rank": 209,
+     "rank": 210,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/7698",
      "matches": [
       {
@@ -22342,9 +22397,28 @@
     {
      "competition": "National League N/S",
      "competition_en": "National League N/S",
-     "rank": 210,
+     "rank": 211,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/7852",
      "matches": [
+      {
+       "id": "s365-4766210",
+       "kickoff": "2026-12-19T18:00:00+03:00",
+       "time_ar": "6:00 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "فارنهام تاون",
+       "away": "داجنهام اند ريدبريدج",
+       "home_en": "Farnham Town",
+       "away_en": "Dagenham and Redbridge",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/21566",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/70",
+       "s365_id": 4766210,
+       "round": "الجولة 22",
+       "arab": []
+      },
       {
        "id": "s365-4766202",
        "kickoff": "2026-12-19T18:00:00+03:00",
@@ -22494,25 +22568,6 @@
        "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/13581",
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/85",
        "s365_id": 4766209,
-       "round": "الجولة 22",
-       "arab": []
-      },
-      {
-       "id": "s365-4766210",
-       "kickoff": "2026-12-19T18:00:00+03:00",
-       "time_ar": "6:00 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "فارنهام تاون",
-       "away": "داجنهام اند ريدبريدج",
-       "home_en": "Farnham Town",
-       "away_en": "Dagenham and Redbridge",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/21566",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/70",
-       "s365_id": 4766210,
        "round": "الجولة 22",
        "arab": []
       },
@@ -22806,7 +22861,7 @@
     {
      "competition": "Premiere Division",
      "competition_en": "Premiere Division",
-     "rank": 211,
+     "rank": 212,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/8063",
      "matches": [
       {
@@ -22852,66 +22907,9 @@
     {
      "competition": "Division 3",
      "competition_en": "Division 3",
-     "rank": 213,
+     "rank": 214,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/8248",
      "matches": [
-      {
-       "id": "s365-4848249",
-       "kickoff": "2026-12-19T19:15:00+03:00",
-       "time_ar": "7:15 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "هابوعيل بيسان مسيلوت",
-       "away": "مكابي نافي شئنان إلداد",
-       "home_en": "Hapoel Beit She'an Mesilot",
-       "away_en": "Maccabi Neve Sha'anan",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/7917",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/7847",
-       "s365_id": 4848249,
-       "round": "الجولة 15",
-       "arab": []
-      },
-      {
-       "id": "s365-4848248",
-       "kickoff": "2026-12-19T19:30:00+03:00",
-       "time_ar": "7:30 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "Hapoel Tirat HaCarmel",
-       "away": "عيروني نيشير",
-       "home_en": "Hapoel Tirat HaCarmel",
-       "away_en": "Ironi Nesher",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/15540",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/7966",
-       "s365_id": 4848248,
-       "round": "الجولة 15",
-       "arab": []
-      },
-      {
-       "id": "s365-4867493",
-       "kickoff": "2026-12-19T20:00:00+03:00",
-       "time_ar": "8:00 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "اتحاد أم الفحم",
-       "away": "مكابي أحمد نجيدات",
-       "home_en": "Ihud Umm al-Fahm",
-       "away_en": "Maccabi Nujidat",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v4/Competitors/595",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/45616",
-       "s365_id": 4867493,
-       "round": "الجولة 15",
-       "arab": []
-      },
       {
        "id": "s365-4848262",
        "kickoff": "2026-12-19T20:30:00+03:00",
@@ -22970,7 +22968,7 @@
        "arab": []
       },
       {
-       "id": "s365-4848255",
+       "id": "s365-4848249",
        "kickoff": "2026-12-19T21:15:00+03:00",
        "time_ar": "9:15 م",
        "venue": "",
@@ -22978,13 +22976,32 @@
        "broadcast_on": [],
        "channels": [],
        "source_url": "",
-       "home": "هابوعيل أزور",
-       "away": "F.C Kfar Saba 1928",
-       "home_en": "Hapoel Azur",
-       "away_en": "F.C Kfar Saba 1928",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/660",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v4/Competitors/80992",
-       "s365_id": 4848255,
+       "home": "هابوعيل بيسان مسيلوت",
+       "away": "مكابي نافي شئنان إلداد",
+       "home_en": "Hapoel Beit She'an Mesilot",
+       "away_en": "Maccabi Neve Sha'anan",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/7917",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/7847",
+       "s365_id": 4848249,
+       "round": "الجولة 15",
+       "arab": []
+      },
+      {
+       "id": "s365-4848248",
+       "kickoff": "2026-12-19T21:30:00+03:00",
+       "time_ar": "9:30 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "Hapoel Tirat HaCarmel",
+       "away": "عيروني نيشير",
+       "home_en": "Hapoel Tirat HaCarmel",
+       "away_en": "Ironi Nesher",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/15540",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/7966",
+       "s365_id": 4848248,
        "round": "الجولة 15",
        "arab": []
       }
@@ -22993,7 +23010,7 @@
     {
      "competition": "Torneo Reservas",
      "competition_en": "Torneo Reservas",
-     "rank": 214,
+     "rank": 215,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/8413",
      "matches": [
       {
@@ -23020,7 +23037,7 @@
     {
      "competition": "Campionato",
      "competition_en": "Campionato",
-     "rank": 215,
+     "rank": 216,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/7734",
      "matches": [
       {
@@ -23104,7 +23121,7 @@
     {
      "competition": "2. Lig",
      "competition_en": "2. Lig",
-     "rank": 216,
+     "rank": 217,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/8587",
      "matches": [
       {
@@ -23226,7 +23243,7 @@
     {
      "competition": "Trofeo de Campeonas (W)",
      "competition_en": "Trofeo de Campeonas (W)",
-     "rank": 217,
+     "rank": 218,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/8960",
      "matches": [
       {
@@ -23263,630 +23280,6 @@
      "rank": 1,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v12/Competitions/7",
      "matches": [
-      {
-       "id": "5661189",
-       "kickoff": "2026-12-20T17:00:00+03:00",
-       "time_ar": "5:00 م",
-       "venue": "Stadium of Light",
-       "status": "EventScheduled",
-       "broadcast_on": [
-        "beIN SPORTS 3"
-       ],
-       "channels": [
-        {
-         "name": "beIN SPORTS 3",
-         "countries": [
-          "Algeria",
-          "Bahrain",
-          "Chad",
-          "Djibouti",
-          "Egypt",
-          "Iran",
-          "Iraq",
-          "Jordan",
-          "Kuwait",
-          "Lebanon",
-          "Libya",
-          "Mauritania",
-          "Morocco",
-          "Oman",
-          "Palestine",
-          "Qatar",
-          "Saudi Arabia",
-          "Somalia",
-          "South Sudan",
-          "Sudan",
-          "Syria",
-          "Tunisia",
-          "United Arab Emirates",
-          "Yemen"
-         ],
-         "arab_rights": true,
-         "free": false,
-         "sat": [
-          {
-           "position": "7.0W",
-           "satellite": "Nilesat 7.0W",
-           "frequency": 11013,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "beIN SPORTS 3",
-           "kos_id": "",
-           "country": "MENA",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "نايل سات",
-           "source": "book"
-          },
-          {
-           "position": "26.0E",
-           "satellite": "Badr 26.0E",
-           "frequency": 10810,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "beIN SPORTS 3",
-           "kos_id": "",
-           "country": "Qatar",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "بدر / سهيل سات",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "Nova Sports Prime",
-         "countries": [
-          "Cyprus",
-          "Greece"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "13.0E",
-           "satellite": "Hotbird 13.0E",
-           "frequency": 11804,
-           "polarization": "V",
-           "symbol_rate": 30000,
-           "fec": "",
-           "standard": "",
-           "name": "Nova Sports Prime HD",
-           "kos_id": "",
-           "country": "",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "هوت بيرد",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "Sky Sport 257",
-         "countries": [
-          "Italy",
-          "San Marino"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "13.0E",
-           "satellite": "Hotbird 13.0E",
-           "frequency": 11843,
-           "polarization": "V",
-           "symbol_rate": 29900,
-           "fec": "",
-           "standard": "",
-           "name": "Sky Sport 257 HD",
-           "kos_id": "",
-           "country": "",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "هوت بيرد",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "Diema Sport",
-         "countries": [
-          "Bulgaria"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "13.0E",
-           "satellite": "Hotbird 13.0E",
-           "frequency": 12673,
-           "polarization": "V",
-           "symbol_rate": 30000,
-           "fec": "",
-           "standard": "",
-           "name": "Diema Sport HD",
-           "kos_id": "",
-           "country": "Bulgaria",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "هوت بيرد",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "Movistar+",
-         "countries": [
-          "Spain"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "19.2E",
-           "satellite": "Astra 19.2E",
-           "frequency": 10758,
-           "polarization": "V",
-           "symbol_rate": 22000,
-           "fec": "",
-           "standard": "",
-           "name": "Movistar Plus+ HD",
-           "kos_id": "",
-           "country": "",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "أسترا 19.2",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "DAZN3 Spain",
-         "countries": [
-          "Spain"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "19.2E",
-           "satellite": "Astra 19.2E",
-           "frequency": 10979,
-           "polarization": "V",
-           "symbol_rate": 22000,
-           "fec": "",
-           "standard": "",
-           "name": "DAZN 3 Spain",
-           "kos_id": "",
-           "country": "Spain",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "أسترا 19.2",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "Canal+ Foot",
-         "countries": [
-          "Andorra",
-          "France",
-          "Switzerland"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "19.2E",
-           "satellite": "Astra 19.2E",
-           "frequency": 12012,
-           "polarization": "V",
-           "symbol_rate": 29700,
-           "fec": "",
-           "standard": "",
-           "name": "CANAL+FOOT",
-           "kos_id": "",
-           "country": "France",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "أسترا 19.2",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "Sky Sport 7/HD",
-         "countries": [
-          "Germany",
-          "Austria"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "19.2E",
-           "satellite": "Astra 19.2E",
-           "frequency": 12304,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "Sky Sport 7 Germany",
-           "kos_id": "",
-           "country": "Germany",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "أسترا 19.2",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "Canal+ Live 2",
-         "countries": [
-          "Andorra",
-          "France"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "19.2E",
-           "satellite": "Astra 19.2E",
-           "frequency": 12402,
-           "polarization": "V",
-           "symbol_rate": 29700,
-           "fec": "",
-           "standard": "",
-           "name": "CANAL+ LIVE 2",
-           "kos_id": "",
-           "country": "France",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "أسترا 19.2",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "SuperSport 5 Digitalb",
-         "countries": [
-          "Albania"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "16.0E",
-           "satellite": "Eutel 16.0E",
-           "frequency": 10804,
-           "polarization": "H",
-           "symbol_rate": 29950,
-           "fec": "",
-           "standard": "",
-           "name": "SS-5 HD",
-           "kos_id": "",
-           "country": "",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "يوتل 16",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "Arena 4 Premium",
-         "countries": [
-          "Kosovo",
-          "Macedonia",
-          "Montenegro",
-          "Serbia"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "16.0E",
-           "satellite": "Eutel 16.0E",
-           "frequency": 11366,
-           "polarization": "V",
-           "symbol_rate": 30000,
-           "fec": "",
-           "standard": "",
-           "name": "Arena 4 Premium Serbia",
-           "kos_id": "",
-           "country": "Serbia",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "يوتل 16",
-           "source": "book"
-          },
-          {
-           "position": "23.5E",
-           "satellite": "Astra 23.5E",
-           "frequency": 12246,
-           "polarization": "V",
-           "symbol_rate": 30000,
-           "fec": "",
-           "standard": "",
-           "name": "Arena 4 Premium Serbia",
-           "kos_id": "",
-           "country": "Serbia",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "أسترا 23.5",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "Arena Sport 5P",
-         "countries": [
-          "Bosnia and Herzegovina"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "16.0E",
-           "satellite": "Eutel 16.0E",
-           "frequency": 11554,
-           "polarization": "H",
-           "symbol_rate": 30000,
-           "fec": "",
-           "standard": "",
-           "name": "Arena 5 Premium Bosnia",
-           "kos_id": "",
-           "country": "Bosnia and Herzegovina",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "يوتل 16",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "Arena Sport 4 Croatia",
-         "countries": [
-          "Croatia"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "16.0E",
-           "satellite": "Eutel 16.0E",
-           "frequency": 11554,
-           "polarization": "V",
-           "symbol_rate": 30000,
-           "fec": "",
-           "standard": "",
-           "name": "Arena Sport 4 Croatia",
-           "kos_id": "",
-           "country": "Croatia",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "يوتل 16",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "Sky Sports+",
-         "countries": [
-          "Great Britain",
-          "Ireland Republic"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "28.2E",
-           "satellite": "Astra 2F",
-           "frequency": 12148,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "2/3",
-           "standard": "DVB-S2",
-           "name": "Sky Sports+",
-           "kos_id": "SkySp+",
-           "country": "United Kingdom",
-           "package": "Sky Digital",
-           "encryption": "VideoGuard",
-           "free": false,
-           "satellite_ar": "أسترا 28"
-          },
-          {
-           "position": "28.2E",
-           "satellite": "Astra 2F",
-           "frequency": 12226,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "2/3",
-           "standard": "DVB-S2",
-           "name": "Sky Sports+ HD",
-           "kos_id": "SkySp+ HD",
-           "country": "United Kingdom",
-           "package": "Sky Digital",
-           "encryption": "VideoGuard",
-           "free": false,
-           "satellite_ar": "أسترا 28"
-          }
-         ]
-        },
-        {
-         "name": "Sport 1",
-         "countries": [
-          "Israel"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "4.0W",
-           "satellite": "Amos 4.0W",
-           "frequency": 11258,
-           "polarization": "V",
-           "symbol_rate": 30000,
-           "fec": "",
-           "standard": "",
-           "name": "Sport 1 HD",
-           "kos_id": "",
-           "country": "Israel",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "عاموس",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "V Sport 1",
-         "countries": [
-          "Finland",
-          "Sweden"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "0.8W",
-           "satellite": "Thor 6",
-           "frequency": 10809,
-           "polarization": "H",
-           "symbol_rate": 25000,
-           "fec": "3/4",
-           "standard": "DVB-S2",
-           "name": "V Sport 1 HD Sweden",
-           "kos_id": "V sport 1 HD",
-           "country": "Sweden",
-           "package": "Allente",
-           "encryption": "Conax / Nagravision 3 / VideoGuard",
-           "free": false,
-           "satellite_ar": "ثور"
-          }
-         ]
-        },
-        {
-         "name": "V Sport Premier League 2",
-         "countries": [
-          "Norway"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "0.8W",
-           "satellite": "Thor 6",
-           "frequency": 10809,
-           "polarization": "H",
-           "symbol_rate": 25000,
-           "fec": "3/4",
-           "standard": "DVB-S2",
-           "name": "V Sport Premier League 2 HD",
-           "kos_id": "V sport Premier League 2 HD",
-           "country": "Sweden",
-           "package": "Allente",
-           "encryption": "Conax / Nagravision 3 / VideoGuard",
-           "free": false,
-           "satellite_ar": "ثور"
-          }
-         ]
-        },
-        {
-         "name": "TV3 MAX",
-         "countries": [
-          "Denmark",
-          "Faroe Islands"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "0.8W",
-           "satellite": "Thor 5",
-           "frequency": 11372,
-           "polarization": "V",
-           "symbol_rate": 25000,
-           "fec": "3/4",
-           "standard": "DVB-S2",
-           "name": "TV3 Max HD",
-           "kos_id": "TV3 MAX HD",
-           "country": "Denmark",
-           "package": "Allente",
-           "encryption": "Conax / Nagravision 3 / VideoGuard",
-           "free": false,
-           "satellite_ar": "ثور"
-          }
-         ]
-        },
-        {
-         "name": "Spíler1",
-         "countries": [
-          "Hungary"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "0.8W",
-           "satellite": "Thor 0.8W",
-           "frequency": 12130,
-           "polarization": "H",
-           "symbol_rate": 28000,
-           "fec": "",
-           "standard": "",
-           "name": "Spíler 1 SD",
-           "kos_id": "",
-           "country": "",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "ثور",
-           "source": "book"
-          }
-         ]
-        }
-       ],
-       "source_url": "https://www.livesoccertv.com/match/sunderland-vs-crystal-palace/1e51x",
-       "home": "سندرلاند",
-       "away": "كريستال بالاس",
-       "home_en": "Sunderland",
-       "away_en": "Crystal Palace",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/117",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/10",
-       "s365_id": 4741942,
-       "round": "الجولة 16",
-       "arab": [
-        {
-         "name": "beIN SPORTS 3",
-         "name_src": "beIN SPORTS 3 HD",
-         "commentator": "",
-         "satellite": "NileSat"
-        }
-       ],
-       "commentator": ""
-      },
       {
        "id": "5661183",
        "kickoff": "2026-12-20T17:00:00+03:00",
@@ -24705,7 +24098,7 @@
        "venue": "City Ground",
        "status": "EventScheduled",
        "broadcast_on": [
-        "beIN Sport 4 HD"
+        "beIN SPORTS 4"
        ],
        "channels": [
         {
@@ -24736,7 +24129,7 @@
           "United Arab Emirates",
           "Yemen"
          ],
-         "arab_rights": false,
+         "arab_rights": true,
          "free": false,
          "sat": [
           {
@@ -25435,10 +24828,634 @@
        "round": "الجولة 16",
        "arab": [
         {
-         "name": "beIN Sport 4 HD",
-         "name_src": "beIN Sport 4 HD",
+         "name": "beIN SPORTS 4",
+         "name_src": "beIN SPORTS 4",
          "commentator": "",
          "satellite": ""
+        }
+       ],
+       "commentator": ""
+      },
+      {
+       "id": "5661189",
+       "kickoff": "2026-12-20T17:00:00+03:00",
+       "time_ar": "5:00 م",
+       "venue": "Stadium of Light",
+       "status": "EventScheduled",
+       "broadcast_on": [
+        "beIN SPORTS 3"
+       ],
+       "channels": [
+        {
+         "name": "beIN SPORTS 3",
+         "countries": [
+          "Algeria",
+          "Bahrain",
+          "Chad",
+          "Djibouti",
+          "Egypt",
+          "Iran",
+          "Iraq",
+          "Jordan",
+          "Kuwait",
+          "Lebanon",
+          "Libya",
+          "Mauritania",
+          "Morocco",
+          "Oman",
+          "Palestine",
+          "Qatar",
+          "Saudi Arabia",
+          "Somalia",
+          "South Sudan",
+          "Sudan",
+          "Syria",
+          "Tunisia",
+          "United Arab Emirates",
+          "Yemen"
+         ],
+         "arab_rights": true,
+         "free": false,
+         "sat": [
+          {
+           "position": "7.0W",
+           "satellite": "Nilesat 7.0W",
+           "frequency": 11013,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "beIN SPORTS 3",
+           "kos_id": "",
+           "country": "MENA",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "نايل سات",
+           "source": "book"
+          },
+          {
+           "position": "26.0E",
+           "satellite": "Badr 26.0E",
+           "frequency": 10810,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "beIN SPORTS 3",
+           "kos_id": "",
+           "country": "Qatar",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "بدر / سهيل سات",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Nova Sports Prime",
+         "countries": [
+          "Cyprus",
+          "Greece"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "13.0E",
+           "satellite": "Hotbird 13.0E",
+           "frequency": 11804,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Nova Sports Prime HD",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "هوت بيرد",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Sky Sport 257",
+         "countries": [
+          "Italy",
+          "San Marino"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "13.0E",
+           "satellite": "Hotbird 13.0E",
+           "frequency": 11843,
+           "polarization": "V",
+           "symbol_rate": 29900,
+           "fec": "",
+           "standard": "",
+           "name": "Sky Sport 257 HD",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "هوت بيرد",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Diema Sport",
+         "countries": [
+          "Bulgaria"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "13.0E",
+           "satellite": "Hotbird 13.0E",
+           "frequency": 12673,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Diema Sport HD",
+           "kos_id": "",
+           "country": "Bulgaria",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "هوت بيرد",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Movistar+",
+         "countries": [
+          "Spain"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "19.2E",
+           "satellite": "Astra 19.2E",
+           "frequency": 10758,
+           "polarization": "V",
+           "symbol_rate": 22000,
+           "fec": "",
+           "standard": "",
+           "name": "Movistar Plus+ HD",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "أسترا 19.2",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "DAZN3 Spain",
+         "countries": [
+          "Spain"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "19.2E",
+           "satellite": "Astra 19.2E",
+           "frequency": 10979,
+           "polarization": "V",
+           "symbol_rate": 22000,
+           "fec": "",
+           "standard": "",
+           "name": "DAZN 3 Spain",
+           "kos_id": "",
+           "country": "Spain",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "أسترا 19.2",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Canal+ Foot",
+         "countries": [
+          "Andorra",
+          "France",
+          "Switzerland"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "19.2E",
+           "satellite": "Astra 19.2E",
+           "frequency": 12012,
+           "polarization": "V",
+           "symbol_rate": 29700,
+           "fec": "",
+           "standard": "",
+           "name": "CANAL+FOOT",
+           "kos_id": "",
+           "country": "France",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "أسترا 19.2",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Sky Sport 7/HD",
+         "countries": [
+          "Germany",
+          "Austria"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "19.2E",
+           "satellite": "Astra 19.2E",
+           "frequency": 12304,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "Sky Sport 7 Germany",
+           "kos_id": "",
+           "country": "Germany",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "أسترا 19.2",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Canal+ Live 2",
+         "countries": [
+          "Andorra",
+          "France"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "19.2E",
+           "satellite": "Astra 19.2E",
+           "frequency": 12402,
+           "polarization": "V",
+           "symbol_rate": 29700,
+           "fec": "",
+           "standard": "",
+           "name": "CANAL+ LIVE 2",
+           "kos_id": "",
+           "country": "France",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "أسترا 19.2",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "SuperSport 5 Digitalb",
+         "countries": [
+          "Albania"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutel 16.0E",
+           "frequency": 10804,
+           "polarization": "H",
+           "symbol_rate": 29950,
+           "fec": "",
+           "standard": "",
+           "name": "SS-5 HD",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "يوتل 16",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Arena 4 Premium",
+         "countries": [
+          "Kosovo",
+          "Macedonia",
+          "Montenegro",
+          "Serbia"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutel 16.0E",
+           "frequency": 11366,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Arena 4 Premium Serbia",
+           "kos_id": "",
+           "country": "Serbia",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "يوتل 16",
+           "source": "book"
+          },
+          {
+           "position": "23.5E",
+           "satellite": "Astra 23.5E",
+           "frequency": 12246,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Arena 4 Premium Serbia",
+           "kos_id": "",
+           "country": "Serbia",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "أسترا 23.5",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Arena Sport 5P",
+         "countries": [
+          "Bosnia and Herzegovina"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutel 16.0E",
+           "frequency": 11554,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Arena 5 Premium Bosnia",
+           "kos_id": "",
+           "country": "Bosnia and Herzegovina",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "يوتل 16",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Arena Sport 4 Croatia",
+         "countries": [
+          "Croatia"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutel 16.0E",
+           "frequency": 11554,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Arena Sport 4 Croatia",
+           "kos_id": "",
+           "country": "Croatia",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "يوتل 16",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Sky Sports+",
+         "countries": [
+          "Great Britain",
+          "Ireland Republic"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "28.2E",
+           "satellite": "Astra 2F",
+           "frequency": 12148,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "Sky Sports+",
+           "kos_id": "SkySp+",
+           "country": "United Kingdom",
+           "package": "Sky Digital",
+           "encryption": "VideoGuard",
+           "free": false,
+           "satellite_ar": "أسترا 28"
+          },
+          {
+           "position": "28.2E",
+           "satellite": "Astra 2F",
+           "frequency": 12226,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "Sky Sports+ HD",
+           "kos_id": "SkySp+ HD",
+           "country": "United Kingdom",
+           "package": "Sky Digital",
+           "encryption": "VideoGuard",
+           "free": false,
+           "satellite_ar": "أسترا 28"
+          }
+         ]
+        },
+        {
+         "name": "Sport 1",
+         "countries": [
+          "Israel"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "4.0W",
+           "satellite": "Amos 4.0W",
+           "frequency": 11258,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Sport 1 HD",
+           "kos_id": "",
+           "country": "Israel",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "عاموس",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "V Sport 1",
+         "countries": [
+          "Finland",
+          "Sweden"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "0.8W",
+           "satellite": "Thor 6",
+           "frequency": 10809,
+           "polarization": "H",
+           "symbol_rate": 25000,
+           "fec": "3/4",
+           "standard": "DVB-S2",
+           "name": "V Sport 1 HD Sweden",
+           "kos_id": "V sport 1 HD",
+           "country": "Sweden",
+           "package": "Allente",
+           "encryption": "Conax / Nagravision 3 / VideoGuard",
+           "free": false,
+           "satellite_ar": "ثور"
+          }
+         ]
+        },
+        {
+         "name": "V Sport Premier League 2",
+         "countries": [
+          "Norway"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "0.8W",
+           "satellite": "Thor 6",
+           "frequency": 10809,
+           "polarization": "H",
+           "symbol_rate": 25000,
+           "fec": "3/4",
+           "standard": "DVB-S2",
+           "name": "V Sport Premier League 2 HD",
+           "kos_id": "V sport Premier League 2 HD",
+           "country": "Sweden",
+           "package": "Allente",
+           "encryption": "Conax / Nagravision 3 / VideoGuard",
+           "free": false,
+           "satellite_ar": "ثور"
+          }
+         ]
+        },
+        {
+         "name": "TV3 MAX",
+         "countries": [
+          "Denmark",
+          "Faroe Islands"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "0.8W",
+           "satellite": "Thor 5",
+           "frequency": 11372,
+           "polarization": "V",
+           "symbol_rate": 25000,
+           "fec": "3/4",
+           "standard": "DVB-S2",
+           "name": "TV3 Max HD",
+           "kos_id": "TV3 MAX HD",
+           "country": "Denmark",
+           "package": "Allente",
+           "encryption": "Conax / Nagravision 3 / VideoGuard",
+           "free": false,
+           "satellite_ar": "ثور"
+          }
+         ]
+        },
+        {
+         "name": "Spíler1",
+         "countries": [
+          "Hungary"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "0.8W",
+           "satellite": "Thor 0.8W",
+           "frequency": 12130,
+           "polarization": "H",
+           "symbol_rate": 28000,
+           "fec": "",
+           "standard": "",
+           "name": "Spíler 1 SD",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "ثور",
+           "source": "book"
+          }
+         ]
+        }
+       ],
+       "source_url": "https://www.livesoccertv.com/match/sunderland-vs-crystal-palace/1e51x",
+       "home": "سندرلاند",
+       "away": "كريستال بالاس",
+       "home_en": "Sunderland",
+       "away_en": "Crystal Palace",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/117",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/10",
+       "s365_id": 4741942,
+       "round": "الجولة 16",
+       "arab": [
+        {
+         "name": "beIN SPORTS 3",
+         "name_src": "beIN SPORTS 3 HD",
+         "commentator": "",
+         "satellite": "NileSat"
         }
        ],
        "commentator": ""
@@ -27551,617 +27568,12 @@
        "arab": [
         {
          "name": "beIN SPORTS 5",
-         "name_src": "beIN Sports 5 HD",
+         "name_src": "beIN SPORTS 5",
          "commentator": "",
          "satellite": ""
         }
        ],
        "commentator": ""
-      },
-      {
-       "id": "5667449",
-       "kickoff": "2026-12-20T20:30:00+03:00",
-       "time_ar": "8:30 م",
-       "venue": "Coliseum",
-       "status": "EventScheduled",
-       "broadcast_on": [
-        "beIN SPORTS 4"
-       ],
-       "channels": [
-        {
-         "name": "beIN SPORTS 4",
-         "countries": [
-          "Algeria",
-          "Bahrain",
-          "Chad",
-          "Djibouti",
-          "Egypt",
-          "Iran",
-          "Iraq",
-          "Jordan",
-          "Kuwait",
-          "Lebanon",
-          "Libya",
-          "Mauritania",
-          "Morocco",
-          "Oman",
-          "Palestine",
-          "Qatar",
-          "Saudi Arabia",
-          "Somalia",
-          "South Sudan",
-          "Sudan",
-          "Syria",
-          "Tunisia",
-          "United Arab Emirates",
-          "Yemen"
-         ],
-         "arab_rights": true,
-         "free": false,
-         "sat": [
-          {
-           "position": "7.0W",
-           "satellite": "Nilesat 7.0W",
-           "frequency": 11054,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "beIN SPORTS 4",
-           "kos_id": "",
-           "country": "MENA",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "نايل سات",
-           "source": "book"
-          },
-          {
-           "position": "26.0E",
-           "satellite": "Badr 26.0E",
-           "frequency": 10810,
-           "polarization": "V",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "beIN SPORTS 4",
-           "kos_id": "",
-           "country": "Qatar",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "بدر / سهيل سات",
-           "source": "book"
-          }
-         ],
-         "commentator": "سمير اليعقوبي"
-        },
-        {
-         "name": "Canal+ Sport",
-         "countries": [
-          "Poland"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "13.0E",
-           "satellite": "Hotbird 13.0E",
-           "frequency": 11278,
-           "polarization": "V",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "CANAL+ SPORT HD",
-           "kos_id": "",
-           "country": "",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "هوت بيرد",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "MagentaSport 4 League",
-         "countries": [
-          "Greece"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "13.0E",
-           "satellite": "Hotbird 13.0E",
-           "frequency": 11823,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "Magenta Sport 4 League",
-           "kos_id": "",
-           "country": "Greece",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "هوت بيرد",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "DAZN LaLiga 2",
-         "countries": [
-          "Spain",
-          "Andorra"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "19.2E",
-           "satellite": "Astra 19.2E",
-           "frequency": 10758,
-           "polarization": "V",
-           "symbol_rate": 22000,
-           "fec": "",
-           "standard": "",
-           "name": "DAZN LaLiga 2 HD",
-           "kos_id": "",
-           "country": "",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "أسترا 19.2",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "Movistar+",
-         "countries": [
-          "Spain"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "19.2E",
-           "satellite": "Astra 19.2E",
-           "frequency": 10758,
-           "polarization": "V",
-           "symbol_rate": 22000,
-           "fec": "",
-           "standard": "",
-           "name": "Movistar Plus+ HD",
-           "kos_id": "",
-           "country": "",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "أسترا 19.2",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "LaLiga TV Bar HD",
-         "countries": [
-          "Spain"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "19.2E",
-           "satellite": "Astra 19.2E",
-           "frequency": 10818,
-           "polarization": "V",
-           "symbol_rate": 22000,
-           "fec": "",
-           "standard": "",
-           "name": "LaLiga TV Bar HD",
-           "kos_id": "",
-           "country": "Spain",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "أسترا 19.2",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "DAZN LaLiga",
-         "countries": [
-          "Spain",
-          "Andorra"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "19.2E",
-           "satellite": "Astra 19.2E",
-           "frequency": 10906,
-           "polarization": "V",
-           "symbol_rate": 22000,
-           "fec": "",
-           "standard": "",
-           "name": "DAZN LaLiga HD",
-           "kos_id": "",
-           "country": "Spain",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "أسترا 19.2",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "Arena Sport 3",
-         "countries": [
-          "Bosnia and Herzegovina"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "16.0E",
-           "satellite": "Eutelsat 16D",
-           "frequency": 10721,
-           "polarization": "H",
-           "symbol_rate": 30000,
-           "fec": "3/4",
-           "standard": "DVB-S2",
-           "name": "Arena Sport 3 HD",
-           "kos_id": "Arena Sport 3 HD",
-           "country": "Croatia",
-           "package": "Total TV",
-           "encryption": "Irdeto 2 / VideoGuard",
-           "free": false,
-           "satellite_ar": "يوتل 16"
-          },
-          {
-           "position": "16.0E",
-           "satellite": "Eutelsat 16D",
-           "frequency": 11512,
-           "polarization": "H",
-           "symbol_rate": 30000,
-           "fec": "3/4",
-           "standard": "DVB-S2",
-           "name": "Arena Sport 3 HD",
-           "kos_id": "Arena Sport 3 HD.",
-           "country": "Croatia",
-           "package": "Max TV Total TV",
-           "encryption": "Conax / Irdeto 2 / Nagravision 3 / VideoGuard",
-           "free": false,
-           "satellite_ar": "يوتل 16"
-          },
-          {
-           "position": "23.5E",
-           "satellite": "Astra 3C",
-           "frequency": 12441,
-           "polarization": "V",
-           "symbol_rate": 30000,
-           "fec": "3/4",
-           "standard": "DVB-S2",
-           "name": "Arena Sport 3 HD",
-           "kos_id": "Arena Sport_3 HD",
-           "country": "Croatia",
-           "package": "M:Sat TV",
-           "encryption": "Conax / Nagravision 3",
-           "free": false,
-           "satellite_ar": "أسترا 23.5"
-          },
-          {
-           "position": "23.5E",
-           "satellite": "Astra 3C",
-           "frequency": 12460,
-           "polarization": "H",
-           "symbol_rate": 30000,
-           "fec": "3/4",
-           "standard": "DVB-S2",
-           "name": "Arena Sport 3 HD",
-           "kos_id": "Arena Sport 3 HD",
-           "country": "Croatia",
-           "package": "M:Sat TV",
-           "encryption": "Conax / Nagravision 3",
-           "free": false,
-           "satellite_ar": "أسترا 23.5"
-          }
-         ]
-        },
-        {
-         "name": "SuperSport 2 Digitalb",
-         "countries": [
-          "Albania"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "16.0E",
-           "satellite": "Eutel 16.0E",
-           "frequency": 10845,
-           "polarization": "H",
-           "symbol_rate": 30000,
-           "fec": "",
-           "standard": "",
-           "name": "SS-2 HD",
-           "kos_id": "",
-           "country": "Albania",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "يوتل 16",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "Arena 4 Premium",
-         "countries": [
-          "Kosovo",
-          "Macedonia",
-          "Montenegro",
-          "Serbia"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "16.0E",
-           "satellite": "Eutel 16.0E",
-           "frequency": 11366,
-           "polarization": "V",
-           "symbol_rate": 30000,
-           "fec": "",
-           "standard": "",
-           "name": "Arena 4 Premium Serbia",
-           "kos_id": "",
-           "country": "Serbia",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "يوتل 16",
-           "source": "book"
-          },
-          {
-           "position": "23.5E",
-           "satellite": "Astra 23.5E",
-           "frequency": 12246,
-           "polarization": "V",
-           "symbol_rate": 30000,
-           "fec": "",
-           "standard": "",
-           "name": "Arena 4 Premium Serbia",
-           "kos_id": "",
-           "country": "Serbia",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "أسترا 23.5",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "New World Sport4",
-         "countries": [
-          "Benin",
-          "Burkina Faso",
-          "Burundi",
-          "Cameroon",
-          "Central African Republic",
-          "Chad",
-          "Congo DR",
-          "Côte d'Ivoire",
-          "Gabon",
-          "Guinea",
-          "Guinea-Bissau",
-          "Madagascar",
-          "Mali",
-          "Mauritania",
-          "Mauritius",
-          "Rwanda",
-          "Senegal",
-          "Seychelles",
-          "Togo"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "16.0E",
-           "satellite": "Eutel 16.0E",
-           "frequency": 12604,
-           "polarization": "H",
-           "symbol_rate": 30000,
-           "fec": "",
-           "standard": "",
-           "name": "New World Sport 4",
-           "kos_id": "",
-           "country": "",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "يوتل 16",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "S Sport",
-         "countries": [
-          "Turkey"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "42.0E",
-           "satellite": "Türksat 42.0E",
-           "frequency": 11853,
-           "polarization": "H",
-           "symbol_rate": 25000,
-           "fec": "",
-           "standard": "",
-           "name": "S Sport HD",
-           "kos_id": "",
-           "country": "",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "ترك سات",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "Nova Sport 4 CZ",
-         "countries": [
-          "Czech Republic"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "23.5E",
-           "satellite": "Astra 23.5E",
-           "frequency": 11934,
-           "polarization": "V",
-           "symbol_rate": 29900,
-           "fec": "",
-           "standard": "",
-           "name": "Nova Sport 4 CZ HD",
-           "kos_id": "",
-           "country": "Czech Republic",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "أسترا 23.5",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "Nova Sport 4",
-         "countries": [
-          "Slovakia"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "23.5E",
-           "satellite": "Astra 3C",
-           "frequency": 11934,
-           "polarization": "V",
-           "symbol_rate": 29900,
-           "fec": "3/4",
-           "standard": "DVB-S2",
-           "name": "Nova Sport 4 HD Czech",
-           "kos_id": "Nova Sport 4 HD",
-           "country": "Czech republic",
-           "package": "Canal+ Czechia Slovakia",
-           "encryption": "Conax / Irdeto 2 / Nagravision 3 / Viaccess 5.0",
-           "free": false,
-           "satellite_ar": "أسترا 23.5"
-          },
-          {
-           "position": "0.8W",
-           "satellite": "Thor 6",
-           "frequency": 11976,
-           "polarization": "H",
-           "symbol_rate": 30000,
-           "fec": "3/4",
-           "standard": "DVB-S2",
-           "name": "Nova Sport 4 HD Czech",
-           "kos_id": "Nova Sport 4 HD",
-           "country": "Czech republic",
-           "package": "Telly",
-           "encryption": "Nagravision 3",
-           "free": false,
-           "satellite_ar": "ثور"
-          }
-         ]
-        },
-        {
-         "name": "Match! Football 3",
-         "countries": [
-          "Russia"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "80.0E",
-           "satellite": "Express 80.0E",
-           "frequency": 11044,
-           "polarization": "V",
-           "symbol_rate": 45000,
-           "fec": "",
-           "standard": "",
-           "name": "Match! Football 3",
-           "kos_id": "",
-           "country": "",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "إكسبريس 80",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "Digi Sport 2 Romania",
-         "countries": [
-          "Romania"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "0.8W",
-           "satellite": "Thor 0.8W",
-           "frequency": 11823,
-           "polarization": "H",
-           "symbol_rate": 30000,
-           "fec": "",
-           "standard": "",
-           "name": "Digi Sport 2 HD",
-           "kos_id": "",
-           "country": "Romania",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "ثور",
-           "source": "book"
-          }
-         ]
-        }
-       ],
-       "source_url": "https://www.livesoccertv.com/match/getafe-vs-levante/2czmw",
-       "home": "خيتافي",
-       "away": "ليفانتي",
-       "home_en": "Getafe",
-       "away_en": "Levante",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v6/Competitors/140",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v6/Competitors/150",
-       "s365_id": 4750746,
-       "round": "الجولة 17",
-       "arab": [
-        {
-         "name": "beIN SPORTS 4",
-         "name_src": "beIN SPORTS 4 HD",
-         "commentator": "سمير اليعقوبي",
-         "satellite": "NileSat"
-        }
-       ],
-       "commentator": "سمير اليعقوبي"
       },
       {
        "id": "5667444",
@@ -28868,6 +28280,611 @@
         }
        ],
        "commentator": ""
+      },
+      {
+       "id": "5667449",
+       "kickoff": "2026-12-20T20:30:00+03:00",
+       "time_ar": "8:30 م",
+       "venue": "Coliseum",
+       "status": "EventScheduled",
+       "broadcast_on": [
+        "beIN SPORTS 4"
+       ],
+       "channels": [
+        {
+         "name": "beIN SPORTS 4",
+         "countries": [
+          "Algeria",
+          "Bahrain",
+          "Chad",
+          "Djibouti",
+          "Egypt",
+          "Iran",
+          "Iraq",
+          "Jordan",
+          "Kuwait",
+          "Lebanon",
+          "Libya",
+          "Mauritania",
+          "Morocco",
+          "Oman",
+          "Palestine",
+          "Qatar",
+          "Saudi Arabia",
+          "Somalia",
+          "South Sudan",
+          "Sudan",
+          "Syria",
+          "Tunisia",
+          "United Arab Emirates",
+          "Yemen"
+         ],
+         "arab_rights": true,
+         "free": false,
+         "sat": [
+          {
+           "position": "7.0W",
+           "satellite": "Nilesat 7.0W",
+           "frequency": 11054,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "beIN SPORTS 4",
+           "kos_id": "",
+           "country": "MENA",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "نايل سات",
+           "source": "book"
+          },
+          {
+           "position": "26.0E",
+           "satellite": "Badr 26.0E",
+           "frequency": 10810,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "beIN SPORTS 4",
+           "kos_id": "",
+           "country": "Qatar",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "بدر / سهيل سات",
+           "source": "book"
+          }
+         ],
+         "commentator": "سمير اليعقوبي"
+        },
+        {
+         "name": "Canal+ Sport",
+         "countries": [
+          "Poland"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "13.0E",
+           "satellite": "Hotbird 13.0E",
+           "frequency": 11278,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "CANAL+ SPORT HD",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "هوت بيرد",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "MagentaSport 4 League",
+         "countries": [
+          "Greece"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "13.0E",
+           "satellite": "Hotbird 13.0E",
+           "frequency": 11823,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "Magenta Sport 4 League",
+           "kos_id": "",
+           "country": "Greece",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "هوت بيرد",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "DAZN LaLiga 2",
+         "countries": [
+          "Spain",
+          "Andorra"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "19.2E",
+           "satellite": "Astra 19.2E",
+           "frequency": 10758,
+           "polarization": "V",
+           "symbol_rate": 22000,
+           "fec": "",
+           "standard": "",
+           "name": "DAZN LaLiga 2 HD",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "أسترا 19.2",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Movistar+",
+         "countries": [
+          "Spain"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "19.2E",
+           "satellite": "Astra 19.2E",
+           "frequency": 10758,
+           "polarization": "V",
+           "symbol_rate": 22000,
+           "fec": "",
+           "standard": "",
+           "name": "Movistar Plus+ HD",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "أسترا 19.2",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "LaLiga TV Bar HD",
+         "countries": [
+          "Spain"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "19.2E",
+           "satellite": "Astra 19.2E",
+           "frequency": 10818,
+           "polarization": "V",
+           "symbol_rate": 22000,
+           "fec": "",
+           "standard": "",
+           "name": "LaLiga TV Bar HD",
+           "kos_id": "",
+           "country": "Spain",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "أسترا 19.2",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "DAZN LaLiga",
+         "countries": [
+          "Spain",
+          "Andorra"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "19.2E",
+           "satellite": "Astra 19.2E",
+           "frequency": 10906,
+           "polarization": "V",
+           "symbol_rate": 22000,
+           "fec": "",
+           "standard": "",
+           "name": "DAZN LaLiga HD",
+           "kos_id": "",
+           "country": "Spain",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "أسترا 19.2",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Arena Sport 3",
+         "countries": [
+          "Bosnia and Herzegovina"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutelsat 16D",
+           "frequency": 10721,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "3/4",
+           "standard": "DVB-S2",
+           "name": "Arena Sport 3 HD",
+           "kos_id": "Arena Sport 3 HD",
+           "country": "Croatia",
+           "package": "Total TV",
+           "encryption": "Irdeto 2 / VideoGuard",
+           "free": false,
+           "satellite_ar": "يوتل 16"
+          },
+          {
+           "position": "16.0E",
+           "satellite": "Eutelsat 16D",
+           "frequency": 11512,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "3/4",
+           "standard": "DVB-S2",
+           "name": "Arena Sport 3 HD",
+           "kos_id": "Arena Sport 3 HD.",
+           "country": "Croatia",
+           "package": "Max TV Total TV",
+           "encryption": "Conax / Irdeto 2 / Nagravision 3 / VideoGuard",
+           "free": false,
+           "satellite_ar": "يوتل 16"
+          },
+          {
+           "position": "23.5E",
+           "satellite": "Astra 3C",
+           "frequency": 12441,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "3/4",
+           "standard": "DVB-S2",
+           "name": "Arena Sport 3 HD",
+           "kos_id": "Arena Sport_3 HD",
+           "country": "Croatia",
+           "package": "M:Sat TV",
+           "encryption": "Conax / Nagravision 3",
+           "free": false,
+           "satellite_ar": "أسترا 23.5"
+          },
+          {
+           "position": "23.5E",
+           "satellite": "Astra 3C",
+           "frequency": 12460,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "3/4",
+           "standard": "DVB-S2",
+           "name": "Arena Sport 3 HD",
+           "kos_id": "Arena Sport 3 HD",
+           "country": "Croatia",
+           "package": "M:Sat TV",
+           "encryption": "Conax / Nagravision 3",
+           "free": false,
+           "satellite_ar": "أسترا 23.5"
+          }
+         ]
+        },
+        {
+         "name": "SuperSport 2 Digitalb",
+         "countries": [
+          "Albania"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutel 16.0E",
+           "frequency": 10845,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "SS-2 HD",
+           "kos_id": "",
+           "country": "Albania",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "يوتل 16",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Arena 4 Premium",
+         "countries": [
+          "Kosovo",
+          "Macedonia",
+          "Montenegro",
+          "Serbia"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutel 16.0E",
+           "frequency": 11366,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Arena 4 Premium Serbia",
+           "kos_id": "",
+           "country": "Serbia",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "يوتل 16",
+           "source": "book"
+          },
+          {
+           "position": "23.5E",
+           "satellite": "Astra 23.5E",
+           "frequency": 12246,
+           "polarization": "V",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Arena 4 Premium Serbia",
+           "kos_id": "",
+           "country": "Serbia",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "أسترا 23.5",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "New World Sport4",
+         "countries": [
+          "Benin",
+          "Burkina Faso",
+          "Burundi",
+          "Cameroon",
+          "Central African Republic",
+          "Chad",
+          "Congo DR",
+          "Côte d'Ivoire",
+          "Gabon",
+          "Guinea",
+          "Guinea-Bissau",
+          "Madagascar",
+          "Mali",
+          "Mauritania",
+          "Mauritius",
+          "Rwanda",
+          "Senegal",
+          "Seychelles",
+          "Togo"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutel 16.0E",
+           "frequency": 12604,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "New World Sport 4",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "يوتل 16",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "S Sport",
+         "countries": [
+          "Turkey"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "42.0E",
+           "satellite": "Türksat 42.0E",
+           "frequency": 11853,
+           "polarization": "H",
+           "symbol_rate": 25000,
+           "fec": "",
+           "standard": "",
+           "name": "S Sport HD",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "ترك سات",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Nova Sport 4 CZ",
+         "countries": [
+          "Czech Republic"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "23.5E",
+           "satellite": "Astra 23.5E",
+           "frequency": 11934,
+           "polarization": "V",
+           "symbol_rate": 29900,
+           "fec": "",
+           "standard": "",
+           "name": "Nova Sport 4 CZ HD",
+           "kos_id": "",
+           "country": "Czech Republic",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "أسترا 23.5",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Nova Sport 4",
+         "countries": [
+          "Slovakia"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "23.5E",
+           "satellite": "Astra 3C",
+           "frequency": 11934,
+           "polarization": "V",
+           "symbol_rate": 29900,
+           "fec": "3/4",
+           "standard": "DVB-S2",
+           "name": "Nova Sport 4 HD Czech",
+           "kos_id": "Nova Sport 4 HD",
+           "country": "Czech republic",
+           "package": "Canal+ Czechia Slovakia",
+           "encryption": "Conax / Irdeto 2 / Nagravision 3 / Viaccess 5.0",
+           "free": false,
+           "satellite_ar": "أسترا 23.5"
+          },
+          {
+           "position": "0.8W",
+           "satellite": "Thor 6",
+           "frequency": 11976,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "3/4",
+           "standard": "DVB-S2",
+           "name": "Nova Sport 4 HD Czech",
+           "kos_id": "Nova Sport 4 HD",
+           "country": "Czech republic",
+           "package": "Telly",
+           "encryption": "Nagravision 3",
+           "free": false,
+           "satellite_ar": "ثور"
+          }
+         ]
+        },
+        {
+         "name": "Match! Football 3",
+         "countries": [
+          "Russia"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "80.0E",
+           "satellite": "Express 80.0E",
+           "frequency": 11044,
+           "polarization": "V",
+           "symbol_rate": 45000,
+           "fec": "",
+           "standard": "",
+           "name": "Match! Football 3",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "إكسبريس 80",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Digi Sport 2 Romania",
+         "countries": [
+          "Romania"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "0.8W",
+           "satellite": "Thor 0.8W",
+           "frequency": 11823,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Digi Sport 2 HD",
+           "kos_id": "",
+           "country": "Romania",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "ثور",
+           "source": "book"
+          }
+         ]
+        }
+       ],
+       "source_url": "https://www.livesoccertv.com/match/getafe-vs-levante/2czmw",
+       "home": "خيتافي",
+       "away": "ليفانتي",
+       "home_en": "Getafe",
+       "away_en": "Levante",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v6/Competitors/140",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v6/Competitors/150",
+       "s365_id": 4750746,
+       "round": "الجولة 17",
+       "arab": [
+        {
+         "name": "beIN SPORTS 4",
+         "name_src": "beIN SPORTS 4 HD",
+         "commentator": "سمير اليعقوبي",
+         "satellite": "NileSat"
+        }
+       ],
+       "commentator": "سمير اليعقوبي"
       },
       {
        "id": "5667448",
@@ -29877,8 +29894,8 @@
        "venue": "أرتيميو فرانكي",
        "status": "",
        "broadcast_on": [
-        "STARZPLAY",
-        "SHASHA"
+        "تطبيق ستارزبلاي",
+        "STARZPLAY"
        ],
        "channels": [
         {
@@ -29920,315 +29937,14 @@
        "round": "الجولة 16",
        "arab": [
         {
-         "name": "STARZPLAY",
-         "name_src": "Starzplay",
+         "name": "تطبيق ستارزبلاي",
+         "name_src": "تطبيق ستارزبلاي",
          "commentator": "",
-         "satellite": ""
+         "satellite": "NileSat"
         },
-        {
-         "name": "SHASHA",
-         "name_src": "SHASHA",
-         "commentator": "",
-         "satellite": ""
-        }
-       ],
-       "commentator": ""
-      },
-      {
-       "id": "5654038",
-       "kickoff": "2026-12-20T17:00:00+03:00",
-       "time_ar": "5:00 م",
-       "venue": "Stadio Pierluigi Penzo",
-       "status": "EventScheduled",
-       "broadcast_on": [
-        "STARZPLAY",
-        "SHASHA"
-       ],
-       "channels": [
-        {
-         "name": "Eleven Sports 3 Poland",
-         "countries": [
-          "Poland"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "13.0E",
-           "satellite": "Hotbird 13.0E",
-           "frequency": 10796,
-           "polarization": "V",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "Eleven Sports 3 HD",
-           "kos_id": "",
-           "country": "Poland",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "هوت بيرد",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "MagentaSport 2",
-         "countries": [
-          "Greece"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "13.0E",
-           "satellite": "Hotbird 13.0E",
-           "frequency": 11938,
-           "polarization": "H",
-           "symbol_rate": 30000,
-           "fec": "",
-           "standard": "",
-           "name": "MagentaSport 2 HD",
-           "kos_id": "",
-           "country": "Greece",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "هوت بيرد",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "DAZN2",
-         "countries": [
-          "Italy",
-          "San Marino"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "13.0E",
-           "satellite": "Hotbird 13.0E",
-           "frequency": 12073,
-           "polarization": "V",
-           "symbol_rate": 29900,
-           "fec": "",
-           "standard": "",
-           "name": "DAZN 2 HD Italia",
-           "kos_id": "",
-           "country": "Italy",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "هوت بيرد",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "Tring Sport 2",
-         "countries": [
-          "Albania",
-          "Kosovo"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "16.0E",
-           "satellite": "Eutel 16.0E",
-           "frequency": 10804,
-           "polarization": "H",
-           "symbol_rate": 29950,
-           "fec": "",
-           "standard": "",
-           "name": "Tring Sport 2 HD",
-           "kos_id": "",
-           "country": "Albania",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "يوتل 16",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "Arena 5 Premium",
-         "countries": [
-          "Kosovo",
-          "Macedonia",
-          "Montenegro",
-          "Serbia"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "16.0E",
-           "satellite": "Eutel 16.0E",
-           "frequency": 11429,
-           "polarization": "V",
-           "symbol_rate": 28330,
-           "fec": "",
-           "standard": "",
-           "name": "Arena 5 Premium Serbia",
-           "kos_id": "",
-           "country": "Serbia",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "يوتل 16",
-           "source": "book"
-          },
-          {
-           "position": "23.5E",
-           "satellite": "Astra 23.5E",
-           "frequency": 12304,
-           "polarization": "H",
-           "symbol_rate": 30000,
-           "fec": "",
-           "standard": "",
-           "name": "Arena 5 Premium Serbia",
-           "kos_id": "",
-           "country": "Serbia",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "أسترا 23.5",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "Arena Sport 5 Croatia",
-         "countries": [
-          "Croatia"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "16.0E",
-           "satellite": "Eutel 16.0E",
-           "frequency": 11678,
-           "polarization": "H",
-           "symbol_rate": 30000,
-           "fec": "",
-           "standard": "",
-           "name": "Arena Sport 5 Croatia",
-           "kos_id": "",
-           "country": "Croatia",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "يوتل 16",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "TV4 Sport Live 1",
-         "countries": [
-          "Sweden"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "0.8W",
-           "satellite": "Thor 6",
-           "frequency": 10778,
-           "polarization": "H",
-           "symbol_rate": 25000,
-           "fec": "3/4",
-           "standard": "DVB-S2",
-           "name": "TV4 Live 4 HD",
-           "kos_id": "TV4 Sport Live 1 HD",
-           "country": "Sweden",
-           "package": "Allente",
-           "encryption": "Conax / Nagravision 3 / VideoGuard",
-           "free": false,
-           "satellite_ar": "ثور"
-          }
-         ]
-        },
-        {
-         "name": "Match! Football 3",
-         "countries": [
-          "Russia"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "80.0E",
-           "satellite": "Express 80.0E",
-           "frequency": 11044,
-           "polarization": "V",
-           "symbol_rate": 45000,
-           "fec": "",
-           "standard": "",
-           "name": "Match! Football 3",
-           "kos_id": "",
-           "country": "",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "إكسبريس 80",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "Sport TV2",
-         "countries": [
-          "Portugal"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "30.0W",
-           "satellite": "Hispasat 30.0W",
-           "frequency": 12360,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "Sport TV 2 HD",
-           "kos_id": "",
-           "country": "Portugal",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "هيسباسات",
-           "source": "book"
-          }
-         ]
-        }
-       ],
-       "source_url": "https://www.livesoccertv.com/match/monza-vs-venezia/g6kv9",
-       "home": "فينيزيا",
-       "away": "مونزا",
-       "home_en": "Venezia",
-       "away_en": "Monza",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/308",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/293",
-       "s365_id": 4732581,
-       "round": "الجولة 16",
-       "arab": [
         {
          "name": "STARZPLAY",
-         "name_src": "Starzplay",
-         "commentator": "",
-         "satellite": ""
-        },
-        {
-         "name": "SHASHA",
-         "name_src": "SHASHA",
+         "name_src": "Starz Play App",
          "commentator": "",
          "satellite": ""
         }
@@ -30242,8 +29958,8 @@
        "venue": "Stadio Olimpico di Torino",
        "status": "EventScheduled",
        "broadcast_on": [
-        "STARZPLAY",
-        "SHASHA"
+        "تطبيق ستارزبلاي",
+        "STARZPLAY"
        ],
        "channels": [
         {
@@ -30805,14 +30521,315 @@
        "round": "الجولة 16",
        "arab": [
         {
-         "name": "STARZPLAY",
-         "name_src": "Starzplay",
+         "name": "تطبيق ستارزبلاي",
+         "name_src": "تطبيق ستارزبلاي",
          "commentator": "",
-         "satellite": ""
+         "satellite": "NileSat"
         },
         {
-         "name": "SHASHA",
-         "name_src": "SHASHA",
+         "name": "STARZPLAY",
+         "name_src": "Starz Play App",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
+      },
+      {
+       "id": "5654038",
+       "kickoff": "2026-12-20T17:00:00+03:00",
+       "time_ar": "5:00 م",
+       "venue": "Stadio Pierluigi Penzo",
+       "status": "EventScheduled",
+       "broadcast_on": [
+        "تطبيق ستارزبلاي",
+        "STARZPLAY"
+       ],
+       "channels": [
+        {
+         "name": "Eleven Sports 3 Poland",
+         "countries": [
+          "Poland"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "13.0E",
+           "satellite": "Hotbird 13.0E",
+           "frequency": 10796,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "Eleven Sports 3 HD",
+           "kos_id": "",
+           "country": "Poland",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "هوت بيرد",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "MagentaSport 2",
+         "countries": [
+          "Greece"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "13.0E",
+           "satellite": "Hotbird 13.0E",
+           "frequency": 11938,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "MagentaSport 2 HD",
+           "kos_id": "",
+           "country": "Greece",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "هوت بيرد",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "DAZN2",
+         "countries": [
+          "Italy",
+          "San Marino"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "13.0E",
+           "satellite": "Hotbird 13.0E",
+           "frequency": 12073,
+           "polarization": "V",
+           "symbol_rate": 29900,
+           "fec": "",
+           "standard": "",
+           "name": "DAZN 2 HD Italia",
+           "kos_id": "",
+           "country": "Italy",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "هوت بيرد",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Tring Sport 2",
+         "countries": [
+          "Albania",
+          "Kosovo"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutel 16.0E",
+           "frequency": 10804,
+           "polarization": "H",
+           "symbol_rate": 29950,
+           "fec": "",
+           "standard": "",
+           "name": "Tring Sport 2 HD",
+           "kos_id": "",
+           "country": "Albania",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "يوتل 16",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Arena 5 Premium",
+         "countries": [
+          "Kosovo",
+          "Macedonia",
+          "Montenegro",
+          "Serbia"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutel 16.0E",
+           "frequency": 11429,
+           "polarization": "V",
+           "symbol_rate": 28330,
+           "fec": "",
+           "standard": "",
+           "name": "Arena 5 Premium Serbia",
+           "kos_id": "",
+           "country": "Serbia",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "يوتل 16",
+           "source": "book"
+          },
+          {
+           "position": "23.5E",
+           "satellite": "Astra 23.5E",
+           "frequency": 12304,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Arena 5 Premium Serbia",
+           "kos_id": "",
+           "country": "Serbia",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "أسترا 23.5",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Arena Sport 5 Croatia",
+         "countries": [
+          "Croatia"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "16.0E",
+           "satellite": "Eutel 16.0E",
+           "frequency": 11678,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Arena Sport 5 Croatia",
+           "kos_id": "",
+           "country": "Croatia",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "يوتل 16",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "TV4 Sport Live 1",
+         "countries": [
+          "Sweden"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "0.8W",
+           "satellite": "Thor 6",
+           "frequency": 10778,
+           "polarization": "H",
+           "symbol_rate": 25000,
+           "fec": "3/4",
+           "standard": "DVB-S2",
+           "name": "TV4 Live 4 HD",
+           "kos_id": "TV4 Sport Live 1 HD",
+           "country": "Sweden",
+           "package": "Allente",
+           "encryption": "Conax / Nagravision 3 / VideoGuard",
+           "free": false,
+           "satellite_ar": "ثور"
+          }
+         ]
+        },
+        {
+         "name": "Match! Football 3",
+         "countries": [
+          "Russia"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "80.0E",
+           "satellite": "Express 80.0E",
+           "frequency": 11044,
+           "polarization": "V",
+           "symbol_rate": 45000,
+           "fec": "",
+           "standard": "",
+           "name": "Match! Football 3",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "إكسبريس 80",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Sport TV2",
+         "countries": [
+          "Portugal"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "30.0W",
+           "satellite": "Hispasat 30.0W",
+           "frequency": 12360,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "Sport TV 2 HD",
+           "kos_id": "",
+           "country": "Portugal",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "هيسباسات",
+           "source": "book"
+          }
+         ]
+        }
+       ],
+       "source_url": "https://www.livesoccertv.com/match/monza-vs-venezia/g6kv9",
+       "home": "فينيزيا",
+       "away": "مونزا",
+       "home_en": "Venezia",
+       "away_en": "Monza",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/308",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/293",
+       "s365_id": 4732581,
+       "round": "الجولة 16",
+       "arab": [
+        {
+         "name": "تطبيق ستارزبلاي",
+         "name_src": "تطبيق ستارزبلاي",
+         "commentator": "",
+         "satellite": "NileSat"
+        },
+        {
+         "name": "STARZPLAY",
+         "name_src": "Starz Play App",
          "commentator": "",
          "satellite": ""
         }
@@ -30826,8 +30843,8 @@
        "venue": "Stadio Luigi Ferraris",
        "status": "EventScheduled",
        "broadcast_on": [
-        "STARZPLAY",
-        "SHASHA"
+        "تطبيق ستارزبلاي",
+        "STARZPLAY"
        ],
        "channels": [
         {
@@ -31416,14 +31433,14 @@
        "round": "الجولة 16",
        "arab": [
         {
-         "name": "STARZPLAY",
-         "name_src": "Starzplay",
+         "name": "تطبيق ستارزبلاي",
+         "name_src": "تطبيق ستارزبلاي",
          "commentator": "",
-         "satellite": ""
+         "satellite": "NileSat"
         },
         {
-         "name": "SHASHA",
-         "name_src": "SHASHA",
+         "name": "STARZPLAY",
+         "name_src": "Starz Play App",
          "commentator": "",
          "satellite": ""
         }
@@ -31437,8 +31454,8 @@
        "venue": "New Balance Arena",
        "status": "EventScheduled",
        "broadcast_on": [
-        "STARZPLAY",
-        "SHASHA"
+        "تطبيق ستارزبلاي",
+        "STARZPLAY"
        ],
        "channels": [
         {
@@ -32163,14 +32180,14 @@
        "round": "الجولة 16",
        "arab": [
         {
-         "name": "STARZPLAY",
-         "name_src": "Starzplay",
+         "name": "تطبيق ستارزبلاي",
+         "name_src": "تطبيق ستارزبلاي",
          "commentator": "",
-         "satellite": ""
+         "satellite": "NileSat"
         },
         {
-         "name": "SHASHA",
-         "name_src": "SHASHA",
+         "name": "STARZPLAY",
+         "name_src": "Starz Play App",
          "commentator": "",
          "satellite": ""
         }
@@ -32192,55 +32209,9 @@
        "venue": "",
        "status": "",
        "broadcast_on": [
-        "MBC Action",
-        "Shahid"
+        "MBC شاهد"
        ],
-       "channels": [
-        {
-         "name": "MBC Action",
-         "countries": [
-          "MENA"
-         ],
-         "arab_rights": true,
-         "free": true,
-         "sat": [
-          {
-           "position": "7.0W",
-           "satellite": "Nilesat 7.0W",
-           "frequency": 11471,
-           "polarization": "V",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "MBC Action HD",
-           "kos_id": "",
-           "country": "United Arab Emirates",
-           "package": "",
-           "encryption": "Clear",
-           "free": true,
-           "satellite_ar": "نايل سات",
-           "source": "book"
-          },
-          {
-           "position": "26.0E",
-           "satellite": "Badr 26.0E",
-           "frequency": 11270,
-           "polarization": "V",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "MBC Action HD",
-           "kos_id": "",
-           "country": "United Arab Emirates",
-           "package": "",
-           "encryption": "Clear",
-           "free": true,
-           "satellite_ar": "بدر / سهيل سات",
-           "source": "book"
-          }
-         ]
-        }
-       ],
+       "channels": [],
        "source_url": "",
        "home": "فرايبورج",
        "away": "شتوتجارت",
@@ -32252,16 +32223,10 @@
        "round": "الجولة 14",
        "arab": [
         {
-         "name": "MBC Action",
-         "name_src": "MBC Action",
+         "name": "MBC شاهد",
+         "name_src": "MBC شاهد",
          "commentator": "",
-         "satellite": ""
-        },
-        {
-         "name": "Shahid",
-         "name_src": "شاهد - Shahid VIP",
-         "commentator": "",
-         "satellite": ""
+         "satellite": "Eutelsat 7"
         }
        ],
        "commentator": ""
@@ -32273,54 +32238,9 @@
        "venue": "Stadion An der Alten Försterei (Berlin)",
        "status": "EventScheduled",
        "broadcast_on": [
-        "MBC Action",
-        "Shahid"
+        "MBC شاهد"
        ],
        "channels": [
-        {
-         "name": "MBC Action",
-         "countries": [
-          "MENA"
-         ],
-         "arab_rights": true,
-         "free": true,
-         "sat": [
-          {
-           "position": "7.0W",
-           "satellite": "Nilesat 7.0W",
-           "frequency": 11471,
-           "polarization": "V",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "MBC Action HD",
-           "kos_id": "",
-           "country": "United Arab Emirates",
-           "package": "",
-           "encryption": "Clear",
-           "free": true,
-           "satellite_ar": "نايل سات",
-           "source": "book"
-          },
-          {
-           "position": "26.0E",
-           "satellite": "Badr 26.0E",
-           "frequency": 11270,
-           "polarization": "V",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "MBC Action HD",
-           "kos_id": "",
-           "country": "United Arab Emirates",
-           "package": "",
-           "encryption": "Clear",
-           "free": true,
-           "satellite_ar": "بدر / سهيل سات",
-           "source": "book"
-          }
-         ]
-        },
         {
          "name": "Eleven Sports 3 Poland",
          "countries": [
@@ -32886,16 +32806,10 @@
        "round": "الجولة 14",
        "arab": [
         {
-         "name": "MBC Action",
-         "name_src": "MBC Action",
+         "name": "MBC شاهد",
+         "name_src": "MBC شاهد",
          "commentator": "",
-         "satellite": ""
-        },
-        {
-         "name": "Shahid",
-         "name_src": "شاهد - Shahid VIP",
-         "commentator": "",
-         "satellite": ""
+         "satellite": "Eutelsat 7"
         }
        ],
        "commentator": ""
@@ -32907,7 +32821,7 @@
        "venue": "Veltins Arena",
        "status": "EventScheduled",
        "broadcast_on": [
-        "Shahid"
+        "MBC شاهد"
        ],
        "channels": [
         {
@@ -33491,10 +33405,10 @@
        "round": "الجولة 14",
        "arab": [
         {
-         "name": "Shahid",
-         "name_src": "شاهد - Shahid VIP",
+         "name": "MBC شاهد",
+         "name_src": "MBC شاهد",
          "commentator": "",
-         "satellite": ""
+         "satellite": "Eutelsat 7"
         }
        ],
        "commentator": ""
@@ -33610,6 +33524,214 @@
      "rank": 21,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/37",
      "matches": [
+      {
+       "id": "5844637",
+       "kickoff": "2026-12-20T16:45:00+03:00",
+       "time_ar": "4:45 م",
+       "venue": "Parc Olympique Lyonnais",
+       "status": "EventScheduled",
+       "broadcast_on": [
+        "beIN Sport 7 HD"
+       ],
+       "channels": [
+        {
+         "name": "beIN SPORTS 7",
+         "countries": [
+          "Algeria",
+          "Bahrain",
+          "Chad",
+          "Djibouti",
+          "Egypt",
+          "Iran",
+          "Iraq",
+          "Jordan",
+          "Kuwait",
+          "Lebanon",
+          "Libya",
+          "Mauritania",
+          "Morocco",
+          "Oman",
+          "Palestine",
+          "Qatar",
+          "Saudi Arabia",
+          "Somalia",
+          "South Sudan",
+          "Sudan",
+          "Syria",
+          "Tunisia",
+          "United Arab Emirates",
+          "Yemen"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "7.0W",
+           "satellite": "Nilesat 7.0W",
+           "frequency": 11054,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "beIN SPORTS 7",
+           "kos_id": "",
+           "country": "Qatar",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "نايل سات",
+           "source": "book"
+          },
+          {
+           "position": "26.0E",
+           "satellite": "Badr 26.0E",
+           "frequency": 10850,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "beIN SPORTS 7",
+           "kos_id": "",
+           "country": "Qatar",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "بدر / سهيل سات",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "beIN SPORTS MAX 4",
+         "countries": [
+          "France"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "19.2E",
+           "satellite": "Astra 19.2E",
+           "frequency": 12324,
+           "polarization": "V",
+           "symbol_rate": 29700,
+           "fec": "",
+           "standard": "",
+           "name": "beIN Sports MAX 4",
+           "kos_id": "",
+           "country": "",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "أسترا 19.2",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "France 3 Auvergne",
+         "countries": [
+          "France"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "19.2E",
+           "satellite": "Astra 1N",
+           "frequency": 12090,
+           "polarization": "V",
+           "symbol_rate": 29700,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "France 3 Auvergne",
+           "kos_id": "F3 AUVERGNE",
+           "country": "France",
+           "package": "Canal+ France TNTSAT",
+           "encryption": "Nagravision 3 / Viaccess 3.0 / Viaccess 4.0",
+           "free": false,
+           "satellite_ar": "أسترا 19.2"
+          },
+          {
+           "position": "5.0W",
+           "satellite": "Eutelsat 5 West B",
+           "frequency": 10971,
+           "polarization": "V",
+           "symbol_rate": 29950,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "France 3 Auvergne",
+           "kos_id": "FRANCE 3 CLERMONT-FERRAND",
+           "country": "France",
+           "package": "Bis Fransat",
+           "encryption": "Viaccess 4.0",
+           "free": false,
+           "satellite_ar": "Eutelsat 5 West B"
+          }
+         ]
+        },
+        {
+         "name": "France 3 Rhône-Alpes",
+         "countries": [
+          "France"
+         ],
+         "arab_rights": false,
+         "free": false,
+         "sat": [
+          {
+           "position": "19.2E",
+           "satellite": "Astra 1N",
+           "frequency": 12168,
+           "polarization": "V",
+           "symbol_rate": 29700,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "France 3 Rhone-Alpes",
+           "kos_id": "F3 RHONE ALPES",
+           "country": "France",
+           "package": "Canal+ France TNTSAT",
+           "encryption": "Nagravision 3 / Viaccess 3.0 / Viaccess 4.0",
+           "free": false,
+           "satellite_ar": "أسترا 19.2"
+          },
+          {
+           "position": "5.0W",
+           "satellite": "Eutelsat 5 West B",
+           "frequency": 10971,
+           "polarization": "V",
+           "symbol_rate": 29950,
+           "fec": "2/3",
+           "standard": "DVB-S2",
+           "name": "France 3 Rhone-Alpes",
+           "kos_id": "FRANCE 3 LYON",
+           "country": "France",
+           "package": "Bis Fransat",
+           "encryption": "Viaccess 4.0",
+           "free": false,
+           "satellite_ar": "Eutelsat 5 West B"
+          }
+         ]
+        }
+       ],
+       "source_url": "https://www.livesoccertv.com/match/nancy-vs-olympique-lyonnais/1elqd",
+       "home": "أولمبيك ليون",
+       "away": "نانسي",
+       "home_en": "Olympique Lyonnais",
+       "away_en": "Nancy",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v11/Competitors/465",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/467",
+       "s365_id": 4903566,
+       "round": "",
+       "arab": [
+        {
+         "name": "beIN Sport 7 HD",
+         "name_src": "beIN Sport 7 HD",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
+      },
       {
        "id": "5844643",
        "kickoff": "2026-12-20T16:45:00+03:00",
@@ -33878,214 +34000,6 @@
        "s365_id": 4903574,
        "round": "",
        "arab": []
-      },
-      {
-       "id": "5844637",
-       "kickoff": "2026-12-20T16:45:00+03:00",
-       "time_ar": "4:45 م",
-       "venue": "Parc Olympique Lyonnais",
-       "status": "EventScheduled",
-       "broadcast_on": [
-        "beIN Sport 7 HD"
-       ],
-       "channels": [
-        {
-         "name": "beIN SPORTS 7",
-         "countries": [
-          "Algeria",
-          "Bahrain",
-          "Chad",
-          "Djibouti",
-          "Egypt",
-          "Iran",
-          "Iraq",
-          "Jordan",
-          "Kuwait",
-          "Lebanon",
-          "Libya",
-          "Mauritania",
-          "Morocco",
-          "Oman",
-          "Palestine",
-          "Qatar",
-          "Saudi Arabia",
-          "Somalia",
-          "South Sudan",
-          "Sudan",
-          "Syria",
-          "Tunisia",
-          "United Arab Emirates",
-          "Yemen"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "7.0W",
-           "satellite": "Nilesat 7.0W",
-           "frequency": 11054,
-           "polarization": "H",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "beIN SPORTS 7",
-           "kos_id": "",
-           "country": "Qatar",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "نايل سات",
-           "source": "book"
-          },
-          {
-           "position": "26.0E",
-           "satellite": "Badr 26.0E",
-           "frequency": 10850,
-           "polarization": "V",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "beIN SPORTS 7",
-           "kos_id": "",
-           "country": "Qatar",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "بدر / سهيل سات",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "beIN SPORTS MAX 4",
-         "countries": [
-          "France"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "19.2E",
-           "satellite": "Astra 19.2E",
-           "frequency": 12324,
-           "polarization": "V",
-           "symbol_rate": 29700,
-           "fec": "",
-           "standard": "",
-           "name": "beIN Sports MAX 4",
-           "kos_id": "",
-           "country": "",
-           "package": "",
-           "encryption": "",
-           "free": false,
-           "satellite_ar": "أسترا 19.2",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "France 3 Auvergne",
-         "countries": [
-          "France"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "19.2E",
-           "satellite": "Astra 1N",
-           "frequency": 12090,
-           "polarization": "V",
-           "symbol_rate": 29700,
-           "fec": "2/3",
-           "standard": "DVB-S2",
-           "name": "France 3 Auvergne",
-           "kos_id": "F3 AUVERGNE",
-           "country": "France",
-           "package": "Canal+ France TNTSAT",
-           "encryption": "Nagravision 3 / Viaccess 3.0 / Viaccess 4.0",
-           "free": false,
-           "satellite_ar": "أسترا 19.2"
-          },
-          {
-           "position": "5.0W",
-           "satellite": "Eutelsat 5 West B",
-           "frequency": 10971,
-           "polarization": "V",
-           "symbol_rate": 29950,
-           "fec": "2/3",
-           "standard": "DVB-S2",
-           "name": "France 3 Auvergne",
-           "kos_id": "FRANCE 3 CLERMONT-FERRAND",
-           "country": "France",
-           "package": "Bis Fransat",
-           "encryption": "Viaccess 4.0",
-           "free": false,
-           "satellite_ar": "Eutelsat 5 West B"
-          }
-         ]
-        },
-        {
-         "name": "France 3 Rhône-Alpes",
-         "countries": [
-          "France"
-         ],
-         "arab_rights": false,
-         "free": false,
-         "sat": [
-          {
-           "position": "19.2E",
-           "satellite": "Astra 1N",
-           "frequency": 12168,
-           "polarization": "V",
-           "symbol_rate": 29700,
-           "fec": "2/3",
-           "standard": "DVB-S2",
-           "name": "France 3 Rhone-Alpes",
-           "kos_id": "F3 RHONE ALPES",
-           "country": "France",
-           "package": "Canal+ France TNTSAT",
-           "encryption": "Nagravision 3 / Viaccess 3.0 / Viaccess 4.0",
-           "free": false,
-           "satellite_ar": "أسترا 19.2"
-          },
-          {
-           "position": "5.0W",
-           "satellite": "Eutelsat 5 West B",
-           "frequency": 10971,
-           "polarization": "V",
-           "symbol_rate": 29950,
-           "fec": "2/3",
-           "standard": "DVB-S2",
-           "name": "France 3 Rhone-Alpes",
-           "kos_id": "FRANCE 3 LYON",
-           "country": "France",
-           "package": "Bis Fransat",
-           "encryption": "Viaccess 4.0",
-           "free": false,
-           "satellite_ar": "Eutelsat 5 West B"
-          }
-         ]
-        }
-       ],
-       "source_url": "https://www.livesoccertv.com/match/nancy-vs-olympique-lyonnais/1elqd",
-       "home": "أولمبيك ليون",
-       "away": "نانسي",
-       "home_en": "Olympique Lyonnais",
-       "away_en": "Nancy",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v11/Competitors/465",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/467",
-       "s365_id": 4903566,
-       "round": "",
-       "arab": [
-        {
-         "name": "beIN Sport 7 HD",
-         "name_src": "beIN Sport 7 HD",
-         "commentator": "",
-         "satellite": ""
-        }
-       ],
-       "commentator": ""
       },
       {
        "id": "s365-4903556",
@@ -36357,7 +36271,7 @@
        "arab": [
         {
          "name": "beIN SPORTS XTRA 2",
-         "name_src": "beIN Sports Xtra 2",
+         "name_src": "بى ان سبورت اكسترا 2",
          "commentator": "",
          "satellite": ""
         }
@@ -37630,6 +37544,33 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/9799",
        "s365_id": 4784244,
        "round": "الجولة 18",
+       "arab": []
+      }
+     ]
+    },
+    {
+     "competition": "الدوري الجزائري القسم الثاني",
+     "competition_en": "Ligue 2",
+     "rank": 129,
+     "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/5802",
+     "matches": [
+      {
+       "id": "s365-4921444",
+       "kickoff": "2026-12-20T16:00:00+03:00",
+       "time_ar": "4:00 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "وداد مستغانم",
+       "away": "نصر أتلتيك حسين داي",
+       "home_en": "Wa Mostaganem",
+       "away_en": "NA Hussein Dey",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/72724",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/9036",
+       "s365_id": 4921444,
+       "round": "الجولة 13",
        "arab": []
       }
      ]
@@ -40032,7 +39973,7 @@
     {
      "competition": "الدوري السوبر",
      "competition_en": "Superliga",
-     "rank": 191,
+     "rank": 192,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/6803",
      "matches": [
       {
@@ -40078,7 +40019,7 @@
     {
      "competition": "الدوري الاولى ",
      "competition_en": "Premier League",
-     "rank": 193,
+     "rank": 194,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/5799",
      "matches": [
       {
@@ -40124,7 +40065,7 @@
     {
      "competition": "V-الدوري",
      "competition_en": "V- League 1",
-     "rank": 194,
+     "rank": 195,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v4/Competitions/652",
      "matches": [
       {
@@ -40151,7 +40092,7 @@
     {
      "competition": "كأس الأبطال",
      "competition_en": "Trofeo de Campeones",
-     "rank": 195,
+     "rank": 196,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v7/Competitions/7285",
      "matches": [
       {
@@ -40178,7 +40119,7 @@
     {
      "competition": "Paulista Women",
      "competition_en": "Paulista Women",
-     "rank": 196,
+     "rank": 197,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7762",
      "matches": [
       {
@@ -40205,7 +40146,7 @@
     {
      "competition": "دوري أنغولا الممتاز",
      "competition_en": "Liga Unitel Girabola",
-     "rank": 205,
+     "rank": 206,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7337",
      "matches": [
       {
@@ -40270,7 +40211,7 @@
     {
      "competition": "الدوري الإسباني الدرجة الثالثة",
      "competition_en": "Primera Division RFEF",
-     "rank": 207,
+     "rank": 208,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7865",
      "matches": [
       {
@@ -40449,7 +40390,7 @@
     {
      "competition": "دوري ساحل العاج الدرجة الأولى",
      "competition_en": "Ligue 1",
-     "rank": 208,
+     "rank": 209,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7302",
      "matches": [
       {
@@ -40552,7 +40493,7 @@
     {
      "competition": "دوري ميانمار - الدرجة الأولى",
      "competition_en": "National League",
-     "rank": 209,
+     "rank": 210,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/7299",
      "matches": [
       {
@@ -40598,7 +40539,7 @@
     {
      "competition": "كأس QSL",
      "competition_en": "QSL Cup",
-     "rank": 210,
+     "rank": 211,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v5/Competitions/7653",
      "matches": [
       {
@@ -40663,7 +40604,7 @@
     {
      "competition": "الدرجة الرابعة - تصفيات",
      "competition_en": "3. Lig",
-     "rank": 211,
+     "rank": 212,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/6364",
      "matches": [
       {
@@ -40823,7 +40764,7 @@
     {
      "competition": "U18 Friendly International",
      "competition_en": "U18 Friendly International",
-     "rank": 213,
+     "rank": 214,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/7943",
      "matches": [
       {
@@ -40850,7 +40791,7 @@
     {
      "competition": "Segunda RFEF ",
      "competition_en": "Segunda RFEF ",
-     "rank": 214,
+     "rank": 215,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v4/Competitions/7741",
      "matches": [
       {
@@ -41314,7 +41255,7 @@
     {
      "competition": "كأس ملك البحرين",
      "competition_en": "King's Cup",
-     "rank": 215,
+     "rank": 216,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7184",
      "matches": [
       {
@@ -41360,7 +41301,7 @@
     {
      "competition": "Ligue 1",
      "competition_en": "Ligue 1",
-     "rank": 216,
+     "rank": 217,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/7700",
      "matches": [
       {
@@ -41463,7 +41404,7 @@
     {
      "competition": "كأس السوبر القطري الإماراتي",
      "competition_en": "Qatar-UAE Super Cup",
-     "rank": 217,
+     "rank": 218,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/8094",
      "matches": [
       {
@@ -41585,7 +41526,7 @@
     {
      "competition": "الدوري الألباني -الدرجة الأولى",
      "competition_en": "Kategoria e Parë",
-     "rank": 222,
+     "rank": 223,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/7540",
      "matches": [
       {
@@ -41631,7 +41572,7 @@
     {
      "competition": "Liga BPI",
      "competition_en": "Liga BPI",
-     "rank": 224,
+     "rank": 225,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/7855",
      "matches": [
       {
@@ -41658,7 +41599,7 @@
     {
      "competition": "الدوري البرتغالي الدرجة الثالثة",
      "competition_en": "Liga 3",
-     "rank": 225,
+     "rank": 226,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v4/Competitions/7927",
      "matches": [
       {
@@ -41761,9 +41702,28 @@
     {
      "competition": "Division 3",
      "competition_en": "Division 3",
-     "rank": 231,
+     "rank": 232,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/8248",
      "matches": [
+      {
+       "id": "s365-4848255",
+       "kickoff": "2026-12-20T20:00:00+03:00",
+       "time_ar": "8:00 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "هابوعيل أزور",
+       "away": "F.C Kfar Saba 1928",
+       "home_en": "Hapoel Azur",
+       "away_en": "F.C Kfar Saba 1928",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/660",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v4/Competitors/80992",
+       "s365_id": 4848255,
+       "round": "الجولة 15",
+       "arab": []
+      },
       {
        "id": "s365-4848258",
        "kickoff": "2026-12-20T20:15:00+03:00",
@@ -41807,7 +41767,7 @@
     {
      "competition": "Campionato",
      "competition_en": "Campionato",
-     "rank": 233,
+     "rank": 234,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/7734",
      "matches": [
       {
@@ -41891,7 +41851,7 @@
     {
      "competition": "2. Lig",
      "competition_en": "2. Lig",
-     "rank": 234,
+     "rank": 235,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/8587",
      "matches": [
       {
@@ -42089,7 +42049,7 @@
     {
      "competition": "Ligue Haitienne",
      "competition_en": "Ligue Haitienne",
-     "rank": 236,
+     "rank": 237,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1794170836/Competitions/8536",
      "matches": [
       {
@@ -44006,7 +43966,7 @@
        "id": "s365-4876161",
        "kickoff": "2026-12-21T17:45:00+03:00",
        "time_ar": "5:45 م",
-       "venue": "",
+       "venue": "بنن",
        "status": "",
        "broadcast_on": [
         "Thmanyah"
@@ -45043,7 +45003,7 @@
        "arab": []
       },
       {
-       "id": "s365-4825742",
+       "id": "s365-4823681",
        "kickoff": "2026-12-21T13:00:00+03:00",
        "time_ar": "1:00 م",
        "venue": "",
@@ -45051,13 +45011,13 @@
        "broadcast_on": [],
        "channels": [],
        "source_url": "",
-       "home": "Mara Sugar",
-       "away": "Murang'a Seal",
-       "home_en": "Mara Sugar",
-       "away_en": "Murang'a Seal",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/82997",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/74004",
-       "s365_id": 4825742,
+       "home": "ألينزي ستارز",
+       "away": "Aps Bomet",
+       "home_en": "Ulinzi Stars",
+       "away_en": "Aps Bomet",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/13328",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/71255",
+       "s365_id": 4823681,
        "round": "الجولة 14",
        "arab": []
       },
@@ -45082,8 +45042,8 @@
       },
       {
        "id": "s365-4823680",
-       "kickoff": "2026-12-21T15:00:00+03:00",
-       "time_ar": "3:00 م",
+       "kickoff": "2026-12-21T14:00:00+03:00",
+       "time_ar": "2:00 م",
        "venue": "",
        "status": "",
        "broadcast_on": [],
@@ -45100,7 +45060,26 @@
        "arab": []
       },
       {
-       "id": "s365-4823681",
+       "id": "s365-4877035",
+       "kickoff": "2026-12-21T14:00:00+03:00",
+       "time_ar": "2:00 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "Migori Youth FC",
+       "away": "بانداري",
+       "home_en": "Migori Youth FC",
+       "away_en": "Bandari",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/98403",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/13320",
+       "s365_id": 4877035,
+       "round": "الجولة 14",
+       "arab": []
+      },
+      {
+       "id": "s365-4825742",
        "kickoff": "2026-12-21T15:00:00+03:00",
        "time_ar": "3:00 م",
        "venue": "",
@@ -45108,20 +45087,20 @@
        "broadcast_on": [],
        "channels": [],
        "source_url": "",
-       "home": "ألينزي ستارز",
-       "away": "Aps Bomet",
-       "home_en": "Ulinzi Stars",
-       "away_en": "Aps Bomet",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/13328",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/71255",
-       "s365_id": 4823681,
+       "home": "Mara Sugar",
+       "away": "Murang'a Seal",
+       "home_en": "Mara Sugar",
+       "away_en": "Murang'a Seal",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/82997",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/74004",
+       "s365_id": 4825742,
        "round": "الجولة 14",
        "arab": []
       },
       {
        "id": "s365-4825741",
-       "kickoff": "2026-12-21T15:00:00+03:00",
-       "time_ar": "3:00 م",
+       "kickoff": "2026-12-21T16:00:00+03:00",
+       "time_ar": "4:00 م",
        "venue": "",
        "status": "",
        "broadcast_on": [],
@@ -45139,8 +45118,8 @@
       },
       {
        "id": "s365-4877034",
-       "kickoff": "2026-12-21T15:00:00+03:00",
-       "time_ar": "3:00 م",
+       "kickoff": "2026-12-21T16:00:00+03:00",
+       "time_ar": "4:00 م",
        "venue": "",
        "status": "",
        "broadcast_on": [],
@@ -45153,25 +45132,6 @@
        "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/10663",
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/98402",
        "s365_id": 4877034,
-       "round": "الجولة 14",
-       "arab": []
-      },
-      {
-       "id": "s365-4877035",
-       "kickoff": "2026-12-21T16:00:00+03:00",
-       "time_ar": "4:00 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "Migori Youth FC",
-       "away": "بانداري",
-       "home_en": "Migori Youth FC",
-       "away_en": "Bandari",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/98403",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/13320",
-       "s365_id": 4877035,
        "round": "الجولة 14",
        "arab": []
       },
@@ -45364,7 +45324,7 @@
     {
      "competition": "V-الدوري",
      "competition_en": "V- League 1",
-     "rank": 198,
+     "rank": 199,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v4/Competitions/652",
      "matches": [
       {
@@ -45448,7 +45408,7 @@
     {
      "competition": "دوري ميانمار - الدرجة الأولى",
      "competition_en": "National League",
-     "rank": 213,
+     "rank": 214,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/7299",
      "matches": [
       {
@@ -45475,7 +45435,7 @@
     {
      "competition": "كأس QSL",
      "competition_en": "QSL Cup",
-     "rank": 214,
+     "rank": 215,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v5/Competitions/7653",
      "matches": [
       {
@@ -45540,7 +45500,7 @@
     {
      "competition": "كأس ملك البحرين",
      "competition_en": "King's Cup",
-     "rank": 219,
+     "rank": 220,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7184",
      "matches": [
       {
@@ -47259,25 +47219,6 @@
        "s365_id": 4922908,
        "round": "",
        "arab": []
-      },
-      {
-       "id": "s365-4903376",
-       "kickoff": "2026-12-22T19:00:00+03:00",
-       "time_ar": "7:00 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "أهلي حلب",
-       "away": "تشرين",
-       "home_en": "Al Ittihad Aleppo",
-       "away_en": "Tishreen SC",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/6323",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v6/Competitors/8341",
-       "s365_id": 4903376,
-       "round": "الجولة 2",
-       "arab": []
       }
      ]
     },
@@ -47969,7 +47910,7 @@
     {
      "competition": "V-الدوري",
      "competition_en": "V- League 1",
-     "rank": 203,
+     "rank": 204,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v4/Competitions/652",
      "matches": [
       {
@@ -48015,7 +47956,7 @@
     {
      "competition": "Liga Revelacao U23",
      "competition_en": "Liga Revelacao U23",
-     "rank": 213,
+     "rank": 214,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/7260",
      "matches": [
       {
@@ -48927,7 +48868,7 @@
        "id": "s365-4795353",
        "kickoff": "2026-12-23T20:30:00+03:00",
        "time_ar": "8:30 م",
-       "venue": "",
+       "venue": "ملعب تشاتسوورث",
        "status": "",
        "broadcast_on": [],
        "channels": [],
@@ -49319,6 +49260,25 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/20112",
        "s365_id": 4906108,
        "round": "الجولة 3",
+       "arab": []
+      },
+      {
+       "id": "s365-4925867",
+       "kickoff": "2026-12-23T16:00:00+03:00",
+       "time_ar": "4:00 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "كولومبي سبورتيف",
+       "away": "كانون",
+       "home_en": "Colombe",
+       "away_en": "Canon Yaounde",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/46995",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/11987",
+       "s365_id": 4925867,
+       "round": "",
        "arab": []
       },
       {
@@ -49776,7 +49736,7 @@
     {
      "competition": "الدوري الأسكتلندي الدرجة الثانية",
      "competition_en": "League One",
-     "rank": 212,
+     "rank": 213,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/66",
      "matches": [
       {
@@ -49822,7 +49782,7 @@
     {
      "competition": "الدوري الأسكتلندي الدرجة الثالثة",
      "competition_en": "League Two",
-     "rank": 216,
+     "rank": 217,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/67",
      "matches": [
       {
@@ -49868,7 +49828,7 @@
     {
      "competition": "دوري أنغولا الممتاز",
      "competition_en": "Liga Unitel Girabola",
-     "rank": 218,
+     "rank": 219,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7337",
      "matches": [
       {
@@ -49895,7 +49855,7 @@
     {
      "competition": "Primera Division Women",
      "competition_en": "Primera Division Women",
-     "rank": 233,
+     "rank": 234,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/7546",
      "matches": [
       {
@@ -49922,7 +49882,7 @@
     {
      "competition": "الدوري الألباني -الدرجة الأولى",
      "competition_en": "Kategoria e Parë",
-     "rank": 236,
+     "rank": 237,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/7540",
      "matches": [
       {
@@ -49949,7 +49909,7 @@
     {
      "competition": "Premiere Division",
      "competition_en": "Premiere Division",
-     "rank": 243,
+     "rank": 244,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/8063",
      "matches": [
       {
@@ -51020,7 +50980,7 @@
     {
      "competition": "دوري كو بارا التنزاني",
      "competition_en": "Ligi Kuu Bara",
-     "rank": 205,
+     "rank": 206,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7304",
      "matches": [
       {
@@ -51047,7 +51007,7 @@
     {
      "competition": "كأس أمير الكويت",
      "competition_en": "Emir Cup",
-     "rank": 213,
+     "rank": 214,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/6344",
      "matches": [
       {
@@ -51093,7 +51053,7 @@
     {
      "competition": "Division 3",
      "competition_en": "Division 3",
-     "rank": 249,
+     "rank": 250,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/8248",
      "matches": [
       {
@@ -51120,7 +51080,7 @@
     {
      "competition": "Ligue Haitienne",
      "competition_en": "Ligue Haitienne",
-     "rank": 254,
+     "rank": 255,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1794170836/Competitions/8536",
      "matches": [
       {
@@ -52218,7 +52178,7 @@
     {
      "competition": "دوري كو بارا التنزاني",
      "competition_en": "Ligi Kuu Bara",
-     "rank": 207,
+     "rank": 208,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v3/Competitions/7304",
      "matches": [
       {
@@ -52245,7 +52205,7 @@
     {
      "competition": "V-الدوري",
      "competition_en": "V- League 1",
-     "rank": 212,
+     "rank": 213,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v4/Competitions/652",
      "matches": [
       {
@@ -52272,7 +52232,7 @@
     {
      "competition": "الدرجة الاولى",
      "competition_en": "Premier League",
-     "rank": 216,
+     "rank": 217,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/6896",
      "matches": [
       {
@@ -52318,7 +52278,7 @@
     {
      "competition": "الدرع الأكبر",
      "competition_en": "HK Senior Shield",
-     "rank": 227,
+     "rank": 228,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/5801",
      "matches": [
       {
@@ -52345,28 +52305,9 @@
     {
      "competition": "Division 3",
      "competition_en": "Division 3",
-     "rank": 252,
+     "rank": 253,
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v2/Competitions/8248",
      "matches": [
-      {
-       "id": "s365-4848280",
-       "kickoff": "2026-12-25T13:00:00+03:00",
-       "time_ar": "1:00 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "هابوعيل مارموريك",
-       "away": "FC Jerusalem",
-       "home_en": "Hapoel Marmorek",
-       "away_en": "FC Jerusalem",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/586",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v5/Competitors/67630",
-       "s365_id": 4848280,
-       "round": "الجولة 16",
-       "arab": []
-      },
       {
        "id": "s365-4848268",
        "kickoff": "2026-12-25T14:00:00+03:00",

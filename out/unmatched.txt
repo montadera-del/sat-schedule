@@ -377,7 +377,7 @@ beIN SPORTS XTRA	USA, Canada
 beIN SPORTS XTRA en Español	USA, Canada
 beIN SPORTS en Espanol	Canada
 beIN SPORTS en Español	USA
-beIN Sport 4 HD	عربي
+beIN Sport 6 HD	عربي
 beIN Sport 7 HD	عربي
 beIN Sports 1	Australia
 beIN Sports 1 Hong Kong	Hong Kong
@@ -404,3 +404,4 @@ qazsporttv.kz	Kazakhstan
 sportdigital+	Germany, Austria, Switzerland
 ŠTV 2	Slovenia
 ŠTV 3	Slovenia
+تطبيق ستارزبلاي	عربي
