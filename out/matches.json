@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-20T11:46:04+03:00",
+ "generated": "2026-12-20T18:48:56+03:00",
  "timezone": "Asia/Baghdad",
  "satellites": [
   {
    "position": "7.0W",
    "name_ar": "نايل سات",
-   "channels": 42
+   "channels": 60
   },
   {
    "position": "26.0E",
    "name_ar": "بدر / سهيل سات",
-   "channels": 41
+   "channels": 46
   },
   {
    "position": "13.0E",
@@ -548,6 +548,11 @@
    "name_ar": "الدوري الجنوبي لكرة القدم",
    "name_en": "Non League Premier",
    "rank": 182
+  },
+  {
+   "name_ar": "الدوري الهندي للمحترفين",
+   "name_en": "I-League",
+   "rank": 184
   },
   {
    "name_ar": "كأس رابطة الأندية الإنجليزية المحترفة",
@@ -16160,7 +16165,7 @@
        "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/50868",
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/18975",
        "s365_id": 4921382,
-       "round": "",
+       "round": "الجولة 16",
        "arab": []
       },
       {
@@ -18263,6 +18268,52 @@
      ]
     },
     {
+     "competition": "الدوري الهندي للمحترفين",
+     "competition_en": "I-League",
+     "rank": 184,
+     "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/5694",
+     "matches": [
+      {
+       "id": "s365-4927085",
+       "kickoff": "2026-12-20T13:32:00+03:00",
+       "time_ar": "1:32 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "Real Kashmir",
+       "away": "Rajasthan United",
+       "home_en": "Real Kashmir",
+       "away_en": "Rajasthan United",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/46970",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/69505",
+       "s365_id": 4927085,
+       "round": "",
+       "arab": []
+      },
+      {
+       "id": "s365-4927092",
+       "kickoff": "2026-12-20T16:00:00+03:00",
+       "time_ar": "4:00 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "Sreenidi Deccan",
+       "away": "Dempo SC",
+       "home_en": "Sreenidi Deccan",
+       "away_en": "Dempo SC",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/69504",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/15459",
+       "s365_id": 4927092,
+       "round": "",
+       "arab": []
+      }
+     ]
+    },
+    {
      "competition": "الدوري السوبر",
      "competition_en": "Superliga",
      "rank": 187,
@@ -18900,25 +18951,6 @@
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/6364",
      "matches": [
       {
-       "id": "s365-4772152",
-       "kickoff": "2026-12-20T13:00:00+03:00",
-       "time_ar": "1:00 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "Silifke Belediyespor",
-       "away": "مالاتيا بيليديا سبور",
-       "home_en": "Silifke Belediyespor",
-       "away_en": "Yeni Malatyaspor",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/21991",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/10918",
-       "s365_id": 4772152,
-       "round": "",
-       "arab": []
-      },
-      {
        "id": "s365-4772144",
        "kickoff": "2026-12-20T13:00:00+03:00",
        "time_ar": "1:00 م",
@@ -18972,6 +19004,25 @@
        "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/49530",
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/987",
        "s365_id": 4772150,
+       "round": "",
+       "arab": []
+      },
+      {
+       "id": "s365-4772152",
+       "kickoff": "2026-12-20T13:00:00+03:00",
+       "time_ar": "1:00 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "Silifke Belediyespor",
+       "away": "مالاتيا بيليديا سبور",
+       "home_en": "Silifke Belediyespor",
+       "away_en": "Yeni Malatyaspor",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/21991",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/10918",
+       "s365_id": 4772152,
        "round": "",
        "arab": []
       },
@@ -19106,25 +19157,6 @@
        "arab": []
       },
       {
-       "id": "s365-4752924",
-       "kickoff": "2026-12-20T14:00:00+03:00",
-       "time_ar": "2:00 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "رايو كانتابريا",
-       "away": "بيرغانتينيوس",
-       "home_en": "Rayo Cantabria",
-       "away_en": "Bergantiños FC",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/18153",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/21924",
-       "s365_id": 4752924,
-       "round": "الجولة 16",
-       "arab": []
-      },
-      {
        "id": "s365-4752911",
        "kickoff": "2026-12-20T14:00:00+03:00",
        "time_ar": "2:00 م",
@@ -19159,6 +19191,25 @@
        "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/16989",
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/181",
        "s365_id": 4752919,
+       "round": "الجولة 16",
+       "arab": []
+      },
+      {
+       "id": "s365-4752924",
+       "kickoff": "2026-12-20T14:00:00+03:00",
+       "time_ar": "2:00 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "رايو كانتابريا",
+       "away": "بيرغانتينيوس",
+       "home_en": "Rayo Cantabria",
+       "away_en": "Bergantiños FC",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/18153",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/21924",
+       "s365_id": 4752924,
        "round": "الجولة 16",
        "arab": []
       },
@@ -20082,6 +20133,25 @@
      "logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Countries:round:15.png/v1/Competitions/7734",
      "matches": [
       {
+       "id": "s365-4888530",
+       "kickoff": "2026-12-20T17:00:00+03:00",
+       "time_ar": "5:00 م",
+       "venue": "",
+       "status": "",
+       "broadcast_on": [],
+       "channels": [],
+       "source_url": "",
+       "home": "Faetano",
+       "away": "اس فيرتوس",
+       "home_en": "Faetano",
+       "away_en": "AC Virtus",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/7514",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/71248",
+       "s365_id": 4888530,
+       "round": "الجولة 14",
+       "arab": []
+      },
+      {
        "id": "s365-4888527",
        "kickoff": "2026-12-20T17:00:00+03:00",
        "time_ar": "5:00 م",
@@ -20116,25 +20186,6 @@
        "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/20720",
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/71236",
        "s365_id": 4888529,
-       "round": "الجولة 14",
-       "arab": []
-      },
-      {
-       "id": "s365-4888530",
-       "kickoff": "2026-12-20T17:00:00+03:00",
-       "time_ar": "5:00 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "Faetano",
-       "away": "اس فيرتوس",
-       "home_en": "Faetano",
-       "away_en": "AC Virtus",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/7514",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/71248",
-       "s365_id": 4888530,
        "round": "الجولة 14",
        "arab": []
       },
@@ -22296,9 +22347,53 @@
        "venue": "بابارا بارك",
        "status": "",
        "broadcast_on": [
-        "beIN Sport 2 HD"
+        "beIN SPORTS 2"
        ],
        "channels": [
+        {
+         "name": "beIN SPORTS 2",
+         "countries": [
+          "MENA"
+         ],
+         "arab_rights": true,
+         "free": false,
+         "sat": [
+          {
+           "position": "7.0W",
+           "satellite": "Nilesat 7.0W",
+           "frequency": 11013,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "beIN SPORTS 2",
+           "kos_id": "",
+           "country": "MENA",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "نايل سات",
+           "source": "book"
+          },
+          {
+           "position": "26.0E",
+           "satellite": "Badr 26.0E",
+           "frequency": 10810,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "beIN SPORTS 2",
+           "kos_id": "",
+           "country": "Qatar",
+           "package": "",
+           "encryption": "",
+           "free": false,
+           "satellite_ar": "بدر / سهيل سات",
+           "source": "book"
+          }
+         ]
+        },
         {
          "name": "Sport 3",
          "countries": [
@@ -22338,8 +22433,8 @@
        "round": "الجولة 16",
        "arab": [
         {
-         "name": "beIN Sport 2 HD",
-         "name_src": "beIN Sport 2 HD",
+         "name": "beIN SPORTS 2",
+         "name_src": "beIN SPORTS 2",
          "commentator": "",
          "satellite": ""
         }
@@ -22376,7 +22471,7 @@
        "arab": [
         {
          "name": "Thmanyah",
-         "name_src": "Thmanyah",
+         "name_src": "ثمانية 2",
          "commentator": "",
          "satellite": ""
         }
@@ -22528,7 +22623,7 @@
        "arab": [
         {
          "name": "Thmanyah",
-         "name_src": "Thmanyah",
+         "name_src": "ثمانية 1",
          "commentator": "",
          "satellite": ""
         }
@@ -23955,10 +24050,76 @@
        "venue": "Stadio Giuseppe Meazza (Milano)",
        "status": "EventScheduled",
        "broadcast_on": [
-        "STARZPLAY",
-        "Shasha"
+        "MBC Action",
+        "Shahid"
        ],
        "channels": [
+        {
+         "name": "MBC Action",
+         "countries": [
+          "Algeria",
+          "Bahrain",
+          "Chad",
+          "Djibouti",
+          "Egypt",
+          "Iran",
+          "Iraq",
+          "Jordan",
+          "Kuwait",
+          "Lebanon",
+          "Libya",
+          "Mauritania",
+          "Morocco",
+          "Oman",
+          "Palestine",
+          "Qatar",
+          "Saudi Arabia",
+          "Somalia",
+          "Sudan",
+          "Syria",
+          "Tunisia",
+          "United Arab Emirates",
+          "Yemen"
+         ],
+         "arab_rights": true,
+         "free": true,
+         "sat": [
+          {
+           "position": "7.0W",
+           "satellite": "Nilesat 7.0W",
+           "frequency": 11471,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "MBC Action HD",
+           "kos_id": "",
+           "country": "United Arab Emirates",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "نايل سات",
+           "source": "book"
+          },
+          {
+           "position": "26.0E",
+           "satellite": "Badr 26.0E",
+           "frequency": 11270,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "MBC Action HD",
+           "kos_id": "",
+           "country": "United Arab Emirates",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "بدر / سهيل سات",
+           "source": "book"
+          }
+         ]
+        },
         {
          "name": "MBC 1",
          "countries": [
@@ -24017,72 +24178,6 @@
            "name": "MBC",
            "kos_id": "",
            "country": "MENA",
-           "package": "",
-           "encryption": "Clear",
-           "free": true,
-           "satellite_ar": "بدر / سهيل سات",
-           "source": "book"
-          }
-         ]
-        },
-        {
-         "name": "MBC Action",
-         "countries": [
-          "Algeria",
-          "Bahrain",
-          "Chad",
-          "Djibouti",
-          "Egypt",
-          "Iran",
-          "Iraq",
-          "Jordan",
-          "Kuwait",
-          "Lebanon",
-          "Libya",
-          "Mauritania",
-          "Morocco",
-          "Oman",
-          "Palestine",
-          "Qatar",
-          "Saudi Arabia",
-          "Somalia",
-          "Sudan",
-          "Syria",
-          "Tunisia",
-          "United Arab Emirates",
-          "Yemen"
-         ],
-         "arab_rights": false,
-         "free": true,
-         "sat": [
-          {
-           "position": "7.0W",
-           "satellite": "Nilesat 7.0W",
-           "frequency": 11471,
-           "polarization": "V",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "MBC Action HD",
-           "kos_id": "",
-           "country": "United Arab Emirates",
-           "package": "",
-           "encryption": "Clear",
-           "free": true,
-           "satellite_ar": "نايل سات",
-           "source": "book"
-          },
-          {
-           "position": "26.0E",
-           "satellite": "Badr 26.0E",
-           "frequency": 11270,
-           "polarization": "V",
-           "symbol_rate": 27500,
-           "fec": "",
-           "standard": "",
-           "name": "MBC Action HD",
-           "kos_id": "",
-           "country": "United Arab Emirates",
            "package": "",
            "encryption": "Clear",
            "free": true,
@@ -24688,7 +24783,21 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v4/Competitors/236",
        "s365_id": 4869616,
        "round": "",
-       "arab": []
+       "arab": [
+        {
+         "name": "MBC Action",
+         "name_src": "MBC Action",
+         "commentator": "",
+         "satellite": ""
+        },
+        {
+         "name": "Shahid",
+         "name_src": "شاهد - Shahid VIP",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       }
      ]
     },
@@ -25202,9 +25311,37 @@
        "venue": "ستاد الكلية الحربية",
        "status": "",
        "broadcast_on": [
-        "ON Sport"
+        "ON Sport Plus"
        ],
-       "channels": [],
+       "channels": [
+        {
+         "name": "ON Sport Plus",
+         "countries": [
+          "MENA"
+         ],
+         "arab_rights": true,
+         "free": true,
+         "sat": [
+          {
+           "position": "7.0W",
+           "satellite": "Nilesat 7.0W",
+           "frequency": 11977,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "ON Sport Plus HD",
+           "kos_id": "",
+           "country": "MENA",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "نايل سات",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "",
        "home": "بترول اسيوط",
        "away": "الشرقية إنبي",
@@ -25214,7 +25351,15 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v6/Competitors/8300",
        "s365_id": 4804814,
        "round": "الجولة 12",
-       "arab": []
+       "arab": [
+        {
+         "name": "ON Sport Plus",
+         "name_src": "ON Sport Plus",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       },
       {
        "id": "s365-4804815",
@@ -25223,9 +25368,37 @@
        "venue": "استاد برج العرب",
        "status": "",
        "broadcast_on": [
-        "ON Sport"
+        "ON Sport Max"
        ],
-       "channels": [],
+       "channels": [
+        {
+         "name": "ON Sport Max",
+         "countries": [
+          "MENA"
+         ],
+         "arab_rights": true,
+         "free": true,
+         "sat": [
+          {
+           "position": "7.0W",
+           "satellite": "Nilesat 7.0W",
+           "frequency": 11977,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "ON Sport Max HD",
+           "kos_id": "",
+           "country": "MENA",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "نايل سات",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "",
        "home": "ابو قير للاسمدة",
        "away": "وادي دجلة",
@@ -25235,7 +25408,15 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/8311",
        "s365_id": 4804815,
        "round": "الجولة 12",
-       "arab": []
+       "arab": [
+        {
+         "name": "ON Sport Max",
+         "name_src": "ON Sport Max",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       },
       {
        "id": "s365-4804816",
@@ -25244,9 +25425,37 @@
        "venue": "استاد غزل المحلة",
        "status": "",
        "broadcast_on": [
-        "ON Sport"
+        "On Sport"
        ],
-       "channels": [],
+       "channels": [
+        {
+         "name": "On Sport",
+         "countries": [
+          "MENA"
+         ],
+         "arab_rights": true,
+         "free": true,
+         "sat": [
+          {
+           "position": "7.0W",
+           "satellite": "Nilesat 7.0W",
+           "frequency": 11977,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "ON Sport HD",
+           "kos_id": "",
+           "country": "MENA",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "نايل سات",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "",
        "home": "غزل المحلة",
        "away": "المقاولون العرب",
@@ -25256,7 +25465,15 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v6/Competitors/8310",
        "s365_id": 4804816,
        "round": "الجولة 12",
-       "arab": []
+       "arab": [
+        {
+         "name": "On Sport",
+         "name_src": "On Sport",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       },
       {
        "id": "s365-4804817",
@@ -25265,9 +25482,37 @@
        "venue": "استاد السويس",
        "status": "",
        "broadcast_on": [
-        "ON Sport"
+        "ON Sport Max"
        ],
-       "channels": [],
+       "channels": [
+        {
+         "name": "ON Sport Max",
+         "countries": [
+          "MENA"
+         ],
+         "arab_rights": true,
+         "free": true,
+         "sat": [
+          {
+           "position": "7.0W",
+           "satellite": "Nilesat 7.0W",
+           "frequency": 11977,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "ON Sport Max HD",
+           "kos_id": "",
+           "country": "MENA",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "نايل سات",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "",
        "home": "البنك الاهلي",
        "away": "القناة",
@@ -25277,7 +25522,15 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/12252",
        "s365_id": 4804817,
        "round": "الجولة 12",
-       "arab": []
+       "arab": [
+        {
+         "name": "ON Sport Max",
+         "name_src": "ON Sport Max",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       }
      ]
     },
@@ -25293,7 +25546,9 @@
        "time_ar": "3:15 م",
        "venue": "",
        "status": "",
-       "broadcast_on": [],
+       "broadcast_on": [
+        "Thmanyah"
+       ],
        "channels": [],
        "source_url": "",
        "home": "الرائد",
@@ -25304,7 +25559,15 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/55796",
        "s365_id": 4908543,
        "round": "الجولة 16",
-       "arab": []
+       "arab": [
+        {
+         "name": "Thmanyah",
+         "name_src": "Thmanyah",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       },
       {
        "id": "s365-4908544",
@@ -25312,7 +25575,9 @@
        "time_ar": "3:15 م",
        "venue": "",
        "status": "",
-       "broadcast_on": [],
+       "broadcast_on": [
+        "Thmanyah"
+       ],
        "channels": [],
        "source_url": "",
        "home": "الزلفي",
@@ -25323,7 +25588,15 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v5/Competitors/55794",
        "s365_id": 4908544,
        "round": "الجولة 16",
-       "arab": []
+       "arab": [
+        {
+         "name": "Thmanyah",
+         "name_src": "Thmanyah",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       },
       {
        "id": "s365-4908545",
@@ -25331,7 +25604,9 @@
        "time_ar": "6:25 م",
        "venue": "",
        "status": "",
-       "broadcast_on": [],
+       "broadcast_on": [
+        "Thmanyah"
+       ],
        "channels": [],
        "source_url": "",
        "home": "جدة",
@@ -25342,7 +25617,15 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/57363",
        "s365_id": 4908545,
        "round": "الجولة 16",
-       "arab": []
+       "arab": [
+        {
+         "name": "Thmanyah",
+         "name_src": "Thmanyah",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       }
      ]
     },
@@ -26372,8 +26655,8 @@
       },
       {
        "id": "s365-4782033",
-       "kickoff": "2026-12-22T14:00:00+03:00",
-       "time_ar": "2:00 م",
+       "kickoff": "2026-12-22T18:00:00+03:00",
+       "time_ar": "6:00 م",
        "venue": "",
        "status": "",
        "broadcast_on": [],
@@ -26525,8 +26808,8 @@
        "venue": "إتحاد كلباء",
        "status": "",
        "broadcast_on": [
-        "أبوظبي الرياضية",
-        "دبي الرياضية"
+        "Abu Dhabi Sports 2",
+        "Dubai Sports 1"
        ],
        "channels": [],
        "source_url": "",
@@ -26538,7 +26821,21 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/8345",
        "s365_id": 4866886,
        "round": "الجولة 12",
-       "arab": []
+       "arab": [
+        {
+         "name": "Abu Dhabi Sports 2",
+         "name_src": "Abu Dhabi Sports 2",
+         "commentator": "",
+         "satellite": ""
+        },
+        {
+         "name": "Dubai Sports 1",
+         "name_src": "Dubai Sports 1",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       },
       {
        "id": "s365-4866887",
@@ -26547,10 +26844,55 @@
        "venue": "استاد حمدان بن راشد آل مكتوم",
        "status": "",
        "broadcast_on": [
-        "أبوظبي الرياضية",
-        "دبي الرياضية"
+        "Abu Dhabi Sports 1",
+        "Dubai Sport 2"
        ],
-       "channels": [],
+       "channels": [
+        {
+         "name": "Abu Dhabi Sports 1",
+         "countries": [
+          "MENA"
+         ],
+         "arab_rights": true,
+         "free": true,
+         "sat": [
+          {
+           "position": "7.0W",
+           "satellite": "Nilesat 7.0W",
+           "frequency": 11411,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Abu Dhabi Sports 1",
+           "kos_id": "",
+           "country": "MENA",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "نايل سات",
+           "source": "book"
+          },
+          {
+           "position": "26.0E",
+           "satellite": "Badr 26.0E",
+           "frequency": 11804,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Abu Dhabi Sports 1",
+           "kos_id": "",
+           "country": "MENA",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "بدر / سهيل سات",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "",
        "home": "حتا",
        "away": "يونايتد",
@@ -26560,7 +26902,21 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/77221",
        "s365_id": 4866887,
        "round": "الجولة 12",
-       "arab": []
+       "arab": [
+        {
+         "name": "Abu Dhabi Sports 1",
+         "name_src": "Abu Dhabi Sports 1",
+         "commentator": "",
+         "satellite": ""
+        },
+        {
+         "name": "Dubai Sport 2",
+         "name_src": "Dubai Sport 2",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       },
       {
        "id": "5835837",
@@ -26569,10 +26925,55 @@
        "venue": "Ajman Stadium",
        "status": "EventScheduled",
        "broadcast_on": [
-        "أبوظبي الرياضية",
-        "دبي الرياضية"
+        "Abu Dhabi Sports 1",
+        "Dubai Sports 1"
        ],
-       "channels": [],
+       "channels": [
+        {
+         "name": "Abu Dhabi Sports 1",
+         "countries": [
+          "MENA"
+         ],
+         "arab_rights": true,
+         "free": true,
+         "sat": [
+          {
+           "position": "7.0W",
+           "satellite": "Nilesat 7.0W",
+           "frequency": 11411,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Abu Dhabi Sports 1",
+           "kos_id": "",
+           "country": "MENA",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "نايل سات",
+           "source": "book"
+          },
+          {
+           "position": "26.0E",
+           "satellite": "Badr 26.0E",
+           "frequency": 11804,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Abu Dhabi Sports 1",
+           "kos_id": "",
+           "country": "MENA",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "بدر / سهيل سات",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "https://www.livesoccertv.com/match/ajman-vs-al-wasl/3yds8",
        "home": "عجمان",
        "away": "الوصل",
@@ -26582,7 +26983,21 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/8346",
        "s365_id": 4866882,
        "round": "الجولة 12",
-       "arab": []
+       "arab": [
+        {
+         "name": "Abu Dhabi Sports 1",
+         "name_src": "Abu Dhabi Sports 1",
+         "commentator": "",
+         "satellite": ""
+        },
+        {
+         "name": "Dubai Sports 1",
+         "name_src": "Dubai Sports 1",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       }
      ]
     },
@@ -26599,9 +27014,37 @@
        "venue": "استاد السويس",
        "status": "",
        "broadcast_on": [
-        "ON Sport"
+        "ON Sport Plus"
        ],
-       "channels": [],
+       "channels": [
+        {
+         "name": "ON Sport Plus",
+         "countries": [
+          "MENA"
+         ],
+         "arab_rights": true,
+         "free": true,
+         "sat": [
+          {
+           "position": "7.0W",
+           "satellite": "Nilesat 7.0W",
+           "frequency": 11977,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "ON Sport Plus HD",
+           "kos_id": "",
+           "country": "MENA",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "نايل سات",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "",
        "home": "المصري",
        "away": "الجونة",
@@ -26611,7 +27054,15 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/8308",
        "s365_id": 4804818,
        "round": "الجولة 12",
-       "arab": []
+       "arab": [
+        {
+         "name": "ON Sport Plus",
+         "name_src": "ON Sport Plus",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       },
       {
        "id": "s365-4804819",
@@ -26620,9 +27071,37 @@
        "venue": "استاد برج العرب",
        "status": "",
        "broadcast_on": [
-        "ON Sport"
+        "ON Sport Max"
        ],
-       "channels": [],
+       "channels": [
+        {
+         "name": "ON Sport Max",
+         "countries": [
+          "MENA"
+         ],
+         "arab_rights": true,
+         "free": true,
+         "sat": [
+          {
+           "position": "7.0W",
+           "satellite": "Nilesat 7.0W",
+           "frequency": 11977,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "ON Sport Max HD",
+           "kos_id": "",
+           "country": "MENA",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "نايل سات",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "",
        "home": "سموحة",
        "away": "بيراميدز",
@@ -26632,7 +27111,15 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/22143",
        "s365_id": 4804819,
        "round": "الجولة 12",
-       "arab": []
+       "arab": [
+        {
+         "name": "ON Sport Max",
+         "name_src": "ON Sport Max",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       },
       {
        "id": "s365-4804820",
@@ -26641,9 +27128,37 @@
        "venue": "استاد هيئة قناة السويس بالإسماعيلية",
        "status": "",
        "broadcast_on": [
-        "ON Sport"
+        "On Sport"
        ],
-       "channels": [],
+       "channels": [
+        {
+         "name": "On Sport",
+         "countries": [
+          "MENA"
+         ],
+         "arab_rights": true,
+         "free": true,
+         "sat": [
+          {
+           "position": "7.0W",
+           "satellite": "Nilesat 7.0W",
+           "frequency": 11977,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "ON Sport HD",
+           "kos_id": "",
+           "country": "MENA",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "نايل سات",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "",
        "home": "الزمالك",
        "away": "طلائع الجيش",
@@ -26653,7 +27168,15 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/8306",
        "s365_id": 4804820,
        "round": "الجولة 12",
-       "arab": []
+       "arab": [
+        {
+         "name": "On Sport",
+         "name_src": "On Sport",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       }
      ]
     },
@@ -26670,7 +27193,7 @@
        "venue": "",
        "status": "",
        "broadcast_on": [
-        "الرياضية المغربية"
+        "Morocco Sport (3)"
        ],
        "channels": [],
        "source_url": "",
@@ -26682,7 +27205,15 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/21192",
        "s365_id": 4922875,
        "round": "الجولة 11",
-       "arab": []
+       "arab": [
+        {
+         "name": "Morocco Sport (3)",
+         "name_src": "Morocco Sport (3)",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       },
       {
        "id": "s365-4922876",
@@ -26691,7 +27222,7 @@
        "venue": "",
        "status": "",
        "broadcast_on": [
-        "الرياضية المغربية"
+        "Morocco Sport (3)"
        ],
        "channels": [],
        "source_url": "",
@@ -26703,7 +27234,15 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/8322",
        "s365_id": 4922876,
        "round": "الجولة 11",
-       "arab": []
+       "arab": [
+        {
+         "name": "Morocco Sport (3)",
+         "name_src": "Morocco Sport (3)",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       },
       {
        "id": "s365-4922877",
@@ -26712,7 +27251,7 @@
        "venue": "",
        "status": "",
        "broadcast_on": [
-        "الرياضية المغربية"
+        "Morocco Sport (3)"
        ],
        "channels": [],
        "source_url": "",
@@ -26724,7 +27263,15 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/30489",
        "s365_id": 4922877,
        "round": "الجولة 11",
-       "arab": []
+       "arab": [
+        {
+         "name": "Morocco Sport (3)",
+         "name_src": "Morocco Sport (3)",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       }
      ]
     },
@@ -26741,9 +27288,37 @@
        "venue": "",
        "status": "",
        "broadcast_on": [
-        "الأردن الرياضية"
+        "Jordan Sport"
        ],
-       "channels": [],
+       "channels": [
+        {
+         "name": "Jordan Sport",
+         "countries": [
+          "MENA"
+         ],
+         "arab_rights": true,
+         "free": true,
+         "sat": [
+          {
+           "position": "7.0W",
+           "satellite": "Nilesat 7.0W",
+           "frequency": 12034,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "Jordan TV Sport HD",
+           "kos_id": "",
+           "country": "MENA",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "نايل سات",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "",
        "home": "السلط",
        "away": "دوقرة",
@@ -26753,7 +27328,15 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/76783",
        "s365_id": 4892083,
        "round": "الجولة 12",
-       "arab": []
+       "arab": [
+        {
+         "name": "Jordan Sport",
+         "name_src": "Jordan Sport",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       }
      ]
     },
@@ -26769,7 +27352,9 @@
        "time_ar": "3:20 م",
        "venue": "",
        "status": "",
-       "broadcast_on": [],
+       "broadcast_on": [
+        "Thmanyah"
+       ],
        "channels": [],
        "source_url": "",
        "home": "النجمة",
@@ -26780,7 +27365,15 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/55669",
        "s365_id": 4908546,
        "round": "الجولة 16",
-       "arab": []
+       "arab": [
+        {
+         "name": "Thmanyah",
+         "name_src": "Thmanyah",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       },
       {
        "id": "s365-4908547",
@@ -26788,7 +27381,9 @@
        "time_ar": "3:25 م",
        "venue": "",
        "status": "",
-       "broadcast_on": [],
+       "broadcast_on": [
+        "Thmanyah"
+       ],
        "channels": [],
        "source_url": "",
        "home": "الجبلين",
@@ -26799,7 +27394,15 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/30662",
        "s365_id": 4908547,
        "round": "الجولة 16",
-       "arab": []
+       "arab": [
+        {
+         "name": "Thmanyah",
+         "name_src": "Thmanyah",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       },
       {
        "id": "s365-4908548",
@@ -26807,7 +27410,9 @@
        "time_ar": "5:35 م",
        "venue": "",
        "status": "",
-       "broadcast_on": [],
+       "broadcast_on": [
+        "Thmanyah"
+       ],
        "channels": [],
        "source_url": "",
        "home": "هجر",
@@ -26818,7 +27423,15 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v4/Competitors/24241",
        "s365_id": 4908548,
        "round": "الجولة 16",
-       "arab": []
+       "arab": [
+        {
+         "name": "Thmanyah",
+         "name_src": "Thmanyah",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       }
      ]
     },
@@ -28345,10 +28958,55 @@
        "venue": "آل مكتوم",
        "status": "",
        "broadcast_on": [
-        "أبوظبي الرياضية",
-        "دبي الرياضية"
+        "Abu Dhabi Sports 1",
+        "Dubai Sports 1"
        ],
-       "channels": [],
+       "channels": [
+        {
+         "name": "Abu Dhabi Sports 1",
+         "countries": [
+          "MENA"
+         ],
+         "arab_rights": true,
+         "free": true,
+         "sat": [
+          {
+           "position": "7.0W",
+           "satellite": "Nilesat 7.0W",
+           "frequency": 11411,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Abu Dhabi Sports 1",
+           "kos_id": "",
+           "country": "MENA",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "نايل سات",
+           "source": "book"
+          },
+          {
+           "position": "26.0E",
+           "satellite": "Badr 26.0E",
+           "frequency": 11804,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Abu Dhabi Sports 1",
+           "kos_id": "",
+           "country": "MENA",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "بدر / سهيل سات",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "",
        "home": "النصر",
        "away": "خورفكان",
@@ -28358,7 +29016,21 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/11134",
        "s365_id": 4866885,
        "round": "الجولة 12",
-       "arab": []
+       "arab": [
+        {
+         "name": "Abu Dhabi Sports 1",
+         "name_src": "Abu Dhabi Sports 1",
+         "commentator": "",
+         "satellite": ""
+        },
+        {
+         "name": "Dubai Sports 1",
+         "name_src": "Dubai Sports 1",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       },
       {
        "id": "5815507",
@@ -28367,10 +29039,83 @@
        "venue": "Sharjah Stadium",
        "status": "EventScheduled",
        "broadcast_on": [
-        "أبوظبي الرياضية",
-        "دبي الرياضية"
+        "Abu Dhabi Sports 1",
+        "Dubai Sports 1",
+        "Sharjah Sports"
        ],
-       "channels": [],
+       "channels": [
+        {
+         "name": "Sharjah Sports",
+         "countries": [
+          "MENA"
+         ],
+         "arab_rights": true,
+         "free": true,
+         "sat": [
+          {
+           "position": "7.0W",
+           "satellite": "Nilesat 7.0W",
+           "frequency": 11013,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "Sharjah Sports HD",
+           "kos_id": "",
+           "country": "MENA",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "نايل سات",
+           "source": "book"
+          }
+         ]
+        },
+        {
+         "name": "Abu Dhabi Sports 1",
+         "countries": [
+          "MENA"
+         ],
+         "arab_rights": true,
+         "free": true,
+         "sat": [
+          {
+           "position": "7.0W",
+           "satellite": "Nilesat 7.0W",
+           "frequency": 11411,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Abu Dhabi Sports 1",
+           "kos_id": "",
+           "country": "MENA",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "نايل سات",
+           "source": "book"
+          },
+          {
+           "position": "26.0E",
+           "satellite": "Badr 26.0E",
+           "frequency": 11804,
+           "polarization": "H",
+           "symbol_rate": 30000,
+           "fec": "",
+           "standard": "",
+           "name": "Abu Dhabi Sports 1",
+           "kos_id": "",
+           "country": "MENA",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "بدر / سهيل سات",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "https://www.livesoccertv.com/match/al-ain-vs-al-sharjah/3ym83",
        "home": "الشارقة",
        "away": "العين",
@@ -28380,7 +29125,27 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v4/Competitors/8353",
        "s365_id": 4866881,
        "round": "الجولة 12",
-       "arab": []
+       "arab": [
+        {
+         "name": "Abu Dhabi Sports 1",
+         "name_src": "Abu Dhabi Sports 1",
+         "commentator": "",
+         "satellite": ""
+        },
+        {
+         "name": "Dubai Sports 1",
+         "name_src": "Dubai Sports 1",
+         "commentator": "",
+         "satellite": ""
+        },
+        {
+         "name": "Sharjah Sports",
+         "name_src": "Sharjah Sports",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       }
      ]
     },
@@ -28397,9 +29162,37 @@
        "venue": "استاد الإسكندرية",
        "status": "",
        "broadcast_on": [
-        "ON Sport"
+        "ON Sport Plus"
        ],
-       "channels": [],
+       "channels": [
+        {
+         "name": "ON Sport Plus",
+         "countries": [
+          "MENA"
+         ],
+         "arab_rights": true,
+         "free": true,
+         "sat": [
+          {
+           "position": "7.0W",
+           "satellite": "Nilesat 7.0W",
+           "frequency": 11977,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "ON Sport Plus HD",
+           "kos_id": "",
+           "country": "MENA",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "نايل سات",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "",
        "home": "الاتحاد السكندري",
        "away": "زد",
@@ -28409,7 +29202,15 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/29732",
        "s365_id": 4804821,
        "round": "الجولة 12",
-       "arab": []
+       "arab": [
+        {
+         "name": "ON Sport Plus",
+         "name_src": "ON Sport Plus",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       },
       {
        "id": "s365-4804822",
@@ -28418,9 +29219,37 @@
        "venue": "استاد السويس",
        "status": "",
        "broadcast_on": [
-        "ON Sport"
+        "ON Sport Max"
        ],
-       "channels": [],
+       "channels": [
+        {
+         "name": "ON Sport Max",
+         "countries": [
+          "MENA"
+         ],
+         "arab_rights": true,
+         "free": true,
+         "sat": [
+          {
+           "position": "7.0W",
+           "satellite": "Nilesat 7.0W",
+           "frequency": 11977,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "ON Sport Max HD",
+           "kos_id": "",
+           "country": "MENA",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "نايل سات",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "",
        "home": "منتخب السويس بتروجت",
        "away": "مودرن سبورت",
@@ -28430,7 +29259,15 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/50877",
        "s365_id": 4804822,
        "round": "الجولة 12",
-       "arab": []
+       "arab": [
+        {
+         "name": "ON Sport Max",
+         "name_src": "ON Sport Max",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       },
       {
        "id": "s365-4804823",
@@ -28439,9 +29276,37 @@
        "venue": "استاد المقاولون العرب",
        "status": "",
        "broadcast_on": [
-        "ON Sport"
+        "On Sport"
        ],
-       "channels": [],
+       "channels": [
+        {
+         "name": "On Sport",
+         "countries": [
+          "MENA"
+         ],
+         "arab_rights": true,
+         "free": true,
+         "sat": [
+          {
+           "position": "7.0W",
+           "satellite": "Nilesat 7.0W",
+           "frequency": 11977,
+           "polarization": "V",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "ON Sport HD",
+           "kos_id": "",
+           "country": "MENA",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "نايل سات",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "",
        "home": "سيراميكا كليوباترا",
        "away": "الأهلي",
@@ -28451,7 +29316,15 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v20/Competitors/8200",
        "s365_id": 4804823,
        "round": "الجولة 12",
-       "arab": []
+       "arab": [
+        {
+         "name": "On Sport",
+         "name_src": "On Sport",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       }
      ]
     },
@@ -28468,7 +29341,7 @@
        "venue": "",
        "status": "",
        "broadcast_on": [
-        "الرياضية المغربية"
+        "Morocco Sport (3)"
        ],
        "channels": [],
        "source_url": "",
@@ -28480,7 +29353,15 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/8326",
        "s365_id": 4922878,
        "round": "الجولة 11",
-       "arab": []
+       "arab": [
+        {
+         "name": "Morocco Sport (3)",
+         "name_src": "Morocco Sport (3)",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       }
      ]
     },
@@ -28497,9 +29378,37 @@
        "venue": "",
        "status": "",
        "broadcast_on": [
-        "الأردن الرياضية"
+        "Jordan Sport"
        ],
-       "channels": [],
+       "channels": [
+        {
+         "name": "Jordan Sport",
+         "countries": [
+          "MENA"
+         ],
+         "arab_rights": true,
+         "free": true,
+         "sat": [
+          {
+           "position": "7.0W",
+           "satellite": "Nilesat 7.0W",
+           "frequency": 12034,
+           "polarization": "H",
+           "symbol_rate": 27500,
+           "fec": "",
+           "standard": "",
+           "name": "Jordan TV Sport HD",
+           "kos_id": "",
+           "country": "MENA",
+           "package": "",
+           "encryption": "Clear",
+           "free": true,
+           "satellite_ar": "نايل سات",
+           "source": "book"
+          }
+         ]
+        }
+       ],
        "source_url": "",
        "home": "الجزيرة",
        "away": "العربي",
@@ -28509,7 +29418,15 @@
        "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v3/Competitors/8282",
        "s365_id": 4892090,
        "round": "الجولة 12",
-       "arab": []
+       "arab": [
+        {
+         "name": "Jordan Sport",
+         "name_src": "Jordan Sport",
+         "commentator": "",
+         "satellite": ""
+        }
+       ],
+       "commentator": ""
       }
      ]
     },
@@ -35100,25 +36017,6 @@
       },
       {
        "id": "s365-4886921",
-       "kickoff": "2026-12-26T20:00:00+03:00",
-       "time_ar": "8:00 م",
-       "venue": "",
-       "status": "",
-       "broadcast_on": [],
-       "channels": [],
-       "source_url": "",
-       "home": "بيتار القدس",
-       "away": "النادي الرياضي اشدود",
-       "home_en": "Beitar Jerusalem",
-       "away_en": "SC Ashdod",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/559",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/569",
-       "s365_id": 4886921,
-       "round": "",
-       "arab": []
-      },
-      {
-       "id": "s365-4886926",
        "kickoff": "2026-12-26T21:00:00+03:00",
        "time_ar": "9:00 م",
        "venue": "",
@@ -35126,7 +36024,7 @@
        "broadcast_on": [],
        "channels": [
         {
-         "name": "Sport 5",
+         "name": "Sport 5 Live HD",
          "countries": [
           "Israel"
          ],
@@ -35141,7 +36039,7 @@
            "symbol_rate": 30000,
            "fec": "",
            "standard": "",
-           "name": "5SPORT HD",
+           "name": "5LIVE HD",
            "kos_id": "",
            "country": "Israel",
            "package": "",
@@ -35154,13 +36052,13 @@
         }
        ],
        "source_url": "",
-       "home": "هبوعيل تل أبيب",
-       "away": "مكابي تل أبيب",
-       "home_en": "Hapoel Tel Aviv",
-       "away_en": "Maccabi Tel Aviv",
-       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v5/Competitors/567",
-       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v11/Competitors/566",
-       "s365_id": 4886926,
+       "home": "بيتار القدس",
+       "away": "النادي الرياضي اشدود",
+       "home_en": "Beitar Jerusalem",
+       "away_en": "SC Ashdod",
+       "home_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v2/Competitors/559",
+       "away_logo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_1,d_Competitors:default1.png/v1/Competitors/569",
+       "s365_id": 4886921,
        "round": "",
        "arab": []
       }

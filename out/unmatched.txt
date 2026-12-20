@@ -76,6 +76,7 @@ DIRECTV Sports Uruguay	Uruguay
 DIRECTV Sports Venezuela	Venezuela
 Dialog TV	Sri Lanka
 Diwan Sport	Tunisia
+Dubai Sport 2	عربي
 ELTA Sports 1	Chinese Taipei
 ELTA Sports 2	Chinese Taipei
 ESPN 4 Sur	Bolivia, Colombia, Ecuador, Paraguay, Peru, Uruguay, Venezuela
@@ -149,6 +150,7 @@ MTV Urheilu 3	Finland
 Medianet	Maldives
 Megogo	Ukraine
 Migu	China
+Morocco Sport (3)	عربي
 MyTV Vietnam	Vietnam
 MáXimo 360	South Africa
 NBC	USA, Puerto Rico
