@@ -5240,40 +5240,9 @@
   "checked": "2026-12-16T13:51:08.520863+00:00"
  },
  "Setanta Sports Georgia": {
-  "status": "sat",
-  "sat": [
-   {
-    "position": "4.8E",
-    "satellite": "Astra 4A",
-    "frequency": 11957,
-    "polarization": "H",
-    "symbol_rate": 27500,
-    "fec": "5/6",
-    "standard": "DVB-S2",
-    "name": "Setanta Sport Evraziya",
-    "kos_id": "Setanta Sports",
-    "country": "Ireland",
-    "package": "TV3 Group",
-    "encryption": "VideoGuard",
-    "free": false
-   },
-   {
-    "position": "4.8E",
-    "satellite": "Astra 4A",
-    "frequency": 12207,
-    "polarization": "V",
-    "symbol_rate": 30000,
-    "fec": "2/3",
-    "standard": "DVB-S2",
-    "name": "Setanta Sports Ukraine",
-    "kos_id": "Setanta Sports",
-    "country": "Ukraine",
-    "package": "Viasat",
-    "encryption": "VeriMatrix",
-    "free": false
-   }
-  ],
-  "checked": "2026-12-13T16:13:06.128647+00:00"
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-21T09:06:35.777503+00:00"
  },
  "Silk Universal": {
   "status": "unmatched",
@@ -8938,7 +8907,7 @@
  "TV3+ Norway": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-13T16:18:50.980134+00:00"
+  "checked": "2026-12-21T09:06:35.778208+00:00"
  },
  "Canal+ Live 15": {
   "status": "unmatched",
@@ -13365,76 +13334,14 @@
   "checked": "2026-11-26T21:53:50.867237+00:00"
  },
  "SuperSport 3 Digitalb": {
-  "status": "sat",
-  "sat": [
-   {
-    "position": "16.0E",
-    "satellite": "Eutelsat 16D",
-    "frequency": 10845,
-    "polarization": "H",
-    "symbol_rate": 30000,
-    "fec": "3/5",
-    "standard": "DVB-S2",
-    "name": "SuperSport HD-3",
-    "kos_id": "SS-3 HD",
-    "country": "Albania",
-    "package": "Digit Alb",
-    "encryption": "Conax",
-    "free": false
-   },
-   {
-    "position": "39.0E",
-    "satellite": "Hellas Sat 4",
-    "frequency": 10930,
-    "polarization": "H",
-    "symbol_rate": 30000,
-    "fec": "5/6",
-    "standard": "DVB-S2",
-    "name": "SuperSport HD-3",
-    "kos_id": "SS3-HD",
-    "country": "Albania",
-    "package": "Tring Digital",
-    "encryption": "Conax",
-    "free": false
-   }
-  ],
-  "checked": "2026-12-13T16:13:06.126800+00:00"
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-21T09:06:35.774777+00:00"
  },
  "SuperSport Kosova 3": {
-  "status": "sat",
-  "sat": [
-   {
-    "position": "16.0E",
-    "satellite": "Eutelsat 16D",
-    "frequency": 10845,
-    "polarization": "H",
-    "symbol_rate": 30000,
-    "fec": "3/5",
-    "standard": "DVB-S2",
-    "name": "SuperSport HD-3",
-    "kos_id": "SS-3 HD",
-    "country": "Albania",
-    "package": "Digit Alb",
-    "encryption": "Conax",
-    "free": false
-   },
-   {
-    "position": "39.0E",
-    "satellite": "Hellas Sat 4",
-    "frequency": 10930,
-    "polarization": "H",
-    "symbol_rate": 30000,
-    "fec": "5/6",
-    "standard": "DVB-S2",
-    "name": "SuperSport HD-3",
-    "kos_id": "SS3-HD",
-    "country": "Albania",
-    "package": "Tring Digital",
-    "encryption": "Conax",
-    "free": false
-   }
-  ],
-  "checked": "2026-12-13T16:13:06.129399+00:00"
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-21T09:06:35.777859+00:00"
  },
  "SuperSport 2 Digitalb": {
   "status": "sat",
@@ -14307,7 +14214,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-13T16:13:21.019617+00:00"
+  "checked": "2026-12-21T09:11:20.814382+00:00"
  },
  "Sport TV7": {
   "status": "unmatched",
@@ -14372,25 +14279,9 @@
   "checked": "2026-12-11T18:24:59.628501+00:00"
  },
  "V Sport Premier League 2": {
-  "status": "sat",
-  "sat": [
-   {
-    "position": "0.8W",
-    "satellite": "Thor 6",
-    "frequency": 10809,
-    "polarization": "H",
-    "symbol_rate": 25000,
-    "fec": "3/4",
-    "standard": "DVB-S2",
-    "name": "V Sport Premier League 2 HD",
-    "kos_id": "V sport Premier League 2 HD",
-    "country": "Sweden",
-    "package": "Allente",
-    "encryption": "Conax / Nagravision 3 / VideoGuard",
-    "free": false
-   }
-  ],
-  "checked": "2026-12-13T16:13:35.968021+00:00"
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-21T09:17:01.789991+00:00"
  },
  "V Sport Premier League 4": {
   "status": "sat",
@@ -14441,10 +14332,10 @@
    {
     "position": "0.8W",
     "satellite": "Thor 6",
-    "frequency": 10809,
+    "frequency": 10804,
     "polarization": "H",
-    "symbol_rate": 25000,
-    "fec": "3/4",
+    "symbol_rate": 15763,
+    "fec": "None",
     "standard": "DVB-S2",
     "name": "V Sport Premier League 1 HD",
     "kos_id": "V sport Premier League 1 HD",
@@ -14454,17 +14345,17 @@
     "free": false
    }
   ],
-  "checked": "2026-12-13T16:13:21.019332+00:00"
+  "checked": "2026-12-21T09:18:38.490064+00:00"
  },
  "DAZN3 Spain": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-13T16:13:35.968388+00:00"
+  "checked": "2026-12-21T09:15:31.207878+00:00"
  },
  "Sport TV3": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-13T16:15:05.966101+00:00"
+  "checked": "2026-12-21T09:11:59.215076+00:00"
  },
  "ENA Sports": {
   "status": "unmatched",
@@ -14506,7 +14397,7 @@
  "ESPN Brazil": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-13T16:13:21.018317+00:00"
+  "checked": "2026-12-21T09:06:35.777114+00:00"
  },
  "Canal+ AYiTi Sport 2": {
   "status": "unmatched",
@@ -14689,7 +14580,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-13T16:21:05.957753+00:00"
+  "checked": "2026-12-21T09:18:38.489707+00:00"
  },
  "Arena Sport 7 Serbia": {
   "status": "sat",
@@ -14799,7 +14690,7 @@
  "Sport1 Lithuania": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-13T16:16:50.951050+00:00"
+  "checked": "2026-12-21T09:12:21.220968+00:00"
  },
  "Germany Soccer Network": {
   "status": "unmatched",
@@ -15568,7 +15459,7 @@
     "free": true
    }
   ],
-  "checked": "2026-12-11T18:30:56.430300+00:00"
+  "checked": "2026-12-21T09:12:52.539883+00:00"
  },
  "Sharjah Sports": {
   "status": "unmatched",
@@ -16189,7 +16080,7 @@
  "Morocco Sport (3)": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-07T08:30:05.450237+00:00"
+  "checked": "2026-12-21T09:13:42.152233+00:00"
  },
  "Khabar TV": {
   "status": "unmatched",
@@ -17465,5 +17356,10 @@
   "status": "unmatched",
   "sat": [],
   "checked": "2026-12-20T08:40:44.980696+00:00"
+ },
+ "Dubai Sport 2": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-21T09:13:16.585485+00:00"
  }
 }
