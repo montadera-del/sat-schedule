@@ -25,13 +25,14 @@ Canal+ Myanmar	Myanmar
 Canal+ Sport 6	Czech Republic, Slovakia
 Canal+ Sport 7	Czech Republic, Slovakia
 Canal+ Sport 8	Czech Republic, Slovakia
-Claro Sports	Belize, Costa Rica, Cuba, Dominican Republic, El Salvador, Guatemala, Honduras, Mexico, Nicaragua, Panama
+Claro Sports	Mexico, Belize, Costa Rica, Cuba, Dominican Republic, El Salvador, Guatemala, Honduras, Nicaragua, Panama
 Cytavision Sports 3	Cyprus
 Cytavision Sports 4	Cyprus
 Cytavision Sports 5	Cyprus
 Cytavision Sports 7	Cyprus
 DAZN Austria	Austria
 DAZN Belgium	Belgium
+DAZN España	Spain
 DAZN France	Andorra, France, Monaco
 DAZN Italia	Italy, San Marino
 DAZN Japan	Japan
@@ -134,6 +135,7 @@ TSN6 Malta	Malta
 TV3 Sport	Denmark, Faroe Islands
 TV3+ HD	Denmark, Faroe Islands
 TV3+ Norway	Norway
+TV4 Fotball	Sweden
 TalkSport Radio UK	Great Britain, Ireland Republic
 Telemundo	USA, Puerto Rico
 Telemundo Deportes En Vivo	USA
