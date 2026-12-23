@@ -3444,7 +3444,7 @@
  "Viaplay Sport News": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-15T22:03:17.168933+00:00"
+  "checked": "2026-12-23T08:59:08.325740+00:00"
  },
  "Arena M3 Premium": {
   "status": "sat",
@@ -6055,7 +6055,7 @@
  "TalkSport Radio UK": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-15T21:54:02.153349+00:00"
+  "checked": "2026-12-23T08:58:08.389327+00:00"
  },
  "BBC Radio 5 Live": {
   "status": "unmatched",
@@ -6840,7 +6840,7 @@
  "Premier Sports ROI 1": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-15T22:03:32.180696+00:00"
+  "checked": "2026-12-23T08:58:23.314131+00:00"
  },
  "5Stars": {
   "status": "unmatched",
@@ -12419,7 +12419,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-15T21:53:47.131224+00:00"
+  "checked": "2026-12-23T09:01:08.272373+00:00"
  },
  "SÝN Sport 5": {
   "status": "unmatched",
@@ -13296,12 +13296,12 @@
  "Canal+ Sport 4": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-04T08:08:23.745244+00:00"
+  "checked": "2026-12-23T09:01:23.311554+00:00"
  },
  "Canal+ Sport 5": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-14T17:57:44.430874+00:00"
+  "checked": "2026-12-23T09:01:08.272770+00:00"
  },
  "SÝN Sport Ísland 2": {
   "status": "unmatched",
@@ -13439,7 +13439,7 @@
  "BTV Online": {
   "status": "online",
   "sat": [],
-  "checked": "2026-11-27T07:54:42.149714+00:00"
+  "checked": "2026-12-23T09:01:53.282037+00:00"
  },
  "Benfica TV - BTV 1": {
   "status": "unmatched",
@@ -13449,7 +13449,7 @@
  "Benfica TV": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-11-27T07:54:42.150180+00:00"
+  "checked": "2026-12-23T09:01:53.282149+00:00"
  },
  "DFB Play": {
   "status": "online",
@@ -14324,7 +14324,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-15T22:08:02.165102+00:00"
+  "checked": "2026-12-23T08:58:38.320710+00:00"
  },
  "V Sport Premier League 1": {
   "status": "sat",
@@ -14383,11 +14383,10 @@
     "country": "Sweden",
     "package": "Platforma Canal+",
     "encryption": "Nagravision 3",
-    "free": false,
-    "satellite_ar": "هوت بيرد"
+    "free": false
    }
   ],
-  "checked": "2026-11-28T10:11:03.946838+00:00"
+  "checked": "2026-12-23T09:01:08.273277+00:00"
  },
  "Meraj Sport": {
   "status": "unmatched",
@@ -14890,7 +14889,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-15T22:03:02.249262+00:00"
+  "checked": "2026-12-23T08:58:38.321084+00:00"
  },
  "Sky Sport 3 NZ": {
   "status": "unmatched",
@@ -14980,7 +14979,7 @@
  "Nova Sports Start": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-15T22:03:02.248989+00:00"
+  "checked": "2026-12-23T08:59:08.325298+00:00"
  },
  "Medeniyyet TV": {
   "status": "unmatched",
@@ -15074,7 +15073,7 @@
  "Kanal 1 Sport": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-15T22:12:17.119160+00:00"
+  "checked": "2026-12-23T09:00:38.279456+00:00"
  },
  "beIN Sports 1 Australia": {
   "status": "unmatched",
@@ -15385,7 +15384,7 @@
  "Moji": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-11T18:25:38.516344+00:00"
+  "checked": "2026-12-23T08:58:08.389774+00:00"
  },
  "TV Nova": {
   "status": "sat",
@@ -16366,7 +16365,7 @@
  "Iraqi Sport HD": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-10T16:59:08.018484+00:00"
+  "checked": "2026-12-23T08:57:23.281480+00:00"
  },
  "Bahrain football association on YouTube": {
   "status": "unmatched",
@@ -17417,5 +17416,10 @@
    }
   ],
   "checked": "2026-12-22T09:05:44.546675+00:00"
+ },
+ "Iraqi Syriac": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2026-12-23T08:57:24.257167+00:00"
  }
 }
