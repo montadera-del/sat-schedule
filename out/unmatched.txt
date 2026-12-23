@@ -3,6 +3,7 @@
 223 Hub Premier 3	Singapore
 224 Hub Premier 4	Singapore
 5MAX	Israel
+6th Algeria	عربي
 Amazon Prime Video	Denmark, Netherlands, Sweden
 Arena Sport 1	Bosnia and Herzegovina
 Arena Sport 1 Premium	Slovenia
@@ -13,6 +14,7 @@ Astro Premier League 2	Brunei Darussalam, Malaysia
 Astro Premier League 3	Brunei Darussalam, Malaysia
 Astro Premier League 4	Brunei Darussalam, Malaysia
 BBC Radio 5 Live	Great Britain, Ireland Republic
+Bahrain football association on YouTube	عربي
 Blue Sport	Liechtenstein, Switzerland
 Bold+	Denmark
 Canal + Sports 1 Myanmar	Myanmar
