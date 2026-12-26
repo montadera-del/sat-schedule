@@ -3,7 +3,6 @@
 223 Hub Premier 3	Singapore
 224 Hub Premier 4	Singapore
 5MAX	Israel
-6th Algeria	عربي
 Amazon Prime Video	Denmark, Netherlands, Sweden
 Arena Sport 1	Bosnia and Herzegovina
 Arena Sport 1 Premium	Slovenia
@@ -83,15 +82,18 @@ ESPN4 Argentina	Argentina, Paraguay, Uruguay
 ESPN4 Brazil	Brazil
 ESPN4 Chile	Chile
 Eswatini TV	Swaziland
+FOX	Belize, Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua, Panama
 FOX Deportes	USA, Puerto Rico
 FOX Mexico	Mexico
-FOX One	USA, Mexico
+FOX One	USA
 FOX+	Mexico
 Fast Sports	Armenia
 Fast Sports 1	Armenia
 Fast Sports 2	Armenia
 Football360	Australia
 Fox Soccer Plus	USA
+Fox Sports 2	Puerto Rico, USA
+Fox Sports 2 USA	USA
 GRTS Gambia	Gambia
 GTV Sports+	Ghana
 Gabon 1ère	Gabon
@@ -99,7 +101,6 @@ Go3 Extra Sports Estonia	Estonia
 Go3 Extra Sports Latvia	Latvia
 Go3 Extra Sports Lithuania	Lithuania
 Iraqi Sport HD	عربي
-Iraqi Syriac	عربي
 JioHotstar	India
 K24 TV	Kenya
 KC2 Rwanda	Rwanda
@@ -114,7 +115,6 @@ MONOMAX Sports	Cambodia, Laos, Thailand
 Medianet	Maldives
 Migu	China
 Moji	Indonesia
-Morocco Sport (3)	عربي
 MáXimo 360	South Africa
 NBC	USA, Puerto Rico
 NBCSN	USA
@@ -204,17 +204,18 @@ Tele Centrafrique	Central African Republic
 Telemundo	USA, Puerto Rico
 Telemundo Deportes En Vivo	USA
 Toffee Live	Bangladesh
-Triller TV+	USA, Great Britain, Australia, Spain, Denmark, Finland, International, Ireland Republic, New Zealand
+Tubi	Costa Rica, Ecuador, El Salvador, Guatemala, Honduras, Nicaragua, Panama
 Tubi Mexico	Mexico
 Télé Congo	Congo DR
 U-NEXT	Japan
 UNIVERSO	USA, Puerto Rico
 USA Network	USA
 UTV	Tanzania
-V Sport Football	Finland, Sweden
+V Sport Football	Sweden
 V Sport Premier League 2	Norway
-V Sport Premium	Finland, Sweden
+V Sport Premium	Sweden
 VG+	Norway
+YouTube	International
 ZAP	Andorra, Angola, Cape Verde Islands, Guinea-Bissau, Mozambique, São Tomé and Príncipe
 ZNBC TV1 Zambia	Zambia
 beIN SPORTS	USA
@@ -222,7 +223,6 @@ beIN SPORTS MAX 1	Turkey
 beIN SPORTS MAX 2	Turkey
 beIN SPORTS USA	USA
 beIN SPORTS en Español	USA
-beIN Sport 4 HD	عربي
 inter	Venezuela
 myco	Bangladesh, Pakistan
 sportdigital+	Germany, Austria, Switzerland
