@@ -7,8 +7,6 @@ Amazon Prime Video	Denmark, Netherlands, Sweden
 Arena Sport 1	Bosnia and Herzegovina
 Arena Sport 1 Premium	Slovenia
 Arena Sport 1 Slovenia	Slovenia
-Arryadia (3)	عربي
-Arryadia (3)1	عربي
 Astro Grandstand	Brunei Darussalam, Malaysia
 Astro Premier League	Brunei Darussalam, Malaysia
 Astro Premier League 2	Brunei Darussalam, Malaysia
@@ -101,6 +99,7 @@ Go3 Extra Sports Estonia	Estonia
 Go3 Extra Sports Latvia	Latvia
 Go3 Extra Sports Lithuania	Lithuania
 Iraqi Sport HD	عربي
+Iraqi Syriac	عربي
 JioHotstar	India
 K24 TV	Kenya
 KC2 Rwanda	Rwanda
