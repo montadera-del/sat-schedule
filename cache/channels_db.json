@@ -7,7 +7,7 @@
  "Coupang Play": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:15.224392+00:00"
+  "checked": "2026-12-30T17:47:17.590503+00:00"
  },
  "Paramount+": {
   "status": "online",
@@ -22,7 +22,7 @@
  "TOD": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:00.746448+00:00"
+  "checked": "2026-12-30T17:47:14.738551+00:00"
  },
  "tapmad": {
   "status": "online",
@@ -78,17 +78,17 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:39.372277+00:00"
+  "checked": "2026-12-30T17:47:52.702048+00:00"
  },
  "beIN SPORTS CONNECT": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:00.746411+00:00"
+  "checked": "2026-12-30T17:47:14.738539+00:00"
  },
  "Astro Go": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:06.783049+00:00"
+  "checked": "2026-12-30T17:47:14.740223+00:00"
  },
  "Nova Sport Bulgaria": {
   "status": "sat",
@@ -139,17 +139,17 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:32.724521+00:00"
+  "checked": "2026-12-30T17:47:49.093757+00:00"
  },
  "MAXtv To Go": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:09.174705+00:00"
+  "checked": "2026-12-30T17:47:14.740570+00:00"
  },
  "sooka": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:17.161357+00:00"
+  "checked": "2026-12-30T17:47:30.424114+00:00"
  },
  "Spor Smart": {
   "status": "sat",
@@ -207,12 +207,12 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:46.286478+00:00"
+  "checked": "2026-12-30T17:47:49.092869+00:00"
  },
  "Play Diema Xtra": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:07.157874+00:00"
+  "checked": "2026-12-30T17:47:26.424573+00:00"
  },
  "Diema Sport 3": {
   "status": "sat",
@@ -263,7 +263,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:39.372807+00:00"
+  "checked": "2026-12-30T17:47:26.424598+00:00"
  },
  "Azam Sports 2 HD": {
   "status": "sat",
@@ -527,7 +527,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:32.723822+00:00"
+  "checked": "2026-12-30T17:47:36.963224+00:00"
  },
  "Disney+ Premium Mexico": {
   "status": "online",
@@ -537,22 +537,22 @@
  "Disney+ Premium Brazil": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:05.954915+00:00"
+  "checked": "2026-12-30T17:47:14.740170+00:00"
  },
  "Disney+ Premium Argentina": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:03.499577+00:00"
+  "checked": "2026-12-30T17:47:14.739751+00:00"
  },
  "Disney+ Premium Chile": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:05.179509+00:00"
+  "checked": "2026-12-30T17:47:14.740133+00:00"
  },
  "Disney+ Premium Sur": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:08.774502+00:00"
+  "checked": "2026-12-30T17:47:14.740524+00:00"
  },
  "Disney+ Premium Norte": {
   "status": "online",
@@ -733,7 +733,7 @@
     "free": true
    }
   ],
-  "checked": "2026-12-23T17:31:13.517010+00:00"
+  "checked": "2026-12-30T17:47:23.284467+00:00"
  },
  "Sky Sport Austria 1": {
   "status": "sat",
@@ -780,12 +780,12 @@
  "Sky Go Austria": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:03.954882+00:00"
+  "checked": "2026-12-30T17:47:14.739852+00:00"
  },
  "WOW": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:03.954909+00:00"
+  "checked": "2026-12-30T17:47:14.738515+00:00"
  },
  "TV 2 Play": {
   "status": "online",
@@ -800,12 +800,12 @@
  "DAZN Canada": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:00.157136+00:00"
+  "checked": "2026-12-30T17:47:14.737390+00:00"
  },
  "fuboTV Canada": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:00.158467+00:00"
+  "checked": "2026-12-30T17:47:14.737531+00:00"
  },
  "TNT Sports 4": {
   "status": "sat",
@@ -831,12 +831,12 @@
  "HBO Max": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:00.156459+00:00"
+  "checked": "2026-12-30T17:48:28.068626+00:00"
  },
  "DAZN Germany": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:31:19.912993+00:00"
+  "checked": "2026-12-30T17:48:08.559314+00:00"
  },
  "Tring Sport 2": {
   "status": "sat",
@@ -914,12 +914,12 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:46.286717+00:00"
+  "checked": "2026-12-30T17:47:36.963404+00:00"
  },
  "DStv Now": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:02.763088+00:00"
+  "checked": "2026-12-30T17:47:14.739212+00:00"
  },
  "Bluu": {
   "status": "online",
@@ -929,12 +929,12 @@
  "FAST TV": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:03.499608+00:00"
+  "checked": "2026-12-30T17:47:14.739787+00:00"
  },
  "Stan Sport": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:03.499630+00:00"
+  "checked": "2026-12-30T17:47:14.739812+00:00"
  },
  "Sony LIV": {
   "status": "online",
@@ -970,7 +970,7 @@
  "Proximus Pickx": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:05.179406+00:00"
+  "checked": "2026-12-30T17:47:37.978962+00:00"
  },
  "Play Sports 4": {
   "status": "online",
@@ -980,7 +980,7 @@
  "Play Sports": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:05.179477+00:00"
+  "checked": "2026-12-30T17:47:25.774818+00:00"
  },
  "Pickx+ Sports 3": {
   "status": "online",
@@ -990,7 +990,7 @@
  "Nexgen": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:05.179488+00:00"
+  "checked": "2026-12-30T17:47:14.740102+00:00"
  },
  "New World Sport App": {
   "status": "online",
@@ -1000,12 +1000,12 @@
  "Moja TV": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:05.179536+00:00"
+  "checked": "2026-12-30T17:47:25.774857+00:00"
  },
  "Arena Cloud": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:05.954874+00:00"
+  "checked": "2026-12-30T17:47:18.949683+00:00"
  },
  "Max Brazil": {
   "status": "online",
@@ -1086,22 +1086,22 @@
  "eltaott.tv": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:08.379218+00:00"
+  "checked": "2026-12-30T17:47:14.740489+00:00"
  },
  "Cytavision on the Go": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:09.174732+00:00"
+  "checked": "2026-12-30T17:47:22.735114+00:00"
  },
  "OnePlay": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:09.600602+00:00"
+  "checked": "2026-12-30T17:47:14.740577+00:00"
  },
  "Viaplay Denmark": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:27.209431+00:00"
+  "checked": "2026-12-30T17:47:15.547652+00:00"
  },
  "TV3 MAX": {
   "status": "sat",
@@ -1122,7 +1122,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:27.209560+00:00"
+  "checked": "2026-12-30T17:47:22.735352+00:00"
  },
  "MTV Urheilu 2": {
   "status": "sat",
@@ -1153,7 +1153,7 @@
  "myCANAL": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:11.546257+00:00"
+  "checked": "2026-12-30T17:47:15.572073+00:00"
  },
  "beIN Sports Connect Hong Kong": {
   "status": "online",
@@ -1229,7 +1229,7 @@
  "RTL+": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:31:02.818675+00:00"
+  "checked": "2026-12-30T17:48:31.603456+00:00"
  },
  "JioTV": {
   "status": "online",
@@ -1244,7 +1244,7 @@
  "Vidio": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:14.378062+00:00"
+  "checked": "2026-12-30T17:47:17.270841+00:00"
  },
  "SKY Go Italia": {
   "status": "online",
@@ -1285,7 +1285,7 @@
  "GOtv": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:15.224336+00:00"
+  "checked": "2026-12-30T17:47:17.590448+00:00"
  },
  "SPOTV NOW": {
   "status": "online",
@@ -1295,7 +1295,7 @@
  "ArtMotion": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:15.224403+00:00"
+  "checked": "2026-12-30T17:47:30.424056+00:00"
  },
  "Arena 3 Premium": {
   "status": "sat",
@@ -1346,12 +1346,12 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:48.221958+00:00"
+  "checked": "2026-12-30T17:47:58.361702+00:00"
  },
  "TV Vala Kosovo Telecom": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:15.658060+00:00"
+  "checked": "2026-12-30T17:47:22.735652+00:00"
  },
  "beIN Sports Connect Malaysia": {
   "status": "online",
@@ -1361,7 +1361,7 @@
  "Ziggo Go": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:31:13.089983+00:00"
+  "checked": "2026-12-30T17:48:32.247771+00:00"
  },
  "DAZN New Zealand": {
   "status": "online",
@@ -1392,7 +1392,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:20.774013+00:00"
+  "checked": "2026-12-30T17:47:20.139301+00:00"
  },
  "Canal+ Extra 3": {
   "status": "sat",
@@ -1413,12 +1413,12 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:42.120303+00:00"
+  "checked": "2026-12-30T17:47:31.601421+00:00"
  },
  "DAZN Portugal": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:21.966329+00:00"
+  "checked": "2026-12-30T17:47:20.700070+00:00"
  },
  "Digi Sport 2 Romania": {
   "status": "sat",
@@ -1510,7 +1510,7 @@
  "StarHub TV+": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:21.966411+00:00"
+  "checked": "2026-12-30T17:47:20.700131+00:00"
  },
  "beIN Sports Connect Singapore": {
   "status": "online",
@@ -1520,7 +1520,7 @@
  "Voyo": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:22.360416+00:00"
+  "checked": "2026-12-30T17:47:20.700161+00:00"
  },
  "Nova Sport 4": {
   "status": "sat",
@@ -1561,22 +1561,22 @@
  "DStv App": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:23.641259+00:00"
+  "checked": "2026-12-30T17:47:20.700178+00:00"
  },
  "Movistar+": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:23.641286+00:00"
+  "checked": "2026-12-30T17:47:32.843977+00:00"
  },
  "Viaplay Sweden": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:29.839974+00:00"
+  "checked": "2026-12-30T17:47:20.700185+00:00"
  },
  "Sunrise TV": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:23.960973+00:00"
+  "checked": "2026-12-30T17:47:33.736186+00:00"
  },
  "tabii": {
   "status": "online",
@@ -1678,7 +1678,7 @@
  "Digiturk Play": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:23.961030+00:00"
+  "checked": "2026-12-30T17:47:33.736244+00:00"
  },
  "TUDN.com": {
   "status": "online",
@@ -1730,7 +1730,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:01.422832+00:00"
+  "checked": "2026-12-30T17:48:13.929756+00:00"
  },
  "Canal+ Live 1": {
   "status": "sat",
@@ -1751,7 +1751,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:01.798742+00:00"
+  "checked": "2026-12-30T17:47:25.773539+00:00"
  },
  "Sky Sport Austria 3": {
   "status": "sat",
@@ -1777,7 +1777,7 @@
  "TV NET": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:56.278615+00:00"
+  "checked": "2026-12-30T17:47:25.774456+00:00"
  },
  "SONY TEN 2": {
   "status": "sat",
@@ -1818,7 +1818,7 @@
  "Play Sports 3": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:46.287212+00:00"
+  "checked": "2026-12-30T17:47:25.774509+00:00"
  },
  "Pickx+ Sports 2": {
   "status": "online",
@@ -1915,7 +1915,7 @@
  "Now Player": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:11.957328+00:00"
+  "checked": "2026-12-30T17:47:22.735546+00:00"
  },
  "Sport 1 Hungary": {
   "status": "sat",
@@ -2100,7 +2100,7 @@
  "GO TV Anywhere": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:17.593585+00:00"
+  "checked": "2026-12-30T17:47:18.949715+00:00"
  },
  "TNT Sports": {
   "status": "sat",
@@ -2121,12 +2121,12 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:17.969860+00:00"
+  "checked": "2026-12-30T17:47:49.094220+00:00"
  },
  "Max Mexico": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:18.367925+00:00"
+  "checked": "2026-12-30T17:47:18.949726+00:00"
  },
  "Canal+ Extra 2": {
   "status": "sat",
@@ -2346,7 +2346,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:27.210025+00:00"
+  "checked": "2026-12-30T17:47:40.470604+00:00"
  },
  "ESPN": {
   "status": "sat",
@@ -2687,7 +2687,7 @@
  "Movistar Plus+": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:56.279078+00:00"
+  "checked": "2026-12-30T17:47:33.267203+00:00"
  },
  "Univision NOW": {
   "status": "online",
@@ -2749,7 +2749,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:00.158523+00:00"
+  "checked": "2026-12-30T17:47:25.773079+00:00"
  },
  "Sky Sport Austria 5": {
   "status": "sat",
@@ -2796,7 +2796,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:46.287303+00:00"
+  "checked": "2026-12-30T17:48:13.930527+00:00"
  },
  "MAX Sport 2": {
   "status": "sat",
@@ -2995,7 +2995,7 @@
  "NAICOM": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:21.966368+00:00"
+  "checked": "2026-12-30T17:48:01.422406+00:00"
  },
  "Kanal A": {
   "status": "sat",
@@ -3037,7 +3037,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:40.436983+00:00"
+  "checked": "2026-12-30T17:47:49.093984+00:00"
  },
  "TNT Sports 6": {
   "status": "sat",
@@ -3114,7 +3114,7 @@
  "SuperSport GOtv Football": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:32.724247+00:00"
+  "checked": "2026-12-30T17:47:25.774273+00:00"
  },
  "Sky Sport Austria 6": {
   "status": "sat",
@@ -3260,9 +3260,24 @@
     "package": "Sky Digital",
     "encryption": "VideoGuard",
     "free": false
+   },
+   {
+    "position": "40.5W",
+    "satellite": "SES-6",
+    "frequency": 4131,
+    "polarization": "R",
+    "symbol_rate": 22505,
+    "fec": "3/5",
+    "standard": "DVB-S2",
+    "name": "TNT Sports 1",
+    "kos_id": "19 TNT Sports",
+    "country": "United Kingdom",
+    "package": "BFBS",
+    "encryption": "Irdeto 2",
+    "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:00.155731+00:00"
+  "checked": "2026-12-30T17:48:28.067945+00:00"
  },
  "Sky Sport Uno": {
   "status": "sat",
@@ -3309,7 +3324,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:39.372081+00:00"
+  "checked": "2026-12-30T17:47:52.702281+00:00"
  },
  "Sky Sport Austria 4": {
   "status": "sat",
@@ -3833,7 +3848,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:15.224428+00:00"
+  "checked": "2026-12-30T17:48:13.955948+00:00"
  },
  "Arena M2 Premium": {
   "status": "sat",
@@ -3969,7 +3984,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:31:01.954818+00:00"
+  "checked": "2026-12-30T17:47:22.734956+00:00"
  },
  "SuperSport GOtv LaLiga": {
   "status": "online",
@@ -4104,7 +4119,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:32.723600+00:00"
+  "checked": "2026-12-30T17:47:49.093224+00:00"
  },
  "Arena Sport 1 Croatia": {
   "status": "sat",
@@ -4140,7 +4155,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:08.774568+00:00"
+  "checked": "2026-12-30T17:47:26.940304+00:00"
  },
  "TV3 Estonia": {
   "status": "sat",
@@ -4213,7 +4228,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:21.159907+00:00"
+  "checked": "2026-12-30T17:48:00.435135+00:00"
  },
  "Nova Sport 3": {
   "status": "sat",
@@ -4254,7 +4269,7 @@
  "Migu": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:07.982178+00:00"
+  "checked": "2026-12-30T17:47:14.740343+00:00"
  },
  "FanCode": {
   "status": "unmatched",
@@ -4284,7 +4299,7 @@
  "M Plus Live": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:11.957370+00:00"
+  "checked": "2026-12-30T17:47:15.572106+00:00"
  },
  "HOY TV": {
   "status": "unmatched",
@@ -4335,7 +4350,7 @@
  "DAZN Japan": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:31:07.619518+00:00"
+  "checked": "2026-12-30T17:48:32.247593+00:00"
  },
  "BG Sports": {
   "status": "unmatched",
@@ -4555,7 +4570,7 @@
  "Astro Grandstand": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:06.783077+00:00"
+  "checked": "2026-12-30T17:47:54.338889+00:00"
  },
  "Sportstars 2": {
   "status": "unmatched",
@@ -4565,7 +4580,7 @@
  "sportdigital+": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:31:05.423952+00:00"
+  "checked": "2026-12-30T17:48:17.995276+00:00"
  },
  "ESPN4 Argentina": {
   "status": "unmatched",
@@ -4585,7 +4600,7 @@
  "Blue Sport": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:31:08.335786+00:00"
+  "checked": "2026-12-30T17:48:17.995658+00:00"
  },
  "Blue Sport 10 Live": {
   "status": "unmatched",
@@ -4615,17 +4630,17 @@
  "Canal+ Sport": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:09.975343+00:00"
+  "checked": "2026-12-30T17:47:27.947004+00:00"
  },
  "SuperSport MaXimo 2": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:02.376309+00:00"
+  "checked": "2026-12-30T17:47:36.963611+00:00"
  },
  "SuperSport Premier League ROA": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:02.763120+00:00"
+  "checked": "2026-12-30T17:47:36.963954+00:00"
  },
  "Rush Sports 2": {
   "status": "unmatched",
@@ -4665,7 +4680,7 @@
  "Arena Sport 3P": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:32.724383+00:00"
+  "checked": "2026-12-30T17:47:25.774899+00:00"
  },
  "Space Brazil": {
   "status": "unmatched",
@@ -4736,7 +4751,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:46.302639+00:00"
+  "checked": "2026-12-30T17:47:56.048333+00:00"
  },
  "Cytavision Sports 4": {
   "status": "unmatched",
@@ -4751,7 +4766,7 @@
  "Go3 Extra Sports Estonia": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:11.199264+00:00"
+  "checked": "2026-12-30T17:47:15.547690+00:00"
  },
  "Setanta Sports 2 Georgia": {
   "status": "unmatched",
@@ -4807,7 +4822,7 @@
  "SÝN Sport 2": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:27.209834+00:00"
+  "checked": "2026-12-30T17:47:29.998925+00:00"
  },
  "beIN Sports 3 Indonesia": {
   "status": "unmatched",
@@ -4832,7 +4847,7 @@
  "Go3 Extra Sports Latvia": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:15.658120+00:00"
+  "checked": "2026-12-30T17:47:17.590516+00:00"
  },
  "Blue Sport 9 Live": {
   "status": "unmatched",
@@ -4842,7 +4857,7 @@
  "Go3 Extra Sports Lithuania": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:16.371387+00:00"
+  "checked": "2026-12-30T17:47:18.011809+00:00"
  },
  "TDM HD": {
   "status": "unmatched",
@@ -4857,22 +4872,22 @@
  "Medianet": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:17.161398+00:00"
+  "checked": "2026-12-30T17:47:30.424133+00:00"
  },
  "TSN6 Malta": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:28.258517+00:00"
+  "checked": "2026-12-30T17:47:47.243281+00:00"
  },
  "FOX One": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:28.778834+00:00"
+  "checked": "2026-12-30T17:47:22.735867+00:00"
  },
  "FOX+": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:29.230974+00:00"
+  "checked": "2026-12-30T17:47:53.276955+00:00"
  },
  "Premier Sports 1": {
   "status": "unmatched",
@@ -4882,7 +4897,7 @@
  "Canal+ Myanmar": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:53.449534+00:00"
+  "checked": "2026-12-30T17:47:22.736021+00:00"
  },
  "Canal+ Sports 2 Myanmar": {
   "status": "unmatched",
@@ -4897,7 +4912,7 @@
  "SuperSport Premier League Nigeria": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:18.766698+00:00"
+  "checked": "2026-12-30T17:47:41.620911+00:00"
  },
  "beIN Sports 3 Philippines": {
   "status": "unmatched",
@@ -4907,7 +4922,7 @@
  "DAZN2 Portugal": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:42.138000+00:00"
+  "checked": "2026-12-30T17:47:32.243375+00:00"
  },
  "beIN Sports 3 Singapore": {
   "status": "unmatched",
@@ -4917,7 +4932,7 @@
  "SuperSport Premier League": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:23.427311+00:00"
+  "checked": "2026-12-30T17:47:43.634760+00:00"
  },
  "Movistar Liga de Campeones 3": {
   "status": "unmatched",
@@ -4927,7 +4942,7 @@
  "Dialog TV": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:23.641320+00:00"
+  "checked": "2026-12-30T17:47:33.267252+00:00"
  },
  "Megogo": {
   "status": "unmatched",
@@ -4972,17 +4987,17 @@
  "SuperSport MaXimo 1": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:02.303424+00:00"
+  "checked": "2026-12-30T17:47:25.773795+00:00"
  },
  "SuperSport Football Plus ROA": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:46.286925+00:00"
+  "checked": "2026-12-30T17:47:52.702558+00:00"
  },
  "Supersport Grandstand ROA": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:31:19.005652+00:00"
+  "checked": "2026-12-30T17:47:36.964267+00:00"
  },
  "Rush Sports 3": {
   "status": "unmatched",
@@ -5058,7 +5073,7 @@
  "Arena Sport 2P": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:39.372538+00:00"
+  "checked": "2026-12-30T17:47:53.613164+00:00"
  },
  "TNT Brasil": {
   "status": "unmatched",
@@ -5073,7 +5088,7 @@
  "ELTA Sports 1": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:08.379279+00:00"
+  "checked": "2026-12-30T17:47:55.451374+00:00"
  },
  "Arena Sport 3 Croatia": {
   "status": "sat",
@@ -5139,12 +5154,12 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:32.724759+00:00"
+  "checked": "2026-12-30T17:47:47.242853+00:00"
  },
  "Cytavision Sports 3": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:09.174740+00:00"
+  "checked": "2026-12-30T17:47:27.556241+00:00"
  },
  "Nova Sport 6 CZ": {
   "status": "unmatched",
@@ -5154,7 +5169,7 @@
  "TV3 Sport": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:33.252481+00:00"
+  "checked": "2026-12-30T17:48:30.653116+00:00"
  },
  "Setanta Sports Georgia": {
   "status": "sat",
@@ -5302,17 +5317,17 @@
  "Premier Sports 2": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:31:01.955225+00:00"
+  "checked": "2026-12-30T17:47:31.211082+00:00"
  },
  "Canal + Sports 1 Myanmar": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:53.449660+00:00"
+  "checked": "2026-12-30T17:48:14.587911+00:00"
  },
  "Ziggo Sport": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:31:13.090011+00:00"
+  "checked": "2026-12-30T17:48:34.344023+00:00"
  },
  "Ziggo Sport 3": {
   "status": "unmatched",
@@ -5322,7 +5337,7 @@
  "SuperSport Football Plus Nigeria": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:49.059480+00:00"
+  "checked": "2026-12-30T17:47:58.652003+00:00"
  },
  "TV2 Sport": {
   "status": "unmatched",
@@ -5337,7 +5352,7 @@
  "DAZN1 Portugal": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:21.600597+00:00"
+  "checked": "2026-12-30T17:47:42.842564+00:00"
  },
  "beIN Sports Singapore": {
   "status": "unmatched",
@@ -5347,7 +5362,7 @@
  "Supersport Grandstand": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:31:19.006077+00:00"
+  "checked": "2026-12-30T17:47:44.483275+00:00"
  },
  "Movistar Liga de Campeones 2": {
   "status": "unmatched",
@@ -5367,7 +5382,7 @@
  "Salom TV": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:24.846474+00:00"
+  "checked": "2026-12-30T17:47:34.520776+00:00"
  },
  "ESPN4 Brazil": {
   "status": "unmatched",
@@ -5397,7 +5412,7 @@
  "Onefootball": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:31:12.479846+00:00"
+  "checked": "2026-12-30T17:48:08.559734+00:00"
  },
  "Astro Football": {
   "status": "unmatched",
@@ -5625,7 +5640,7 @@
  "Movistar Liga de Campeones": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:56.278914+00:00"
+  "checked": "2026-12-30T17:47:32.844028+00:00"
  },
  "UniMás": {
   "status": "unmatched",
@@ -5780,7 +5795,7 @@
  "SÝN Sport 3": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:47.321870+00:00"
+  "checked": "2026-12-30T17:47:40.280167+00:00"
  },
  "WOWOW Prime": {
   "status": "unmatched",
@@ -5973,12 +5988,12 @@
  "Canal+ Extra 5": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:49.611453+00:00"
+  "checked": "2026-12-30T17:47:49.094421+00:00"
  },
  "SuperSport Football": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:36.553501+00:00"
+  "checked": "2026-12-30T17:47:49.932432+00:00"
  },
  "Movistar Liga de Campeones 8": {
   "status": "unmatched",
@@ -5998,7 +6013,7 @@
  "TNT Sports Ultimate": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:00.156231+00:00"
+  "checked": "2026-12-30T17:48:28.068348+00:00"
  },
  "TalkSport Radio UK": {
   "status": "unmatched",
@@ -6008,7 +6023,7 @@
  "BBC Radio 5 Live": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:00.156578+00:00"
+  "checked": "2026-12-30T17:48:31.684463+00:00"
  },
  "Sky Sport 252": {
   "status": "unmatched",
@@ -6094,7 +6109,7 @@
  "TSN5 Malta": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:35.782575+00:00"
+  "checked": "2026-12-30T17:47:41.575280+00:00"
  },
  "Ziggo Sport 5": {
   "status": "unmatched",
@@ -6130,12 +6145,12 @@
  "V Sport Football": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:46.308916+00:00"
+  "checked": "2026-12-30T17:47:56.155833+00:00"
  },
  "Sport TV Multiscreen": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:31:05.422698+00:00"
+  "checked": "2026-12-30T17:48:08.560231+00:00"
  },
  "Sport TV5": {
   "status": "unmatched",
@@ -6247,7 +6262,7 @@
  "SÝN Sport": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:13.149945+00:00"
+  "checked": "2026-12-30T17:48:13.955616+00:00"
  },
  "Sky Sport 256": {
   "status": "unmatched",
@@ -6333,7 +6348,7 @@
  "TSN4 Malta": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:41.329824+00:00"
+  "checked": "2026-12-30T17:47:31.055002+00:00"
  },
  "FOX Mexico": {
   "status": "unmatched",
@@ -6390,7 +6405,7 @@
  "MáXimo 360": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:43.320459+00:00"
+  "checked": "2026-12-30T17:47:49.611154+00:00"
  },
  "Movistar Liga de Campeones 6": {
   "status": "unmatched",
@@ -6593,7 +6608,7 @@
  "TSN3 Malta": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:48.979014+00:00"
+  "checked": "2026-12-30T17:47:22.735691+00:00"
  },
  "Premier Sports 5": {
   "status": "unmatched",
@@ -6613,7 +6628,7 @@
  "DAZN4 Portugal": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:36.117689+00:00"
+  "checked": "2026-12-30T17:48:30.653409+00:00"
  },
  "Digi Sport 4 Romania": {
   "status": "sat",
@@ -6659,7 +6674,7 @@
  "Amazon Prime Video": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:10.746881+00:00"
+  "checked": "2026-12-30T17:47:39.276959+00:00"
  },
  "SiriusXM FC": {
   "status": "unmatched",
@@ -6748,7 +6763,7 @@
  "Arena Sport 1P": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:05.179560+00:00"
+  "checked": "2026-12-30T17:48:28.069258+00:00"
  },
  "beIN Sports 2 Thailand": {
   "status": "unmatched",
@@ -6768,7 +6783,7 @@
  "TV3+ HD": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:56.278759+00:00"
+  "checked": "2026-12-30T17:47:28.472255+00:00"
  },
  "beIN Sports 2 Hong Kong": {
   "status": "unmatched",
@@ -6823,7 +6838,7 @@
  "TSN2 Malta": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:17.593615+00:00"
+  "checked": "2026-12-30T17:48:14.334530+00:00"
  },
  "beIN Sports 2 Philippines": {
   "status": "unmatched",
@@ -6833,7 +6848,7 @@
  "DAZN3 Portugal": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:50.165435+00:00"
+  "checked": "2026-12-30T17:48:00.866091+00:00"
  },
  "beIN Sports 2 Singapore": {
   "status": "unmatched",
@@ -6843,7 +6858,7 @@
  "V Sport Premium": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:27.209660+00:00"
+  "checked": "2026-12-30T17:47:28.932424+00:00"
  },
  "MEGOGO Football 1": {
   "status": "unmatched",
@@ -6935,7 +6950,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:07.157907+00:00"
+  "checked": "2026-12-30T17:47:54.612840+00:00"
  },
  "Sportklub 4 Croatia": {
   "status": "unmatched",
@@ -7145,7 +7160,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:39.372915+00:00"
+  "checked": "2026-12-30T17:48:35.683403+00:00"
  },
  "TV2 Sport Premium": {
   "status": "unmatched",
@@ -7252,7 +7267,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:27.932662+00:00"
+  "checked": "2026-12-30T17:47:40.853398+00:00"
  },
  "MagentaSport 9": {
   "status": "sat",
@@ -7283,7 +7298,7 @@
  "Canal+ France": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:01.272011+00:00"
+  "checked": "2026-12-30T17:48:28.068938+00:00"
  },
  "Canal+ Sport 2 Afrique": {
   "status": "unmatched",
@@ -7636,7 +7651,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:35.336437+00:00"
+  "checked": "2026-12-30T17:47:47.243092+00:00"
  },
  "SRF zwei": {
   "status": "sat",
@@ -7662,7 +7677,7 @@
  "SÝN Sport 4": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:34.512249+00:00"
+  "checked": "2026-12-30T17:47:16.081448+00:00"
  },
  "RSI La 2": {
   "status": "sat",
@@ -7868,12 +7883,12 @@
  "Elisa Viihde Viaplay": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:11.546171+00:00"
+  "checked": "2026-12-30T17:47:15.572033+00:00"
  },
  "Viaplay Norway": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:20.124684+00:00"
+  "checked": "2026-12-30T17:47:19.804198+00:00"
  },
  "Canal+ Live 8": {
   "status": "sat",
@@ -7909,12 +7924,12 @@
  "Sky Go Deutschland": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:31:01.954718+00:00"
+  "checked": "2026-12-30T17:47:14.738358+00:00"
  },
  "Sky Go": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:11.546279+00:00"
+  "checked": "2026-12-30T17:47:15.572097+00:00"
  },
  "Polsat Box Go": {
   "status": "online",
@@ -8099,7 +8114,7 @@
  "Viaplay 1 Urheilu": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:40.436936+00:00"
+  "checked": "2026-12-30T17:47:39.952345+00:00"
  },
  "ANT1": {
   "status": "sat",
@@ -8252,7 +8267,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:35.230036+00:00"
+  "checked": "2026-12-30T17:47:30.049354+00:00"
  },
  "Polsat Sport Extra": {
   "status": "unmatched",
@@ -9212,7 +9227,7 @@
  "Viaplay 2 Urheilu": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:11.546235+00:00"
+  "checked": "2026-12-30T17:47:56.155768+00:00"
  },
  "Sky Sport Max": {
   "status": "sat",
@@ -9243,7 +9258,7 @@
  "fuboTV": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:00.156679+00:00"
+  "checked": "2026-12-30T17:47:14.736978+00:00"
  },
  "Como TV": {
   "status": "unmatched",
@@ -9278,37 +9293,37 @@
  "Sport TV1": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:31:12.449141+00:00"
+  "checked": "2026-12-30T17:48:08.559992+00:00"
  },
  "Sky Go UK": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:53.448683+00:00"
+  "checked": "2026-12-30T17:47:14.736550+00:00"
  },
  "NOW": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:53.448797+00:00"
+  "checked": "2026-12-30T17:47:14.736763+00:00"
  },
  "SKY GO Extra": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:53.448808+00:00"
+  "checked": "2026-12-30T17:47:14.736812+00:00"
  },
  "Fubo Sports Network 5 Canada": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:32.723424+00:00"
+  "checked": "2026-12-30T17:47:22.734763+00:00"
  },
  "Sky Ultra HD": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:53.448904+00:00"
+  "checked": "2026-12-30T17:47:25.772773+00:00"
  },
  "USA Network": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:00.156785+00:00"
+  "checked": "2026-12-30T17:47:52.701259+00:00"
  },
  "Premier League TV": {
   "status": "online",
@@ -9334,22 +9349,22 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:03.499651+00:00"
+  "checked": "2026-12-30T17:48:13.930228+00:00"
  },
  "Disney+ Premium Caribbean": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:03.499509+00:00"
+  "checked": "2026-12-30T17:47:14.739704+00:00"
  },
  "Telemundo": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:53.449464+00:00"
+  "checked": "2026-12-30T17:48:28.068776+00:00"
  },
  "Sky Sports Main Event": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:53.449084+00:00"
+  "checked": "2026-12-30T17:47:36.962805+00:00"
  },
  "Sky Sports Premier League": {
   "status": "sat",
@@ -9400,7 +9415,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:53.449249+00:00"
+  "checked": "2026-12-30T17:47:52.700961+00:00"
  },
  "Play Sports 1": {
   "status": "online",
@@ -9410,47 +9425,47 @@
  "Toffee Live": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:04.387614+00:00"
+  "checked": "2026-12-30T17:47:14.739859+00:00"
  },
  "MONOMAX": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:07.592298+00:00"
+  "checked": "2026-12-30T17:47:14.740234+00:00"
  },
  "Skylink": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:09.600648+00:00"
+  "checked": "2026-12-30T17:47:14.740604+00:00"
  },
  "Nova Sports Premier League": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:11.546287+00:00"
+  "checked": "2026-12-30T17:48:13.946328+00:00"
  },
  "620 Now Premier League TV": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:11.957353+00:00"
+  "checked": "2026-12-30T17:47:39.952396+00:00"
  },
  "621 Now Premier League 1": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:11.957362+00:00"
+  "checked": "2026-12-30T17:47:56.494857+00:00"
  },
  "Astro Premier League 2": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:46.292435+00:00"
+  "checked": "2026-12-30T17:47:37.979036+00:00"
  },
  "TV2 Play Premium": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:13.149910+00:00"
+  "checked": "2026-12-30T17:47:29.998899+00:00"
  },
  "Spíler1": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:12.395848+00:00"
+  "checked": "2026-12-30T17:47:56.494887+00:00"
  },
  "Sport 1": {
   "status": "sat",
@@ -9501,12 +9516,12 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:14.378106+00:00"
+  "checked": "2026-12-30T17:48:13.955752+00:00"
  },
  "myco": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:04.836567+00:00"
+  "checked": "2026-12-30T17:47:14.739988+00:00"
  },
  "Star Sports Select 1": {
   "status": "unmatched",
@@ -9516,12 +9531,12 @@
  "DAZN Spain": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:00.746467+00:00"
+  "checked": "2026-12-30T17:47:14.738731+00:00"
  },
  "Viaplay Netherlands": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:29.839923+00:00"
+  "checked": "2026-12-30T17:47:19.804147+00:00"
  },
  "V Sport Premier League": {
   "status": "sat",
@@ -9542,17 +9557,17 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:20.124731+00:00"
+  "checked": "2026-12-30T17:47:59.593185+00:00"
  },
  "Setanta Sports Philippine": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:20.371355+00:00"
+  "checked": "2026-12-30T17:47:19.804222+00:00"
  },
  "VOYO": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:21.966396+00:00"
+  "checked": "2026-12-30T17:47:20.700110+00:00"
  },
  "Star Sports Select HD1": {
   "status": "unmatched",
@@ -9562,22 +9577,22 @@
  "Kantipur Max": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:18.367966+00:00"
+  "checked": "2026-12-30T17:47:18.949743+00:00"
  },
  "U-NEXT": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:15.006306+00:00"
+  "checked": "2026-12-30T17:47:17.270883+00:00"
  },
  "beIN CONNECT Turkey": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:23.961040+00:00"
+  "checked": "2026-12-30T17:47:20.700206+00:00"
  },
  "JioHotstar": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:13.578950+00:00"
+  "checked": "2026-12-30T17:47:16.624940+00:00"
  },
  "Setanta Sports Ukraine": {
   "status": "sat",
@@ -9598,22 +9613,22 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:23.961050+00:00"
+  "checked": "2026-12-30T17:48:01.845654+00:00"
  },
  "FPT Play": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:25.174961+00:00"
+  "checked": "2026-12-30T17:47:20.700216+00:00"
  },
  "221 Hub Premier 1": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:21.966431+00:00"
+  "checked": "2026-12-30T17:48:15.200859+00:00"
  },
  "Kyivstar TV": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:24.435292+00:00"
+  "checked": "2026-12-30T17:47:34.035150+00:00"
  },
  "beIN Sports 3 Turkey": {
   "status": "sat",
@@ -9655,7 +9670,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:22.360463+00:00"
+  "checked": "2026-12-30T17:47:43.186138+00:00"
  },
  "ESPN App": {
   "status": "online",
@@ -9665,7 +9680,7 @@
  "DAZN España": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:31:06.327559+00:00"
+  "checked": "2026-12-30T17:48:32.246412+00:00"
  },
  "Premier Sports Player": {
   "status": "online",
@@ -9680,7 +9695,7 @@
  "DAZN Italia": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:31:12.449410+00:00"
+  "checked": "2026-12-30T17:48:32.246711+00:00"
  },
  "DAZN France": {
   "status": "unmatched",
@@ -9695,7 +9710,7 @@
  "DAZN Austria": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:31:19.912646+00:00"
+  "checked": "2026-12-30T17:48:08.559448+00:00"
  },
  "Begin": {
   "status": "unmatched",
@@ -9767,7 +9782,7 @@
  "DAZN Belgium": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:31:07.224828+00:00"
+  "checked": "2026-12-30T17:48:32.247359+00:00"
  },
  "Now Sports 2": {
   "status": "online",
@@ -9793,7 +9808,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:31:18.504392+00:00"
+  "checked": "2026-12-30T17:47:29.371731+00:00"
  },
  "LaLigaTV": {
   "status": "unmatched",
@@ -9864,7 +9879,7 @@
  "DGO": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:31:12.475213+00:00"
+  "checked": "2026-12-30T17:48:32.247050+00:00"
  },
  "izzi": {
   "status": "unmatched",
@@ -9899,7 +9914,7 @@
  "DAZN Switzerland": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:31:19.913280+00:00"
+  "checked": "2026-12-30T17:48:08.560440+00:00"
  },
  "matchtv.ru": {
   "status": "unmatched",
@@ -10057,12 +10072,12 @@
  "Peacock": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:27.208824+00:00"
+  "checked": "2026-12-30T17:47:14.737279+00:00"
  },
  "Fubo Sports Network 4 Canada": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:27.208961+00:00"
+  "checked": "2026-12-30T17:47:14.737557+00:00"
  },
  "beIN Sports Connect Australia": {
   "status": "online",
@@ -10072,12 +10087,12 @@
  "STARZPLAY": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:29:44.805387+00:00"
+  "checked": "2026-12-30T17:48:34.833762+00:00"
  },
  "Shasha": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:31:12.459815+00:00"
+  "checked": "2026-12-30T17:48:34.833798+00:00"
  },
  "TV2 Play Denmark": {
   "status": "online",
@@ -10138,7 +10153,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:40.940148+00:00"
+  "checked": "2026-12-30T17:47:39.952409+00:00"
  },
  "ZEE5": {
   "status": "unmatched",
@@ -10220,7 +10235,7 @@
  "VG+": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:31:08.743089+00:00"
+  "checked": "2026-12-30T17:48:34.834141+00:00"
  },
  "TV2 Sport X": {
   "status": "unmatched",
@@ -10230,7 +10245,7 @@
  "TV4 Play": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:31:09.245047+00:00"
+  "checked": "2026-12-30T17:48:34.834538+00:00"
  },
  "SCCN": {
   "status": "unmatched",
@@ -10240,7 +10255,7 @@
  "Arena Sport 1 Premium": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:42.920753+00:00"
+  "checked": "2026-12-30T17:48:01.422462+00:00"
  },
  "True Premier Football HD 3": {
   "status": "unmatched",
@@ -10317,7 +10332,7 @@
  "Fubo Sports Network Canada": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:39.371924+00:00"
+  "checked": "2026-12-30T17:47:52.701869+00:00"
  },
  "Sky Sport 251": {
   "status": "unmatched",
@@ -10471,12 +10486,12 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:47.897860+00:00"
+  "checked": "2026-12-30T17:47:57.302972+00:00"
  },
  "Setanta Sports+": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:29.839994+00:00"
+  "checked": "2026-12-30T17:47:33.736257+00:00"
  },
  "Nova Sports 3 Cyprus": {
   "status": "sat",
@@ -10553,7 +10568,7 @@
  "Arena4": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:33.709997+00:00"
+  "checked": "2026-12-30T17:48:34.833956+00:00"
  },
  "Nova Sports 3": {
   "status": "sat",
@@ -10682,7 +10697,7 @@
  "UNIVERSO": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:00.156915+00:00"
+  "checked": "2026-12-30T17:47:52.701624+00:00"
  },
  "beIN Sports 1": {
   "status": "sat",
@@ -10718,7 +10733,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:31:12.449556+00:00"
+  "checked": "2026-12-30T17:48:44.942646+00:00"
  },
  "MBC Action": {
   "status": "sat",
@@ -10825,7 +10840,7 @@
  "Setanta Sports Premium": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:50.270968+00:00"
+  "checked": "2026-12-30T17:47:44.809572+00:00"
  },
  "Eleven Sports 3 Poland": {
   "status": "sat",
@@ -10892,7 +10907,7 @@
  "beIN SPORTS CONNECT U.S.A.": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:31:05.423734+00:00"
+  "checked": "2026-12-30T17:48:37.807698+00:00"
  },
  "beIN SPORTS CONNECT Canada": {
   "status": "online",
@@ -11126,7 +11141,7 @@
  "beIN SPORTS en Español": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:31:05.423081+00:00"
+  "checked": "2026-12-30T17:48:37.841659+00:00"
  },
  "TV5MONDE Amérique Latine": {
   "status": "sat",
@@ -11312,7 +11327,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:31:05.423836+00:00"
+  "checked": "2026-12-30T17:48:17.994974+00:00"
  },
  "Fox Sports 2 USA": {
   "status": "unmatched",
@@ -11332,7 +11347,7 @@
  "Sport TV2": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:31:05.422230+00:00"
+  "checked": "2026-12-30T17:48:37.198776+00:00"
  },
  "Fox Soccer Plus": {
   "status": "unmatched",
@@ -11347,7 +11362,7 @@
  "Astro Premier League": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:05.954964+00:00"
+  "checked": "2026-12-30T17:47:53.928739+00:00"
  },
  "beIN 4K Arabia": {
   "status": "unmatched",
@@ -11372,7 +11387,7 @@
  "SuperSport OTT 4": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:27.209013+00:00"
+  "checked": "2026-12-30T17:47:37.575305+00:00"
  },
  "622 Now Premier League 2": {
   "status": "online",
@@ -11382,17 +11397,17 @@
  "Astro Premier League 3": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:39.372676+00:00"
+  "checked": "2026-12-30T17:47:25.775022+00:00"
  },
  "222 Hub Premier 2": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:42.522949+00:00"
+  "checked": "2026-12-30T17:47:32.516070+00:00"
  },
  "Canal+ Sport 8": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:30:32.724973+00:00"
+  "checked": "2026-12-30T17:47:22.735249+00:00"
  },
  "Sky Sport 6 NZ": {
   "status": "unmatched",
@@ -11621,7 +11636,7 @@
     "free": true
    }
   ],
-  "checked": "2026-12-23T17:31:09.245080+00:00"
+  "checked": "2026-12-30T17:48:37.842131+00:00"
  },
  "beIN Sports Canada": {
   "status": "unmatched",
@@ -11631,7 +11646,7 @@
  "beIN SPORTS USA": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-23T17:31:05.422925+00:00"
+  "checked": "2026-12-30T17:48:37.841245+00:00"
  },
  "Viaplay TV": {
   "status": "online",
@@ -11677,7 +11692,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:31:08.818433+00:00"
+  "checked": "2026-12-30T17:48:35.683695+00:00"
  },
  "beIN Sports 1 Turkey": {
   "status": "sat",
@@ -14702,7 +14717,7 @@
  "Fubo Sports Network 2 Canada": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:00.158488+00:00"
+  "checked": "2026-12-30T17:47:36.963069+00:00"
  },
  "SuperSport Kosova 2": {
   "status": "sat",
@@ -14723,7 +14738,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-23T17:30:27.210100+00:00"
+  "checked": "2026-12-30T17:47:57.937042+00:00"
  },
  "Sporttv": {
   "status": "unmatched",
@@ -14763,7 +14778,7 @@
  "Fubo Sports Network 3 Canada": {
   "status": "online",
   "sat": [],
-  "checked": "2026-12-23T17:30:46.286327+00:00"
+  "checked": "2026-12-30T17:48:34.833592+00:00"
  },
  "Sky Sport 4 NZ": {
   "status": "unmatched",

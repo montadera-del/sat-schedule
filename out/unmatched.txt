@@ -4,7 +4,6 @@
 224 Hub Premier 4	Singapore
 5MAX	Israel
 ANTV	Indonesia
-Al Maghribia (5)	عربي
 Almanasa	Iraq
 Amazon Prime Video	Denmark, Netherlands, Sweden
 Arena Sport 1	Bosnia and Herzegovina
@@ -146,7 +145,6 @@ Medianet	Maldives
 Megogo	Ukraine
 Migu	China
 Molotov	France
-Morocco Sport (3)	عربي
 MyTV Vietnam	Vietnam
 MáXimo 360	South Africa
 NBC	USA, Puerto Rico
@@ -324,3 +322,4 @@ izzi	Mexico
 matchtv.ru	Russia
 myco	Bangladesh, Pakistan
 sportdigital+	Germany, Austria, Switzerland
+أبوظبي الرياضية - HD1	عربي
