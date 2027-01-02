@@ -22,8 +22,6 @@ Azteca Guatemala	Guatemala
 BBC Radio 5 Live	Great Britain, Ireland Republic
 BBC Sport Web	Great Britain, Ireland Republic
 BBC iPlayer	Great Britain, Ireland Republic
-Band	Brazil
-BandSports	Brazil
 Begin	Bangladesh, Pakistan, Sri Lanka
 Benin TV	Benin
 Blue Sport	Liechtenstein, Switzerland
@@ -39,7 +37,6 @@ Canal + Sports 1 Myanmar	Myanmar
 Canal + Sports 3 Myanmar	Myanmar
 Canal 4 El Salvador	El Salvador
 Canal Deportes TVC	Honduras
-Canal GOAT	Brazil
 Canal del Futbol	Ecuador
 Canal+	Poland
 Canal+ AYiTi Sport 1	Haiti
@@ -154,7 +151,6 @@ LiveMode	Portugal
 Livey	Iceland
 M Plus Live	Hong Kong, Macau
 MATV	Madagascar
-MAXstream TV	Indonesia
 MBC 11	Mauritius
 MEGOGO Football 1	Ukraine
 MEGOGO Football 4	Ukraine
@@ -208,7 +204,6 @@ SCCN	Suriname
 SCTV	Indonesia
 SCTV 15	Vietnam
 SPL Watch	Canada, Great Britain, Bosnia and Herzegovina, Cyprus, Denmark, Finland, Greece, Iceland, Ireland Republic, Korea Republic, Malta, Montenegro, New Zealand, Norway, Serbia, Sweden
-SPOTV Asia	Brunei Darussalam, Cambodia, Chinese Taipei, Hong Kong, Indonesia, Laos, Macau, Malaysia, Mongolia, Myanmar, Philippines, Singapore, Thailand, Vietnam
 SPOTV Prime	Korea Republic
 SPOTV Prime 2	Korea Republic
 Salom TV	Uzbekistan
@@ -245,7 +240,6 @@ Star Sports Select HD1	Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, Sri
 Star Sports Select HD2	Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, Sri Lanka
 Startimes Am'mobi	Guinea
 Startimes Mania	Mozambique
-Startimes Sports Focus	Burundi, Congo DR, Ghana, Guinea, Kenya, Mozambique, Nigeria, Rwanda, Sierra Leone, South Africa, Tanzania, Uganda
 Startimes Sports Life	Burundi, Congo DR, Ghana, Guinea, Kenya, Mozambique, Nigeria, Rwanda, Sierra Leone, South Africa, Tanzania, Uganda
 Startimes Sports Premium	Burundi, Congo DR, Ghana, Guinea, Kenya, Mozambique, Nigeria, Rwanda, Sierra Leone, South Africa, Tanzania, Uganda
 SuperSport Action	South Africa
@@ -328,7 +322,7 @@ V Sport Premium	Finland, Sweden
 VG+	Norway
 VIVA	Canada
 VTV6	Vietnam
-Vision+	Indonesia, Papua New Guinea, Timor-leste
+Web Sport	عربي
 Xsports	Brazil
 YouTube	International
 ZAP	Andorra, Angola, Cape Verde Islands, Guinea-Bissau, Mozambique, São Tomé and Príncipe
@@ -377,4 +371,4 @@ matchtv.ru	Russia
 myco	Bangladesh, Pakistan
 sport.tvp.pl	Poland
 sportdigital+	Germany, Austria, Switzerland
-تطبيق ثمانية	عربي
+أبوظبي الرياضية - HD1	عربي

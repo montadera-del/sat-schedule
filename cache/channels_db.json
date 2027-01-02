@@ -3073,7 +3073,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-09T11:38:14.206314+00:00"
+  "checked": "2027-01-02T17:02:32.582784+00:00"
  },
  "beIN Sports Arabia 8": {
   "status": "sat",
@@ -9022,21 +9022,6 @@
   "sat": [
    {
     "position": "0.8W",
-    "satellite": "Thor 6",
-    "frequency": 10809,
-    "polarization": "V",
-    "symbol_rate": 25000,
-    "fec": "3/4",
-    "standard": "DVB-S2",
-    "name": "V Sport 3 HD Norway",
-    "kos_id": "V sport 3 HD",
-    "country": "Norway",
-    "package": "Allente",
-    "encryption": "Conax / Nagravision 3 / VideoGuard",
-    "free": false
-   },
-   {
-    "position": "0.8W",
     "satellite": "Thor 7",
     "frequency": 12437,
     "polarization": "H",
@@ -9051,7 +9036,7 @@
     "free": false
    }
   ],
-  "checked": "2026-12-09T11:47:50.838934+00:00"
+  "checked": "2027-01-02T17:02:32.583301+00:00"
  },
  "Canal+ Live 10": {
   "status": "sat",
@@ -16736,7 +16721,7 @@
  "أبوظبي الرياضية - HD1": {
   "status": "unmatched",
   "sat": [],
-  "checked": "2026-12-24T09:06:53.028447+00:00"
+  "checked": "2027-01-02T17:02:12.993438+00:00"
  },
  "fuboTV España": {
   "status": "online",
@@ -17504,5 +17489,10 @@
   "status": "unmatched",
   "sat": [],
   "checked": "2027-01-02T09:25:23.499479+00:00"
+ },
+ "Web Sport": {
+  "status": "unmatched",
+  "sat": [],
+  "checked": "2027-01-02T17:02:14.062354+00:00"
  }
 }
